@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:15:56Z",
+  "generated_at": "2026-11-28T23:29:13Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 8,
@@ -163,14 +163,14 @@
       "status": "ok"
     },
     "native_council_custom": {
-      "accepted_count": 12,
-      "band_coverage": 0.8333,
-      "candidate_count": 12,
+      "accepted_count": 11,
+      "band_coverage": 0.9091,
+      "candidate_count": 11,
       "chosen_strategies": {
         "platform:native_council_custom": 6
       },
       "degraded": 0,
-      "description_coverage": 0.6667,
+      "description_coverage": 0.6364,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 8,
-      "band_coverage": 1.0,
-      "candidate_count": 9,
+      "accepted_count": 12,
+      "band_coverage": 0.9167,
+      "candidate_count": 13,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -297,11 +297,11 @@
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.1111,
+      "junk_rate": 0.0769,
       "ok": 1,
       "quarantined_rows": 1,
       "rejected_count": 1,
-      "salary_coverage": 0.875,
+      "salary_coverage": 0.9167,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261128T011556Z",
+  "run_id": "20261128T232913Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -872,8 +872,8 @@
       ]
     },
     {
-      "accepted_count": 8,
-      "candidate_count": 9,
+      "accepted_count": 12,
+      "candidate_count": 13,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -901,31 +901,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 8,
-        "band_count": 8,
-        "candidate_count": 9,
+        "accepted_count": 12,
+        "band_count": 11,
+        "candidate_count": 13,
         "closing_count": 8,
-        "description_count": 8,
+        "description_count": 12,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.1111,
+        "junk_rate": 0.0769,
         "rejected_count": 1,
-        "salary_count": 7,
-        "score": 647
+        "salary_count": 11,
+        "score": 961
       },
       "quarantined_rows": 1,
       "rejected_count": 1,
-      "score": 647,
+      "score": 961,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 8,
-          "candidate_count": 9,
+          "accepted_count": 12,
+          "candidate_count": 13,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 1,
-          "score": 647,
+          "score": 961,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1787,8 +1787,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 0,
+      "candidate_count": 0,
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "GLEN EIRA",
       "council_name": "Glen Eira City Council",
@@ -1797,31 +1797,31 @@
       "fallback_used": false,
       "platform": "native_council_custom",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 0,
         "band_count": 0,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "candidate_count": 0,
+        "closing_count": 0,
+        "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
+        "duplicate_rate": 0,
+        "junk_rate": 0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 70
+        "salary_count": 0,
+        "score": 0
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 70,
+      "score": 0,
       "source_id": "glen-eira-native-council-custom",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 0,
+          "candidate_count": 0,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 70,
+          "score": 0,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }

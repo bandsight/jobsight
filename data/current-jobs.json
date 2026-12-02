@@ -2,48 +2,48 @@
   "schema_version": "jobsight.current.v1",
   "summary": {
     "schema_version": "jobsight.run_summary.v1",
-    "generated_at": "2026-12-01T08:29:50Z",
-    "latest_run_id": "20261201T082606Z",
+    "generated_at": "2026-12-02T15:03:06Z",
+    "latest_run_id": "20261202T145837Z",
     "sources_configured": 79,
-    "current_jobs": 101,
-    "report_jobs": 1756,
-    "all_jobs": 3031,
-    "observations": 31334,
-    "councils_with_current_jobs": 27,
+    "current_jobs": 98,
+    "report_jobs": 1761,
+    "all_jobs": 3037,
+    "observations": 31434,
+    "councils_with_current_jobs": 26,
     "councils_with_report_jobs": 66,
     "classification_status_counts": {
-      "explicit_band": 1211,
-      "salary_band_conflict": 52,
-      "salary_only": 493
+      "explicit_band": 1214,
+      "salary_band_conflict": 53,
+      "salary_only": 494
     },
     "source_platform_counts": {
       "adlogic_martianlogic": 58,
-      "applynow": 257,
+      "applynow": 258,
       "aurion_selfservice": 5,
       "bigredsky": 9,
       "elmo_talent": 117,
       "employmenthero": 18,
-      "native_council": 300,
-      "native_council_custom": 260,
-      "pageup": 278,
-      "pulse": 361,
+      "native_council": 301,
+      "native_council_custom": 261,
+      "pageup": 279,
+      "pulse": 362,
       "recruitmenthub": 12,
       "smartrecruiters": 5,
       "successfactors": 76
     },
     "current_classification_status_counts": {
-      "explicit_band": 75,
-      "salary_only": 26
+      "explicit_band": 77,
+      "salary_only": 21
     },
     "current_source_platform_counts": {
-      "adlogic_martianlogic": 7,
-      "applynow": 9,
-      "elmo_talent": 6,
+      "adlogic_martianlogic": 6,
+      "applynow": 10,
+      "elmo_talent": 5,
       "employmenthero": 2,
-      "native_council": 18,
-      "native_council_custom": 9,
+      "native_council": 17,
+      "native_council_custom": 11,
       "pageup": 18,
-      "pulse": 23,
+      "pulse": 20,
       "successfactors": 9
     }
   },
@@ -78,9 +78,9 @@
         "title": "detail_html"
       },
       "job_id": "4a147542304b0d00f31d",
-      "observation_id": "44558f80cc6ee2e4faf185f3",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "ef0b03ec6a33e0e43fedc7de",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Alpine",
       "source_id": "alpine-native-council",
@@ -90,8 +90,8 @@
       "title": "Engagement Communications Coordinator",
       "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/engagement-communications-coordinator",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -124,9 +124,9 @@
         "title": "detail_html"
       },
       "job_id": "cd038feae05e4ebbcb8f",
-      "observation_id": "0e1c2206ec0de7810981b88d",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "e34a0259c4ead0dc138f2e5d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Alpine",
       "source_id": "alpine-native-council",
@@ -136,8 +136,54 @@
       "title": "Records Officer",
       "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/records-officer",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
+      "observed_status": "seen_latest_run"
+    },
+    {
+      "advertised_salary_max": 116494.0,
+      "advertised_salary_min": 103865.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$103,865 to $116,494 + superannuation + annual leave loading Flexible options, such as starting early or late",
+      "band": 7,
+      "classification_status": "explicit_band",
+      "closing_date": "2027-01-01",
+      "closing_text": "Closing Date Friday, 1 January 2027 Classification Band 7 Department Growth & Future Alpine Shire Council Visit Us 2 Churchill",
+      "council_key": "ALPINE",
+      "council_name": "Alpine Shire Council",
+      "description_excerpt": "The Fire Danger Period was declared on Monday, 23 November 2026 for Alpine Shire. Find out more by visiting the CFA.",
+      "description_hash": "290962b61af63d2f31adecfe0139eef9",
+      "description_status": "fetched",
+      "evidence": {
+        "band_text": "Band 7",
+        "document_urls": [
+          "https://www.alpineshire.vic.gov.au/sites/default/files/2026-12/Position%20Description%20-%20Senior%20Strategic%20Planner_Band%207.pdf"
+        ],
+        "salary_text": "$103,865 to $116,494"
+      },
+      "field_evidence": {
+        "band": "pdf_or_docx",
+        "closing_date": "pdf_or_docx",
+        "description": "pdf_or_docx",
+        "salary": "pdf_or_docx",
+        "strategy": "platform:native_council",
+        "title": "detail_html"
+      },
+      "job_id": "c7e19771098470155c9f",
+      "observation_id": "2347b9720b0610c09d49ce9e",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Alpine",
+      "source_id": "alpine-native-council",
+      "source_platform": "native_council",
+      "source_strategy": "platform:native_council",
+      "source_url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies",
+      "title": "Senior Strategic Planner",
+      "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/senior-strategic-planner",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
     {
@@ -166,9 +212,9 @@
       },
       "job_id": "ad2065cd922c1b0dc90a",
       "location_text": "1 Flintoff Street, Greensborough",
-      "observation_id": "98cc3b5a3469d921fbb08ebc",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "bada1c1ae3effe2b75e5a3d1",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Banyule",
       "source_id": "banyule-pulse",
@@ -179,25 +225,25 @@
       "url": "https://banyule.pulsesoftware.com/Pulse/job/AVR82A/Sustainable-Procurement-Officer?source=public",
       "work_type": "Parental leave position full time",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
-      "advertised_salary_max": 146633.76,
-      "advertised_salary_min": 131199.83,
+      "advertised_salary_max": 110025.5,
+      "advertised_salary_min": 101202.68,
       "advertised_salary_period": "year",
-      "advertised_salary_text": "Annual AUD $131,199.83 - $146,633.76",
+      "advertised_salary_text": "Annual AUD $101,202.68 - $110,025.50",
       "classification_status": "salary_only",
-      "closing_date": "2026-12-02",
-      "closing_text": "2/12/2026 11:45 PM AUS Eastern Standard Time",
+      "closing_date": "2026-12-16",
+      "closing_text": "16/12/2026 11:45 PM AUS Eastern Standard Time",
       "council_key": "BANYULE",
       "council_name": "Banyule City Council",
-      "description_excerpt": "Looking for a senior planning leadership role that leaves room for life beyond work? Join Banyule City Council as our Development Planning Team Leader in a two day per week job share opportunity. Bring your experience to a role where you can lead people, influence complex planning outcomes and...",
-      "description_hash": "00e6f0a5cfc7225a0a07460921105d27",
+      "description_excerpt": "Lead the team that helps keep Banyule clean, safe and looking its best. As our Team Leader Cleansing, you’ll gain the chance to lead frontline cleansing services and see the difference your work makes across the Banyule community every day. You’ll grow your leadership skills through Banyule’s...",
+      "description_hash": "ca4a0163c4cb038b7018e07a273ad916",
       "description_status": "fetched",
       "evidence": {
-        "salary_text": "AUD $131,199.83 - $146,633.76"
+        "salary_text": "AUD $101,202.68 - $110,025.50"
       },
       "field_evidence": {
         "band": "endpoint_json",
@@ -207,23 +253,23 @@
         "strategy": "platform:pulse",
         "title": "endpoint_json"
       },
-      "job_id": "121184fc5b724c93ec48",
-      "location_text": "1 Flintoff Street, Greensborough",
-      "observation_id": "f0df269131556e84e3b955ae",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "job_id": "18728f15fdb5c202e888",
+      "location_text": "Operations Depot, 307-325 Waterdale Road, Bellfield",
+      "observation_id": "c55eaa6ae58385ae3a66e63f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Banyule",
       "source_id": "banyule-pulse",
       "source_platform": "pulse",
       "source_strategy": "platform:pulse",
       "source_url": "https://banyule.pulsesoftware.com/Pulse/jobs",
-      "title": "Team Leader Development Planning - Part Time Job Share",
-      "url": "https://banyule.pulsesoftware.com/Pulse/job/0CZ1an/Team-Leader-Development-Planning-Part-Time-Job-Share?source=public",
-      "work_type": "Permanent Part Time",
-      "first_seen_at": "2026-11-17T01:46:01Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 14,
+      "title": "Team Leader - Cleansing",
+      "url": "https://banyule.pulsesoftware.com/Pulse/job/FAS6D5/Team-Leader-Cleansing?source=public",
+      "work_type": "Permanent Full Time",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
     {
@@ -241,7 +287,7 @@
       "evidence": {
         "band_text": "Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMtQaQ_-44nG_s_G99V5A1onHPl3o4kPNZw4molY_aUie1c1b5z1z-HzgWVKR8-gvrvnT_gkn9gitRRK3SKhbLP5Xbaahuy5S2Gi3d1qP4W2ZXq0w8EZEouJiPB01uVexy_aaEV5V_oFwcjbIsqDfRnXUl1y2ZdGB3KO2oXzM9UY48~"
+          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMtaK3HjHVKeK0DDHYtmtmNzeK9M84MGL1ej3rj2_Aiobo-Mg-rtGnXN97DTwJzlBZM108NXlrupXsnKsE_5oPoEi6pLU48837QSkYTZ2CIY0A5i_5UOTFH9p0yQTAIUvQml6m4_Z5Iut62OVhk8zPMVv47SuIw2cc98uZarYKCDG8~"
         ],
         "salary_text": "$78,354"
       },
@@ -254,9 +300,9 @@
         "title": "detail_html"
       },
       "job_id": "943cd7429aab8a0a5143",
-      "observation_id": "7c6c2700b6180df87ef6b092",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "97d4b426fb3b6154f2bee54e",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Bayside",
       "source_id": "bayside-native-council-custom",
@@ -266,8 +312,8 @@
       "title": "Community Wellbeing Administration Officer",
       "url": "https://careers.bayside.vic.gov.au/jobs/community-wellbeing-administration-officer-bayside-vic-australia",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -285,7 +331,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMtmyDjJFRAqDH-3S-V-cVvRra2bNDVzQT1ENKaVJynPlVoghhOvy-SfMhIA7mgjuZ2pLoFbTlllh60ljF9nKv-Jle2kkgkF5kwucusMdD-Vy4WhAiw9zswDeOnjtKbPtbyjDd8bsaEAPg4T8AtjNdbWKndJpKs9oGGQQslqB7LaHM~"
+          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMt8-wjSGbXB3fgC2BR-hT0QjIhDGEDvGxtjlttstPK8TXejb_j2JaRVnmU8JSC00_hYgaJwwgjw1lC5Hk6EnJ2MeAsSj7ykFI-aYcAtV94RjFcRQTY-1h3TIG75Ur65VLa9sHazb4CD-kkNcEaSKA8VnTZj8YtVomgC2WBXRvF2AU~"
         ],
         "salary_text": "$105,907 – $115,552"
       },
@@ -298,9 +344,9 @@
         "title": "detail_html"
       },
       "job_id": "e5ac6a233aa0117cc5ac",
-      "observation_id": "7fa8159a45900230d64bfac1",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "f67ba6e1075eeb6a5f94e268",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Bayside",
       "source_id": "bayside-native-council-custom",
@@ -310,8 +356,8 @@
       "title": "Senior Asset Officer",
       "url": "https://careers.bayside.vic.gov.au/jobs/senior-asset-officer-bayside-vic-australia",
       "first_seen_at": "2026-08-25T18:45:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -344,9 +390,9 @@
         "title": "detail_html"
       },
       "job_id": "5498827f369f0bc4ce67",
-      "observation_id": "76fc6bb218ce89cb15fef934",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "158f8913f796f1813ada2a58",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -356,8 +402,8 @@
       "title": "Animal Management Officer",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15311&company=cityofboroP",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -384,9 +430,9 @@
         "title": "detail_html"
       },
       "job_id": "767276766d59471bfbcc",
-      "observation_id": "1c00c214ae7a844e760ad1ae",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "0c2b7ba7679e4cb7cd5f37d2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -396,8 +442,8 @@
       "title": "Become School Crossing Supervisor",
       "url": "https://www.boroondara.vic.gov.au/your-council/jobs-and-careers-boroondara/become-school-crossing-supervisor",
       "first_seen_at": "2026-05-29T04:51:29Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 195,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 196,
       "observed_status": "seen_latest_run"
     },
     {
@@ -426,9 +472,9 @@
         "title": "detail_html"
       },
       "job_id": "d4338ad2720313bf2ac9",
-      "observation_id": "44600f7e25215a57096b5eb2",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a107170d196faca07067d1cf",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -438,8 +484,8 @@
       "title": "Casual Maternal & Child Health (MCH) Nurse",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=9733&company=cityofboroP",
       "first_seen_at": "2026-05-29T04:51:29Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 193,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 194,
       "observed_status": "seen_latest_run"
     },
     {
@@ -470,9 +516,9 @@
         "title": "detail_html"
       },
       "job_id": "2e2337a0b67265b3054d",
-      "observation_id": "f923892bd4a4fb309800da66",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a96568e025b9e90bfb104de1",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -482,8 +528,8 @@
       "title": "Casual School Crossing Supervisor (Expression of Interest)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15158&company=cityofboroP",
       "first_seen_at": "2026-07-10T19:39:23Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 143,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 144,
       "observed_status": "seen_latest_run"
     },
     {
@@ -516,9 +562,9 @@
         "title": "detail_html"
       },
       "job_id": "7ccfab825529b314152f",
-      "observation_id": "d5b70a7eea73f17a97513133",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "6520103f79fd26b70e1fc90d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -528,8 +574,8 @@
       "title": "Club Liaison Officer",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15340&company=cityofboroP",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -562,9 +608,9 @@
         "title": "detail_html"
       },
       "job_id": "fcedc497c0e648c80c97",
-      "observation_id": "1fee08dff4544efd760d2430",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "86fb1de0eb5e456b252dcedc",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -574,8 +620,8 @@
       "title": "Functional Analyst (IT Application Analyst)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15180&company=cityofboroP",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -608,9 +654,9 @@
         "title": "detail_html"
       },
       "job_id": "7bd6f941e0b7ffa69e2c",
-      "observation_id": "73c9aa9048310f15efa946ce",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "cb957175d79cc020a69ff60a",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -620,8 +666,8 @@
       "title": "Knowledge Specialist",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15329&company=cityofboroP",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -654,9 +700,9 @@
         "title": "detail_html"
       },
       "job_id": "5a17e23398979b961522",
-      "observation_id": "016197faf98f11c2022fbf15",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "6c82378ec676d81a0aa71491",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -666,8 +712,8 @@
       "title": "Library Officer (Customer Support)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15325&company=cityofboroP",
       "first_seen_at": "2026-11-26T01:41:42Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -700,9 +746,9 @@
         "title": "detail_html"
       },
       "job_id": "aeba531e817cf43a96c4",
-      "observation_id": "58303ed608f027ef82973e99",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "b085822415558074e3db7e0f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -712,8 +758,8 @@
       "title": "Senior Open Space Planner (Strategy)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15294&company=cityofboroP",
       "first_seen_at": "2026-11-29T23:51:17Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 2,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 3,
       "observed_status": "seen_latest_run"
     },
     {
@@ -742,9 +788,9 @@
       },
       "job_id": "69b7a26b411d1e9f94cd",
       "location_text": "Brimbank Community & Civic Centre",
-      "observation_id": "1f31930c48fe084ec25b6519",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "ad5483175fc4ec54873af335",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Brimbank",
       "source_id": "brimbank-pulse",
@@ -755,51 +801,8 @@
       "url": "https://brimbank.pulsesoftware.com/Pulse/job/nzYa1D/Casual-Relief-School-Crossing-Supervisor?source=public",
       "work_type": "Casual",
       "first_seen_at": "2026-10-29T22:36:40Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 33,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 185000.0,
-      "advertised_salary_min": 175000.0,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "Package Employees AUD $175,000.00 - $185,000.00",
-      "classification_status": "salary_only",
-      "closing_date": "2027-01-17",
-      "closing_text": "17/01/2027 11:45 PM AUS Eastern Standard Time",
-      "council_key": "BRIMBANK",
-      "council_name": "Brimbank City Council",
-      "description_excerpt": "Senior Officer (SOE) Contract - Library Shape the Future of Libraries in One of Victoria’s Most Diverse Communities. Reporting to the Manager Community Learning and Participation, this is a significant leadership opportunity to shape the future direction of library services across one of...",
-      "description_hash": "ea83bb2e181d0e0c307c00e72141cbf7",
-      "description_status": "fetched",
-      "evidence": {
-        "salary_text": "AUD $175,000.00 - $185,000.00"
-      },
-      "field_evidence": {
-        "band": "endpoint_json",
-        "closing_date": "endpoint_json",
-        "description": "endpoint_json",
-        "salary": "endpoint_json",
-        "strategy": "platform:pulse",
-        "title": "endpoint_json"
-      },
-      "job_id": "9ae9af7b4e978c4c651e",
-      "location_text": "Brimbank Community & Civic Centre",
-      "observation_id": "c3ef331a0d6b2e2dff37358c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Brimbank",
-      "source_id": "brimbank-pulse",
-      "source_platform": "pulse",
-      "source_strategy": "platform:pulse",
-      "source_url": "https://brimbank.pulsesoftware.com/Pulse/jobs",
-      "title": "Library Unit Manager",
-      "url": "https://brimbank.pulsesoftware.com/Pulse/job/5tvIQ5/Library-Unit-Manager?source=public",
-      "work_type": "SO/SEO Contract",
-      "first_seen_at": "2026-11-29T23:51:17Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 2,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 34,
       "observed_status": "seen_latest_run"
     },
     {
@@ -830,9 +833,9 @@
       },
       "job_id": "12e407104a1e34192032",
       "location_text": "St Albans Community Centre - Princess St St Albans, St Albans Community Centre",
-      "observation_id": "ff2d0e290a72ad1ec2428b6f",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "7f4e1b25deeca23461f38ffa",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Brimbank",
       "source_id": "brimbank-pulse",
@@ -843,8 +846,8 @@
       "url": "https://brimbank.pulsesoftware.com/Pulse/job/0avJGh/Theatre-Technician?source=public",
       "work_type": "Casual",
       "first_seen_at": "2026-11-12T23:23:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 19,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 20,
       "observed_status": "seen_latest_run"
     },
     {
@@ -875,9 +878,9 @@
       },
       "job_id": "97f28426280120436120",
       "location_text": "Works Depot, Operations Centre",
-      "observation_id": "efea2b8836405519bb46ebd8",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "74b2c94bcb84de3f1a82ef31",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Brimbank",
       "source_id": "brimbank-pulse",
@@ -888,52 +891,8 @@
       "url": "https://brimbank.pulsesoftware.com/Pulse/job/BCINNo/Works-Technical-Officer?source=public",
       "work_type": "Permanent Full Time",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 72541.0,
-      "advertised_salary_min": 72541.0,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "$72,541 + Super + Monthly day off Full Time, Maximum term position until Jan 2028 Be part of a su",
-      "band": 4,
-      "classification_status": "explicit_band",
-      "council_key": "CARDINIA",
-      "council_name": "Cardinia Shire Council",
-      "description_excerpt": "Contact Us 1300 787 624 mail@cardinia.vic.gov.au Privacy, copyright, and disclaimer Accessibility Translate this site Cardinia Shire Council acknowledges and pays respect to the traditional custodians of these lands, the Bunurong and Wurundjeri people. logo mono white © 2024 Cardinia Shire...",
-      "description_hash": "bc70ad599b54cdbd36cf2df8da4ed2af",
-      "description_status": "fetched",
-      "evidence": {
-        "band_text": "Classification Band 4",
-        "document_urls": [
-          "https://web.martianlogic.com/smejobsearch/jsponly/downloadFile.jsp?jobAttachmentId=116707"
-        ],
-        "salary_text": "$72,541"
-      },
-      "field_evidence": {
-        "band": "pdf_or_docx",
-        "closing_date": "pdf_or_docx",
-        "description": "pdf_or_docx",
-        "salary": "pdf_or_docx",
-        "strategy": "platform:adlogic_martianlogic",
-        "title": "detail_html"
-      },
-      "job_id": "1ee753bf704d11b15617",
-      "observation_id": "260217bbda4989ed38d7c9ff",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Cardinia",
-      "source_id": "cardinia-adlogic-martianlogic",
-      "source_platform": "adlogic_martianlogic",
-      "source_strategy": "platform:adlogic_martianlogic",
-      "source_url": "https://careers.cardinia.vic.gov.au/our-jobs/",
-      "title": "Administration Officer, Regulatory Services (Building)",
-      "url": "https://careers.cardinia.vic.gov.au/job-details/query/Administration+Officer%2C+Regulatory+Services+%28Building%29/in/Australia/9852092",
-      "first_seen_at": "2026-11-25T02:04:59Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -964,9 +923,9 @@
         "title": "detail_html"
       },
       "job_id": "e8a406688ae6f906d9cf",
-      "observation_id": "f61aa3872a9826baf30fa70c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "adbb8e9243ef3f58d2610eb3",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -976,8 +935,8 @@
       "title": "Civil Maintenance Officer",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/Civil+Maintenance+Officer/in/Australia/9831437",
       "first_seen_at": "2026-10-19T22:10:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 41,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 42,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1010,9 +969,9 @@
         "title": "detail_html"
       },
       "job_id": "1b0f9216be536a7faf90",
-      "observation_id": "76823c8c3a6cdbbdbb522ea4",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1fedc754e1d989e4d7d7206f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -1022,8 +981,8 @@
       "title": "Construction Supervisor",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/Construction+Supervisor/in/Australia/9848380",
       "first_seen_at": "2026-11-18T00:46:52Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1054,9 +1013,9 @@
         "title": "detail_html"
       },
       "job_id": "9ec5b6b065228f7f6989",
-      "observation_id": "35bfd168780857cff960e4d5",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "96f501652f8b42a76b24bc2b",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -1066,8 +1025,8 @@
       "title": "Municipal Building Surveyor",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/Municipal+Building+Surveyor/in/Australia/9852765",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1099,9 +1058,9 @@
         "title": "detail_html"
       },
       "job_id": "f1e182a2d20fe2ecc77e",
-      "observation_id": "ae97d3a0905b1cfb3c7feb4b",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "9b1b8421002bd8ff91dc03e7",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -1111,8 +1070,8 @@
       "title": "Open Space Partnerships Officer",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/Open+Space+Partnerships+Officer/in/Australia/9849848",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1145,9 +1104,9 @@
         "title": "detail_html"
       },
       "job_id": "a1e736be39ae0d6b3a7c",
-      "observation_id": "fab647fc06264315075c1df5",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "9099d7e7853e082a783d4007",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -1157,8 +1116,8 @@
       "title": "Pool Inspector",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/Pool+Inspector/in/Australia/9852751",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1188,9 +1147,9 @@
         "title": "detail_html"
       },
       "job_id": "92d22001ecf106fa5bf3",
-      "observation_id": "bc1423770c076f8f1b58bd9c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "f206e22fe408d69e1b031b0f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Cardinia",
       "source_id": "cardinia-adlogic-martianlogic",
@@ -1200,8 +1159,8 @@
       "title": "School Crossing Supervisor",
       "url": "https://careers.cardinia.vic.gov.au/job-details/query/School+Crossing+Supervisor/in/Australia/9833475",
       "first_seen_at": "2026-10-21T21:26:48Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 39,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 40,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1220,7 +1179,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/1315/Position-Description---Senior-Human-Resources-Business-Partner---PFT-Position-COS262---20261116.PDF?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082717Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=19f467a132a87c10aa9bf0e8b0a3a242e33e4f86a8e210a8d1c7002180dc92bf"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/1315/Position-Description---Senior-Human-Resources-Business-Partner---PFT-Position-COS262---20261116.PDF?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T150009Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=69020e945fdcb916185c32dddd27d9319f12414dd88a6236e52a38d201327722"
         ],
         "salary_text": "$103,320.36 to $114,122.84"
       },
@@ -1233,9 +1192,9 @@
         "title": "detail_html"
       },
       "job_id": "e13b61ad417b7a32313f",
-      "observation_id": "4cfa833ec7b732df5c9cb2c5",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "67aa73593c4d3472bcba6368",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Colac Otway",
       "source_id": "colac-otway-applynow",
@@ -1245,94 +1204,8 @@
       "title": "Senior Human Resources Business Partner",
       "url": "https://colac-otway-shire-council-ext.applynow.net.au/jobs/COS262-senior-human-resources-business-partner",
       "first_seen_at": "2026-11-19T00:04:26Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 116231.0,
-      "advertised_salary_min": 105021.49,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "Salary AUD $105,021.49 - $116,231.00",
-      "classification_status": "salary_only",
-      "closing_date": "2026-12-06",
-      "closing_text": "6/12/2026 11:45 PM AUS Eastern Standard Time",
-      "council_key": "EAST GIPPSLAND",
-      "council_name": "East Gippsland Shire Council",
-      "description_excerpt": "We are East Gippsland Shire East Gippsland is a natural playground with over 21,000 square km of land including ski fields, high country, nine national parks, two significant marine parks, Australia’s largest navigable inland lake system and stunning coastlines included! Business Unit The Assets...",
-      "description_hash": "194bd081ec6e0f7c32860ca2e01bb626",
-      "description_status": "fetched",
-      "evidence": {
-        "salary_text": "AUD $105,021.49 - $116,231.00"
-      },
-      "field_evidence": {
-        "band": "endpoint_json",
-        "closing_date": "endpoint_json",
-        "description": "endpoint_json",
-        "salary": "endpoint_json",
-        "strategy": "platform:pulse",
-        "title": "endpoint_json"
-      },
-      "job_id": "e50ded9694a46198ce5d",
-      "location_text": "Kalimna West",
-      "observation_id": "29ca9532d011f6671bdcce73",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "East Gippsland",
-      "source_id": "east-gippsland-pulse",
-      "source_platform": "pulse",
-      "source_strategy": "platform:pulse",
-      "source_url": "https://eastgippsland.pulsesoftware.com/Pulse/jobs",
-      "title": "Asset Accountant",
-      "url": "https://eastgippsland.pulsesoftware.com/Pulse/job/QwOj5k/Asset-Accountant?source=public",
-      "work_type": "Full-Time - Ongoing",
-      "first_seen_at": "2026-11-12T23:23:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 19,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 41.2,
-      "advertised_salary_min": 41.2,
-      "advertised_salary_period": "hour",
-      "advertised_salary_text": "Hourly Rate AUD $41.20 - $41.20",
-      "classification_status": "salary_only",
-      "closing_date": "2026-12-01",
-      "closing_text": "1/12/2026 11:45 PM AUS Eastern Standard Time",
-      "council_key": "EAST GIPPSLAND",
-      "council_name": "East Gippsland Shire Council",
-      "description_excerpt": "We Are East Gippsland Shire: Nestled in a stunning natural environment, East Gippsland boasts breathtaking landscapes from the ocean to the mountains and has a tight-knit community. East Gippsland Shire Council employs dedicated locals, passionate about supporting the needs of our community. East...",
-      "description_hash": "f242fbeba02e43cd0f791ac2300e4041",
-      "description_status": "fetched",
-      "evidence": {
-        "salary_text": "AUD $41.20 - $41.20"
-      },
-      "field_evidence": {
-        "band": "endpoint_json",
-        "closing_date": "endpoint_json",
-        "description": "endpoint_json",
-        "salary": "endpoint_json",
-        "strategy": "platform:pulse",
-        "title": "endpoint_json"
-      },
-      "job_id": "7fa6e0656ec545373d84",
-      "location_text": "Orbost",
-      "observation_id": "cddbc0749c7b189f7499cd8f",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "East Gippsland",
-      "source_id": "east-gippsland-pulse",
-      "source_platform": "pulse",
-      "source_strategy": "platform:pulse",
-      "source_url": "https://eastgippsland.pulsesoftware.com/Pulse/jobs",
-      "title": "Summer Lifeguard / Customer Service Officer - Orbost Outdoor Pool",
-      "url": "https://eastgippsland.pulsesoftware.com/Pulse/job/786BpU/Summer-Lifeguard-Customer-Service-Officer-Orbost-Outdoor-Pool?source=public",
-      "work_type": "Casual - Seasonal",
-      "first_seen_at": "2026-09-16T21:06:09Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 72,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1352,7 +1225,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtPNm_VBfXqt7qwBoHXbQOht1nLpu94u5WQ5NeTrLs5WfcwnFCBGcca8knfGdvdSVidzwNkeOTp02j-qGTrLfBuZVDM5CIfRX04k3N7Efp_WPeyzFebGNY9xHez8nIhkDuS6va4FYbE2EpDPwjFH3YF797JAD4H5mBTYX-xUZUyJI~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtZ6pYKgWivWICf65mvAu7a5F3oHykNatF9bB_sQVFz-Fr5rhW_-tHyiL0JHD0PsEfnSiUNRGTb6niJGV7MVK1Sk9u2wIs-3YeD-be7wEArcZeQ_9pJu_wVyZsmnDcmwExHXGHBzXp_Ia9kEzwqmhUrlW_l2d7G_hfxVcXeuMBN6w~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$100,338.66"
@@ -1366,9 +1239,9 @@
         "title": "detail_html"
       },
       "job_id": "4a2873f2844c7c194dbd",
-      "observation_id": "ae4816a6c61fa10e66a36d5a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "9c3503a4887facc52522205d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -1378,8 +1251,8 @@
       "title": "Digital Officer",
       "url": "https://careers.frankston.vic.gov.au/jobs/digital-officer-frankston-vic-australia",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1399,7 +1272,7 @@
       "evidence": {
         "band_text": "Band 2",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMt9WpgDgOL35B4pDTRJ_-rNvKe63Lukud4ZFg2agRYhaeetZXpZY6yOUUsDp6IZL0zyYzBw3WqKLR9p5VnZtdfyBdLw4OK66DQareeszIiD1RPzmrKSItKCd7bphNPLo8jkVfgYzdhI3PKpiT4fooNfHHxI2Qoom_CpcpkRBp_kFk~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtKrCqaPl7s1TMUzJ5XSvSiwTaH4Y_3MGJZqlsUFTOLwFPWnoeV9sJ1x2VKQwiSu75Kb8c19BTsLiidKGcCljDr2EvXksx6qOIF8APj4n-RK_Dz0RvJ6HpO7XbYQLFAxkj-DqIkdCyUiAil-_wwHgIrLNE77075nbapcWwSQAHzkg~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$66,896.84"
@@ -1413,9 +1286,9 @@
         "title": "detail_html"
       },
       "job_id": "a84cc75e7fc8a79b30f6",
-      "observation_id": "21280b82e3a51e95b8309b54",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "ec617aa0a50de56f82d3e682",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -1425,8 +1298,8 @@
       "title": "Kitchen Assistant",
       "url": "https://careers.frankston.vic.gov.au/jobs/kitchen-assistant-frankston-vic-australia-d4cde6bf-a251-4822-ad13-cbbeb663ca9f",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1446,7 +1319,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtODsh_yTX-jRVfQRDsk9-zz1AVV2gZFXLtqB_NZwd4ok5a3uLiQ0inhvLiRy3fymR7zosn3V5zje61DE0ORSCd_PTj-rU4avTmzA75HUeO5t-bk1A3VngfaoFqbMe-i_4BEDEwWFB69-x4gEDDKi1_B4tKLDP_Em-opic4ysqTyg~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtF9z5i5hFwvQKWy6UfX2yx-jxLnt4zyo7IUC9R9Fc5QHO1sHJGIwPGqED_piaf43eZ6o_e5qUlzDqNxXHN3UquK-t3OSz7JfLRdUcEBP7PZ6Y_AbnqCZRAs15somg-g9vSriNRHCjew1TbbYtaDaNv3D-K3aOFRQ0cNMOzyZOiOs~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$111,878.12"
@@ -1460,9 +1333,9 @@
         "title": "detail_html"
       },
       "job_id": "450eeb7f237c0e06aa8d",
-      "observation_id": "1fe422b8ee07715da7618a5c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1df0467db0c9e2ac36d9156a",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -1472,8 +1345,8 @@
       "title": "Senior Recreation Planner",
       "url": "https://careers.frankston.vic.gov.au/jobs/senior-recreation-planner-frankston-vic-australia",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1493,7 +1366,7 @@
       "evidence": {
         "band_text": "Band 5",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtIUGxbKE_OElXuUZyvGegCFm4DzEBtha-GX9X5vvMpLTC0sCyknIjyNSeEcgSsTJy_fSQk8dJDYVpA_tyabskCWVM3pOe5pV1Fuvxk6uowErnQlO5h38kuYEts4BvLoECCf8PX2crRO422O2MKspkAzBU_nVF_bU9j-puyDuaJoo~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtnHeEFPQLG2shxpW33FVKgXc6sftVlK6U18RQsguCtagoOyKfJSF2tb8JeZkYe3U_c_bTQWO1BHLX_6I0cptflgAWHzL1IxJt6cn4vCt1bo7bqaDAxqqqInCarogT4mQIvjRHmD7y0BFhrWUcFDd0j4BfDoEiqwUj3qz2-JXe_ok~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$82,567.33"
@@ -1507,9 +1380,9 @@
         "title": "detail_html"
       },
       "job_id": "f38783aa8dd043df3f41",
-      "observation_id": "7c20606d902ef6af5c56c6d9",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "cb031ac4d5adc4a2ff4d8e4b",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -1519,8 +1392,8 @@
       "title": "Senior Youth Worker",
       "url": "https://careers.frankston.vic.gov.au/jobs/senior-youth-worker-frankston-vic-australia",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1540,7 +1413,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtI0bVhExsJVr8SqYbyqLrdGGI9BV-rFiFymTEjq3y_iQOMDcMxF4IE08fhTPrjwpOL5teRBEmEoZXvrMGYjhQArrwCTlVtHl0WlVhVdPYDah860fHpBpEClqerQZmOzu8LCLBLqcGNi5gjO6B7TE_e_OFZs0Ddko8IceR7XXEheg~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtjnRGLCy0CAjSYbYPgpmJ0tH4L7n9EOmTZWz9mxsyHz-ZrfoHJyj9rEQIbHUXcXGf3kWcGXfZL7c08CPB3klvMuOjdt4CtKxKT6AiFNB9n8-5-6NsrSQSKJnWKQr4xWqeA75qr56K0asT69_OPkHDui0-6o_UAJCrVFmvphKrtjM~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$111,878.12"
@@ -1554,9 +1427,9 @@
         "title": "detail_html"
       },
       "job_id": "0d025a6a8de1837812c2",
-      "observation_id": "84c5cc1ef71531bf68deaef8",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "8d8868a4e0ba8f26bf829f62",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -1566,8 +1439,49 @@
       "title": "Team Leader Sport and Recreation",
       "url": "https://careers.frankston.vic.gov.au/jobs/team-leader-sport-and-recreation-frankston-vic-australia",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
+      "observed_status": "seen_latest_run"
+    },
+    {
+      "advertised_salary_max": 146125.0,
+      "advertised_salary_min": 130399.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$130,399 - $146,125 per annum (plus super) Temporary Full Time (January 2027 – January 2028) About Us Located",
+      "band": 8,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-24",
+      "closing_text": "Functional Lead - Business Transformation - Core Systems Replacement (CSR) | Greater Dandenong Council Skip to main content GTranslate...",
+      "council_key": "GREATER DANDENONG",
+      "council_name": "Greater Dandenong City Council",
+      "description_status": "sparse",
+      "evidence": {
+        "band_text": " Band 8",
+        "salary_text": "$130,399 - $146,125"
+      },
+      "field_evidence": {
+        "band": "detail_html",
+        "closing_date": "detail_html",
+        "description": "detail_html",
+        "salary": "detail_html",
+        "strategy": "platform:native_council_custom",
+        "title": "detail_html"
+      },
+      "job_id": "a672a5af30a9ab53fb8d",
+      "observation_id": "c4c4d4ab6718d8ae0fd394b4",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Greater Dandenong",
+      "source_id": "greater-dandenong-native-council-custom",
+      "source_platform": "native_council_custom",
+      "source_strategy": "platform:native_council_custom",
+      "source_url": "https://jobs.greaterdandenong.vic.gov.au/jobs",
+      "title": "Functional Lead Business Transformation Core Systems Replacement Csr",
+      "url": "https://jobs.greaterdandenong.vic.gov.au/jobs/functional-lead-business-transformation-core-systems-replacement-csr",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1593,9 +1507,9 @@
         "title": "detail_html"
       },
       "job_id": "7b10b3db409c24560ee8",
-      "observation_id": "92526e9ca1565140de10e5d0",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "262ef0f4f2d29803f56f2eb6",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Dandenong",
       "source_id": "greater-dandenong-native-council-custom",
@@ -1605,8 +1519,49 @@
       "title": "Maternal and Child Health Mch Nurse Relievers",
       "url": "https://jobs.greaterdandenong.vic.gov.au/jobs/maternal-and-child-health-mch-nurse-relievers",
       "first_seen_at": "2026-05-29T04:51:29Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 195,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 196,
+      "observed_status": "seen_latest_run"
+    },
+    {
+      "advertised_salary_max": 95116.0,
+      "advertised_salary_min": 82392.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$82,392 - $95,116 pro-rata, per annum",
+      "band": 5,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-15",
+      "closing_text": "Applications close: 5pm, Tuesday, 15 December 2026 Further information: Maria Lara, 0498 445 108 Apply Now Jobs - Main Latest Jobs Applica",
+      "council_key": "GREATER DANDENONG",
+      "council_name": "Greater Dandenong City Council",
+      "description_status": "sparse",
+      "evidence": {
+        "band_text": " Band 5",
+        "salary_text": "$82,392 - $95,116"
+      },
+      "field_evidence": {
+        "band": "detail_html",
+        "closing_date": "detail_html",
+        "description": "detail_html",
+        "salary": "detail_html",
+        "strategy": "platform:native_council_custom",
+        "title": "detail_html"
+      },
+      "job_id": "308e6eb5316d6d03c4c7",
+      "observation_id": "84f684c19ad0392f8dfd2e3d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Greater Dandenong",
+      "source_id": "greater-dandenong-native-council-custom",
+      "source_platform": "native_council_custom",
+      "source_strategy": "platform:native_council_custom",
+      "source_url": "https://jobs.greaterdandenong.vic.gov.au/jobs",
+      "title": "Organisation Development Officer",
+      "url": "https://jobs.greaterdandenong.vic.gov.au/jobs/organisation-development-officer",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1634,9 +1589,9 @@
         "title": "detail_html"
       },
       "job_id": "d6aded4c9285524e2b0a",
-      "observation_id": "fc7de8096cf5da532166f613",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "6afa9cc46ed8aa121de14e5f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Dandenong",
       "source_id": "greater-dandenong-native-council-custom",
@@ -1646,8 +1601,8 @@
       "title": "Plant Operator Open Space Mowing",
       "url": "https://jobs.greaterdandenong.vic.gov.au/jobs/plant-operator-open-space-mowing",
       "first_seen_at": "2026-06-19T06:20:30Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 17,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 18,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1666,7 +1621,7 @@
       "evidence": {
         "band_text": "Band 3",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtsfhP7A9SeN0RCVHZ742rX1lsGXX0qAhefBMjGse1gdACIVQSCPM-tmy6J5f1tXdTQokatERw9r8e2i0Ggy6wDdiTYoX0upBiJWz1_uL2UK3X_9ERDmpxysPX1kpbQFKncSnAZfCKG-ju5uM1VLeEl8pBhkbZ3Zhurq3kePypf5I~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt9EihyuwmXCCltp6roAwWuSAawwJQbtkLxToKTuq-6OwouTdxSY_ecUJhVchNPKokBxCVvnAoOPl5C-goUqseRq1Yx7CVaNj5nzTWlnkJ8NvBf7UtuJUGPB7dO3k9eng5-i-9BsZ6GVoexYnc2DJuf36ZaY4ChNzI5iW41Iffio4~"
         ],
         "salary_text": "$70,838.95"
       },
@@ -1679,9 +1634,9 @@
         "title": "detail_html"
       },
       "job_id": "746e0ac6afe0d6b8939c",
-      "observation_id": "5c992b5a5e843f82c0a34aa2",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "39f39ada532f44e19d10f57e",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1691,8 +1646,8 @@
       "title": "Cleaning and Maintenance Officer Bellarine Arts Centre",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500980/cleaning-and-maintenance-officer-bellarine-arts-centre",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1711,7 +1666,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtvViLFFYdSj1am31W7Nu-B6R7CufbbxUjFFXWfNiv1ugNXh7HwNm63g-VY00XegbLYE_r6fgxIaB0MWweemWXGu3-hvCdzkLOa9O59pXAgf94XS9BVDf71nJ2CCzT1GPhVAjGZSe1YzGtBEaS1GkSsZWRd1s5TsxryJK_XjHFVJU~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtMiJl1gYIu_taAwjFkwE3R9OEibBvYSJB_qyF4JuxBSsatarFmupgKjGE_xMc7Xt5GXt2f8e855cSNwLXkp6Yf4-kek8RYuYnAYa4w-w1XXStN6Sd4GypTnJBIghF641vECDTu9qe-B4ZFKH-pW0Ypgcgl_HMHWhS1Q4FvZbtJEg~"
         ],
         "salary_text": "$200"
       },
@@ -1724,9 +1679,9 @@
         "title": "detail_html"
       },
       "job_id": "037e06b916382522babc",
-      "observation_id": "e0a59e12e78dbbd6550c365c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "fa49fdac78df584055b37d78",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1736,8 +1691,8 @@
       "title": "Contracts Officer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500927/contracts-officer",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1756,7 +1711,7 @@
       "evidence": {
         "band_text": "Band 8",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtM9drEecNefyP6mfPi-o0oPjh6mnaTeUh9fn1geMYi4DlfglPFO35rQEEDZwhoKqNfOM6VLqkkMny4kFfTEhkbpNQCW63XtOrs0s-XFfhj2pQRR3oPNPelPqtoqbPUjP3dhQOiu-g7DgH3u9STb76GVokXYAOJeUv8OfBBdzdbY4~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt0XsLEgYzFlelU0oyTMbvpzIQNlcWrVuuBdxba9VIg8EEOTlE8buOx2hvu4sokLzM20SmfY9FiNGUAql_2NeFyV-514goHkFPT2WCjRUMOtHJ8B-JmEz4RMarzH9zoa-3hmYJtWh5Oh8sx3Fny1CeU3JUewMrWAINZ15sSQdOIDQ~"
         ],
         "salary_text": "$200"
       },
@@ -1769,9 +1724,9 @@
         "title": "detail_html"
       },
       "job_id": "e10772af407161dc29b5",
-      "observation_id": "c256afd2a491870ba140c7a3",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "61ee3e962919b999c3478928",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1781,8 +1736,8 @@
       "title": "Coordinator Continuous Improvement",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500891/coordinator-continuous-improvement",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1801,7 +1756,7 @@
       "evidence": {
         "band_text": "Band 5",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt_Qp6c0sIsMQm30RuUh9Xsj2J1BbnXUJOxUV_LVyA9wAyzIewjjpFmvs5xvZIVzaevndmRbxdd-EB2jQNUL6WGqStG5IBNXZdmGujqiSa0vuiUOFHPSwLyMl1cftX4l2kL8Zz6L50UQuKevX6uDDBdoiGft7vj3x8pJoI8BhLzE4~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt_aKWlxSxNLOtGdK-5ZHsOlhNUifK-E587-2OwMMgOxaPeOt3x0oDs6pXAvrQvg2VmAuigukQuJHKDQ4jDLnzovaCdYsBEZWkvBd7o_VoyNl3FgGMltp3ad4Z4XMYd4XSCKLQj9SZfxM6eAjGoQBlEY3uqQ7boh8Kt72j_m8WQyI~"
         ],
         "salary_text": "$83,436.03"
       },
@@ -1814,9 +1769,9 @@
         "title": "detail_html"
       },
       "job_id": "19a204f51c127b886d48",
-      "observation_id": "6e2d49ef644346ac32ee11a3",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "5fabe49c3a0d05f9aba16385",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1826,8 +1781,8 @@
       "title": "Customer Service Coordinator Linda Mcgill Aquatic Centre",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500841/customer-service-coordinator-linda-mcgill-aquatic-centre",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1846,7 +1801,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtlkWnxwoOFkQRn3p9tefq4xGZqvj-8dURAC4xYb4J_Elw4NoHAMSVNDrlHlcFbFH-F754nqr13T3k_200sZ_imTJTMNRuoa1ZQHGzxjjjtUAPt-WVCwjdV_zvGzDoOVchlf8Xq4EETZ1EXXTcNnfzQ_z1GbHSfZ82ObJBf44q-VQ~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtiwsBH2hboBkBQuUFmS6Adi7geXf6imYSnAnBtsNUMJkfXfRAGcOoYWkf715K0vROzS6D6ZVgVhk1Oa_pW3vMGNVjEoR0qw2ljsQCZI8CzjGFZLtPFVcr68VINvle21Kj6u_53Soq7rNtRtHLMH_-8wn896W6kMvtL-3DX6er6I0~"
         ],
         "salary_text": "$98,633.63"
       },
@@ -1859,9 +1814,9 @@
         "title": "detail_html"
       },
       "job_id": "0594c1ead7b9e1caec48",
-      "observation_id": "499cae0898dc5912e58b5ccf",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "491dd9b249206b3e4a8c0d12",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1871,8 +1826,8 @@
       "title": "Design Engineer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500969/design-engineer",
       "first_seen_at": "2026-11-28T01:15:56Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1891,7 +1846,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtSRh2Y3nem8YvfwkTpw08nrBtenPuiSVRkRbDSyEQ0C-L2w9eaqhnKEQXSlOZ11DJoYm__XmzSvWlAO7L0ElfxMAhHCutQHzg2ytU1JHewRML2PI9TaPlmEy7PDmXmwO_LJOa5H8l3X53inLfBbUfDxmrfR5dFdJPrpIWDsa26_w~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtFkTqK4hsCbYmvzwWEb-XysUpxBo240q2kRwUdZxceOQr6akLcc514DBaTY1YbZh29ttsESadslANhIWAX5HFghI5wzeKgvGu1UinrGsmL19eZOp4qrq-KJ4w6CScAMaCWLjbopYehb4ga2NC7vjdwGd5dA7e-CxOS-T6lpZEU44~"
         ],
         "salary_text": "$109,342.91"
       },
@@ -1904,9 +1859,9 @@
         "title": "detail_html"
       },
       "job_id": "4a9f6aa3ebe9224b835b",
-      "observation_id": "b799ab86de775fa00ae127da",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a732654b96281d3109d00bbf",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1916,8 +1871,8 @@
       "title": "Family Support Officer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500625/family-support-officer",
       "first_seen_at": "2026-09-21T21:51:17Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 14,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 15,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1936,7 +1891,7 @@
       "evidence": {
         "band_text": "Band 3",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtn0Oy51uH7O8uOX1GumzCvjM9g9iYG4RmzLE-wXewPsA4nIoY7NGm0cht2xToOLDE1VMOjNpxaNf0UGOpjAWlszR8Ab9KFkBiBfkRn9DxbCVTEY44kfDM92t8WkYnhhlL5L4XGfCu1kokvXHVZ7FyXxeSL4gMLJ0H9Nw8LKnVm5Q~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtyS15nt0vL6T9cHMIvjgcp5QDjvAUEdKJ3SACKMLX0LV5YtCHHfvwq2BKnE_eZohqC4rETkjLP_2I2ia56yZEhVNwSoV_RBD4U8sIl4LwuJ5LEQ29tVyPWxLf5A-YW9bylzFhk35-V_y3nRPK-o8XZgFPjliGXigcQEHn1xiUNk8~"
         ],
         "salary_text": "$70,838.95"
       },
@@ -1949,9 +1904,9 @@
         "title": "detail_html"
       },
       "job_id": "e921677f3e67a169f269",
-      "observation_id": "509ecc73ca2da0a75f81a460",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "0757feb947f91b76b7a590c2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -1961,8 +1916,8 @@
       "title": "Heavy Plant Operator",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500957/heavy-plant-operator",
       "first_seen_at": "2026-11-28T01:15:56Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1979,7 +1934,7 @@
       "description_status": "document",
       "evidence": {
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtstpgpgCMbclFLErWKQrR6V2aRGy68j5lgLd25eZ04iULLfVaxyN4MDysfRmPtdxyLNdCB-g6orBN0VWnHU6vVZOhbNFirQ7TqMvJbgwq0yioPpmIvINvn2BPCdu8dUnPa_tgsQHORoP_EFdiToV5ZKE2HvRbBEzSGLW5hXt5sf8~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtuzOkHaxy8gO6X12EO6eJK11oxHfBiRBhiKEqQOaiH8M6ZPYJbL8m2T6q32eVTTdJuaqiAwLXFEd_sLIZ2_RX15bQ__eoZjNUI2ZBawNtpspsE-8f3sWgZFo2q2jfPNeAFzuDjuFoW8eFB5JIpc62cWFsKD1gzw_IHpHXHNlrLBM~"
         ],
         "salary_text": "$198,852"
       },
@@ -1992,9 +1947,9 @@
         "title": "detail_html"
       },
       "job_id": "d642f7f25ce0a68bef92",
-      "observation_id": "364c96f0341b796f012cfe44",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "76065c87fde601bdb9f5ab57",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -2004,7 +1959,52 @@
       "title": "Manager Planning and Growth",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500984/manager-planning-and-growth",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
+      "observed_status": "seen_latest_run"
+    },
+    {
+      "advertised_salary_max": 200.0,
+      "advertised_salary_min": 200.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$200M, we pick up 10 million bins per year, and care for 190,000 public trees and 2,200 hectar",
+      "band": 5,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-13",
+      "closing_text": "Applications close: 13 Dec 2026 11:55 PM AUS Eastern Daylight Time Back to search results Apply now Refer a friend Whatsapp Facebook Linke",
+      "council_key": "GREATER GEELONG",
+      "council_name": "Greater Geelong City Council",
+      "description_excerpt": "Position Description",
+      "description_status": "document",
+      "evidence": {
+        "band_text": "Band 5",
+        "document_urls": [
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtS4q81K4vCBAASX3-GtCFn3YhGjE0P1NWmGfbpv19xvBIGL6J4Fr5X4V8y4F2rv5z10Mv1ZLICoiF5AU5bq7G6lCO5y1sGDNzSlngcB9aIFGJPvBtsikGnCKA726VmoDGWkiuhOWsBO_1NjHuk4cQltsUxJSvN0q3NiclYXtLsWg~"
+        ],
+        "salary_text": "$200"
+      },
+      "field_evidence": {
+        "band": "pdf_or_docx",
+        "closing_date": "pdf_or_docx",
+        "description": "pdf_or_docx",
+        "salary": "pdf_or_docx",
+        "strategy": "platform:pageup",
+        "title": "detail_html"
+      },
+      "job_id": "35b485f635908fdf3a11",
+      "observation_id": "37f52222c3ec3c5b5e61f022",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Greater Geelong",
+      "source_id": "greater-geelong-pageup",
+      "source_platform": "pageup",
+      "source_strategy": "platform:pageup",
+      "source_url": "https://careers.pageuppeople.com/887/cw/en/listing/",
+      "title": "Parks Landscape Standards Officer",
+      "url": "https://careers.pageuppeople.com/887/cw/en/job/500947/parks-landscape-standards-officer",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
       "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
@@ -2024,7 +2024,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMttUev3FMK8dNNeWlxh1uyKX2JP3QRrr0Db1IckQHp7HRgTxUZsmcw36lbgbZAVWCrAcj-oxWJjTnfNQZxallGtqlm8hdVhkqNif6OGrEVczgA-4dJ40uVLMvs9n2Qvi_yCRpSMkaFzkOYoCIFPqeCxy2SoQcqIDo3NmLRY8mL3YQ~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt1AJt6RAWQf_hoI1OwUm4VmXgCT5_qr_TxmDLJNu5YTBbxTGCOeYRm1Y08tK5L0yMR-L9M4qajUNARlv5on0fwnmr_iKRDKjs8_anc4fiAT488TJ-_c0B-0cPz2UUDFI0o8HQRmS3xvj0uZuvwotkHFPRbb2Ihhhlnw5l_Hm_7yA~"
         ],
         "salary_text": "$109,342.91"
       },
@@ -2037,9 +2037,9 @@
         "title": "detail_html"
       },
       "job_id": "c13fc9e26b3d04b647bd",
-      "observation_id": "5f07ce01be7dcb1f36dfe7d4",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "57e2fdc710558bb33fb4133c",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -2049,8 +2049,8 @@
       "title": "Reconciliation Action Plan Project Officer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500916/reconciliation-action-plan-project-officer",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2069,7 +2069,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtuoj4LpHRRPTn9i9hDNlrN8-pAAh7S7-n4g1HSJIako6qAW5CtCZzJEjUZt9p44NWJlPoWeBZ2s5OHblI3vzEXrXoN92l08KiqCXgLBxt7RjIybBThG8iW6mDvBZUPETt04rE4iBB93LGdcvk9fA6mknZk4p64aUnShXKOmvqtsA~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtwvN632HlCohbIZ0LQ8q1egveNUKvUTR76Waq9isFlMO0kI4i9VsMz2iQNVjT0IhoStX86FfMSbcf_lj_IY8rqFuq-MufVOIqCluyByTvNOddIkNo4Wh5I6JP_jvZXZE-CPbLiF81lRoyJjju3PZsKANrg78z8edAf7mNwRzt098~"
         ],
         "salary_text": "$98,633.63"
       },
@@ -2082,9 +2082,9 @@
         "title": "detail_html"
       },
       "job_id": "a4c02405eaa7b7140bcd",
-      "observation_id": "4a09e5ee5786c631b610fe5c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "f21804aea159085348633eff",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -2094,53 +2094,8 @@
       "title": "Tourism Digital Marketing Officer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500981/tourism-digital-marketing-officer",
       "first_seen_at": "2026-11-25T02:04:59Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 7,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 83436.03,
-      "advertised_salary_min": 83436.03,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "$83,436.03 pa plus super",
-      "band": 5,
-      "classification_status": "explicit_band",
-      "closing_date": "2026-12-02",
-      "closing_text": "Applications Close 2 Dec 2026 at 11:55 PM Click the Apply button to submit your application or find out more about this opportunity. If we",
-      "council_key": "GREATER GEELONG",
-      "council_name": "Greater Geelong City Council",
-      "description_excerpt": "Position Description",
-      "description_status": "document",
-      "evidence": {
-        "band_text": "Band 5",
-        "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtK42HQCZLBEyCb3qVFg3fHNkOKMBNagtV-SsC5woGDHWzetvcmHJE_lT5l1vt6vUmQ6G2ZucJvIB8nmXLVXWiId-Ynj_Q0LsjcCXbAMkDQMFiI5wgd74bQApKwz5V7ir6JMVfjSL3NpeP1sJXBph1VVhDwqa_Pmc_4Mq3DukJqCk~"
-        ],
-        "salary_text": "$83,436.03"
-      },
-      "field_evidence": {
-        "band": "pdf_or_docx",
-        "closing_date": "pdf_or_docx",
-        "description": "pdf_or_docx",
-        "salary": "pdf_or_docx",
-        "strategy": "platform:pageup",
-        "title": "detail_html"
-      },
-      "job_id": "d550f0264044264456a7",
-      "observation_id": "bf0208e766aac7b709c70c57",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Greater Geelong",
-      "source_id": "greater-geelong-pageup",
-      "source_platform": "pageup",
-      "source_strategy": "platform:pageup",
-      "source_url": "https://careers.pageuppeople.com/887/cw/en/listing/",
-      "title": "Venue Operations Team Leader",
-      "url": "https://careers.pageuppeople.com/887/cw/en/job/500944/venue-operations-team-leader",
-      "first_seen_at": "2026-11-19T00:04:26Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2171,9 +2126,9 @@
       },
       "job_id": "41a78273e2af9992b528",
       "location_text": "Morwell",
-      "observation_id": "b7f615e574712f54a33e96f3",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "9bc7f5d87c9a018be19737b7",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2184,8 +2139,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/6Iu3Cp/Asset-Protection-Administration-Officer?source=public",
       "work_type": "Part Time - Temporary",
       "first_seen_at": "2026-11-26T01:41:42Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2216,9 +2171,9 @@
       },
       "job_id": "e138692c65e138e765f6",
       "location_text": "Morwell",
-      "observation_id": "7d566abd91991721211edad4",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "3d4c69519db9b565eedb39e7",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2229,8 +2184,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/Q44uit/Business-Optimisation-Officer?source=public",
       "work_type": "Full Time Employee",
       "first_seen_at": "2026-11-18T00:46:52Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 14,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 15,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2261,9 +2216,9 @@
       },
       "job_id": "35c455f23ce835cd39e6",
       "location_text": "Morwell",
-      "observation_id": "5aa63de00a7807bbf233641a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "2ad2258b869e6409ca025a77",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2274,8 +2229,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/mlxokn/Coordinator-Asset-Planning?source=public",
       "work_type": "Full Time Employee",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2306,9 +2261,9 @@
       },
       "job_id": "755c680a214983ba634b",
       "location_text": "Morwell",
-      "observation_id": "01cec749f4467084fcb919ea",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "be8aaa040421e72119ffe67f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2319,8 +2274,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/PcYUaR/Economic-Development-Officer?source=public",
       "work_type": "Full Time - Temporary",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2349,9 +2304,9 @@
       },
       "job_id": "dbfa045f0ed8c1461aa5",
       "location_text": "Across Latrobe City",
-      "observation_id": "9a2283a20d0c4cac2fe93883",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "5e065247486c849f4041caf7",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2362,8 +2317,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/uyz0CP/School-Crossing-Supervisor?source=public",
       "work_type": "Casual Employee",
       "first_seen_at": "2026-07-31T19:41:11Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 116,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 117,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2394,9 +2349,9 @@
       },
       "job_id": "16014cc59aa60862564e",
       "location_text": "Traralgon",
-      "observation_id": "c5b7762a1bb28da3ad7e069b",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "9e609be58ee68db221d53adb",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -2407,8 +2362,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/o1NMZJ/Theatre-Technician?source=public",
       "work_type": "Casual Employee",
       "first_seen_at": "2026-11-12T23:23:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 19,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 20,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2437,9 +2392,9 @@
       },
       "job_id": "e7e25fb1c8e317430d30",
       "location_text": "Wedderburn",
-      "observation_id": "a28041b65a9db906c3e6b517",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "e93a3c778539298a154dd7e2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Loddon",
       "source_id": "loddon-pulse",
@@ -2450,8 +2405,49 @@
       "url": "https://loddon.pulsesoftware.com/Pulse/job/6MrZy1/Procurement-Specialist?source=public",
       "work_type": "Full Time",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
+      "observed_status": "seen_latest_run"
+    },
+    {
+      "advertised_salary_max": 93280.0,
+      "advertised_salary_min": 81006.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$81,006 to $93,280 per annum + 12% Super + ADO Salary offered will depend on level of skills and experience",
+      "band": 5,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-03",
+      "closing_text": "Closing Date: 3 Dec 2026 AEDT Full Time Fixed term Position Band 5 - Salary Range $81,006 to $93,280 per annum + 12% Super + AD",
+      "council_key": "MELTON",
+      "council_name": "Melton City Council",
+      "description_status": "sparse",
+      "evidence": {
+        "band_text": "Position Band 5",
+        "salary_text": "$81,006 to $93,280"
+      },
+      "field_evidence": {
+        "band": "detail_html",
+        "closing_date": "detail_html",
+        "description": "detail_html",
+        "salary": "detail_html",
+        "strategy": "platform:applynow",
+        "title": "detail_html"
+      },
+      "job_id": "ff8bb7ac1d8aa1b8d470",
+      "observation_id": "bb3995d1ba299555bc315f7d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Melton",
+      "source_id": "melton-applynow",
+      "source_platform": "applynow",
+      "source_strategy": "platform:applynow",
+      "source_url": "https://meltoncity-external.applynow.net.au/",
+      "title": "Building Compliance and Essential Safety Maintenance Officer",
+      "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1944-building-compliance-and-essential-safety-maintenance-officer",
+      "first_seen_at": "2026-11-20T23:50:31Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 11,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2479,9 +2475,9 @@
         "title": "detail_html"
       },
       "job_id": "74bb6874647dbf8356b2",
-      "observation_id": "6843f58bcc30b126838d1c02",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "3b34ca837c966a3b295f7139",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2491,8 +2487,8 @@
       "title": "Centre Concierge Officer",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1957-centre-concierge-officer",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2520,9 +2516,9 @@
         "title": "detail_html"
       },
       "job_id": "0c06c1f81a11a0fd971c",
-      "observation_id": "a8bf3012df4bcaa21f0d0932",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "455990ec3f4d66104953e3ed",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2532,8 +2528,8 @@
       "title": "Centre Management Officer",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1958-centre-management-officer",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2561,9 +2557,9 @@
         "title": "detail_html"
       },
       "job_id": "a7cfc38c36831f8e5707",
-      "observation_id": "9836cd52e1b02ba1a5e1c523",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "e0b25abd9b1ce6e4e3a4856f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2573,8 +2569,8 @@
       "title": "Library Customer Service Supervisor - Weekends",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1946-library-customer-service-supervisor-weekends",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2600,9 +2596,9 @@
         "title": "detail_html"
       },
       "job_id": "be37710fc400a042cc14",
-      "observation_id": "26d4df7165d51264aa037093",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "bbd306f8cec96c832c36a2af",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2612,8 +2608,8 @@
       "title": "Maternal and Child Health Nurse - Sleep Settling Program",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1947-maternal-and-child-health-nurse-sleep-settling-program",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2641,9 +2637,9 @@
         "title": "detail_html"
       },
       "job_id": "ec743536ddb229ffbb17",
-      "observation_id": "e8057cbd1bd67d4fc88a04e8",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "c786b48b670e67b18159f425",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2653,23 +2649,25 @@
       "title": "Parks Officer",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1950-parks-officer",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
-      "advertised_salary_max": 130837.0,
-      "advertised_salary_min": 128589.0,
+      "advertised_salary_max": 142788.13,
+      "advertised_salary_min": 127546.85,
       "advertised_salary_period": "year",
-      "advertised_salary_text": "$128,589 to $ 130,837 per annum + 12% Super + ADO Salary offered will depend on level of skills and experience",
-      "classification_status": "salary_only",
-      "closing_date": "2026-12-01",
-      "closing_text": "Closing Date: 1 Dec 2026 AEDT Full Time Permanent Position Band PSFO - Salary Range $128,589 to $ 130,837 per annum + 12% Super",
+      "advertised_salary_text": "$127,546.85 to $142,788.13 per annum + 12% Super + ADO Salary offered will depend on level of skills and experience",
+      "band": 8,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-16",
+      "closing_text": "Closing Date: 16 Dec 2026 AEDT Full Time Permanent Position Band 8 - Salary Range $127,546.85 to $142,788.13 per annum + 12% Su",
       "council_key": "MELTON",
       "council_name": "Melton City Council",
       "description_status": "sparse",
       "evidence": {
-        "salary_text": "$128,589 to $ 130,837"
+        "band_text": "Position Band 8",
+        "salary_text": "$127,546.85 to $142,788.13"
       },
       "field_evidence": {
         "band": "detail_html",
@@ -2679,21 +2677,21 @@
         "strategy": "platform:applynow",
         "title": "detail_html"
       },
-      "job_id": "67cdb029012681cfbecf",
-      "observation_id": "92c9eedda3de6b8e6ea34278",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "job_id": "909709a5f35b9bff1490",
+      "observation_id": "f195e7ec9d283fb49a6fb8f5",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
       "source_platform": "applynow",
       "source_strategy": "platform:applynow",
       "source_url": "https://meltoncity-external.applynow.net.au/",
-      "title": "Preschool Field Officer",
-      "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1934-preschool-field-officer",
-      "first_seen_at": "2026-11-18T00:46:52Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 14,
+      "title": "Property Coordinator",
+      "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1960-property-coordinator",
+      "first_seen_at": "2026-12-02T14:58:37Z",
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 1,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2721,9 +2719,9 @@
         "title": "detail_html"
       },
       "job_id": "bd5c4b048a8c640a9ab9",
-      "observation_id": "c003751f2634e3664d49934d",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "6f2744a5358a8b60c1202e83",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2733,8 +2731,8 @@
       "title": "Senior Events Officer",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1953-senior-events-officer",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2762,9 +2760,9 @@
         "title": "detail_html"
       },
       "job_id": "e43f93c4f99bc775e7be",
-      "observation_id": "79336d890116b1fd8a297800",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "87785db4195521d0c5c4db3b",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -2774,8 +2772,8 @@
       "title": "Team Leader Engagement & Activation",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1949-team-leader-engagement-activation",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2794,7 +2792,7 @@
       "evidence": {
         "band_text": "Band 5",
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/0004/Position-Description---Animal-Management-and-Local-Laws-Officer---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082707Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=ae15ae79b291c1b647be02a3ad4a86d51d539608582e071ba1862a3ddf85f7b5"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/0004/Position-Description---Animal-Management-and-Local-Laws-Officer---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T145956Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=a319112a9602e80676673b0cc50ace42daa02bb99ba55dddbf3f5ae2726a0bde"
         ],
         "salary_text": "$86k - $97k"
       },
@@ -2807,9 +2805,9 @@
         "title": "detail_html"
       },
       "job_id": "a7c2d9bf82f5b8a598e0",
-      "observation_id": "326f516e36e84268d2b1039a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "89e0cdafe2ea46abed1fb5ce",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -2819,8 +2817,8 @@
       "title": "Animal Management and Local Laws Officer",
       "url": "https://applynow.net.au/jobs/MER10170-animal-management-and-local-laws-officer",
       "first_seen_at": "2026-11-19T00:04:26Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2837,7 +2835,7 @@
       "description_status": "document",
       "evidence": {
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3293/5143/Position-Description---Manager-Early-Years-and-Youth---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082652Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=e90d45ca5ce3922e06d26e1801c95fd2ba833afb824a3ddac4234801b9f5ff49"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3293/5143/Position-Description---Manager-Early-Years-and-Youth---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T145941Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=0e68eced017d3cc365c90ff72ddbd1cf6d0c6973487e4aea93f7ae5435d2d35d"
         ],
         "salary_text": "$13"
       },
@@ -2850,9 +2848,9 @@
         "title": "detail_html"
       },
       "job_id": "43d56a38e1a2ccf46d09",
-      "observation_id": "23ca5eeb9973892c39a391c5",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1685106924a02361edcaf68b",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -2862,8 +2860,8 @@
       "title": "Manager Early Years and Youth",
       "url": "https://applynow.net.au/jobs/MER10174-manager-early-years-and-youth",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2880,7 +2878,7 @@
       "description_status": "document",
       "evidence": {
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3295/6984/Position-Description---Maternal-and-Child-Health-Nurse---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082712Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=704b54cb428737e73498bb9cdf6a2662ac14c02c21c62f793bde1bface52f755"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3295/6984/Position-Description---Maternal-and-Child-Health-Nurse---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T150004Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=55d9a8b9c78af56e7c556da9b536b39eeb69fa91c0f481d78c7ea6beb8d9dd9c"
         ],
         "salary_text": "$71.22"
       },
@@ -2893,9 +2891,9 @@
         "title": "detail_html"
       },
       "job_id": "172413eaef04f8db142e",
-      "observation_id": "5063b482a94daec9f505923a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "56140146ffac725cb4fff90c",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -2905,53 +2903,8 @@
       "title": "Maternal and Child Health Nurse",
       "url": "https://applynow.net.au/jobs/MER10176-maternal-and-child-health-nurse",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 46.0,
-      "advertised_salary_min": 43.0,
-      "advertised_salary_period": "hour",
-      "advertised_salary_text": "$43 - $46 per hour + Super + 25% Casual Loading About Merri-bek City Council Merri-bek City Council",
-      "band": 4,
-      "classification_status": "explicit_band",
-      "closing_date": "2026-12-07",
-      "closing_text": "Closing Date: 7 Dec 2026 AEDT Casual position Comprehensive training and ongoing support provided Salary: $43 - $46 per hour +",
-      "council_key": "MERRI BEK",
-      "council_name": "Merri-bek City Council",
-      "description_excerpt": "1 1 Date Created: Date Modified: Date Approved: Date Printed: Position number: 0774 Classification: Band 4 EA: Moreland City Council Enterprise Agreement Directorate: City Infrastructure Branch: Amenity and Compliance Unit: Amenity and Compliance Reports to: Unit Manager Compliance Operations...",
-      "description_status": "document",
-      "evidence": {
-        "band_text": "Band 4",
-        "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3296/8974/Position-Description---Parking-and-Road-Safety-Officer---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082704Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=501a6f94b86aa140af8e1d86eed5987115ed83752e3307bcbcc81f0fb1ea6ab2"
-        ],
-        "salary_text": "$43 - $46"
-      },
-      "field_evidence": {
-        "band": "pdf_or_docx",
-        "closing_date": "pdf_or_docx",
-        "description": "pdf_or_docx",
-        "salary": "pdf_or_docx",
-        "strategy": "platform:native_council",
-        "title": "detail_html"
-      },
-      "job_id": "e127e6f89c76f822a63d",
-      "observation_id": "56b2d50cfbc805008e783dd9",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Merri-bek",
-      "source_id": "merri-bek-native-council",
-      "source_platform": "native_council",
-      "source_strategy": "platform:native_council",
-      "source_url": "https://www.merri-bek.vic.gov.au/jobs",
-      "title": "Parking and Road Safety Officer",
-      "url": "https://applynow.net.au/jobs/MER10181-parking-and-road-safety-officer",
-      "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -2970,7 +2923,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3295/7703/Position-Description---Project-and-Engagement-Officer---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082657Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=cda4ca61159c62b34b854e7cc066445a2df6ae2b085188f07c4ce508547a6c91"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3295/7703/Position-Description---Project-and-Engagement-Officer---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T145948Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=4587c1f99e21d8733dd8365cf2be14b0acf779692939f2ab101fcfda0f5462a0"
         ],
         "salary_text": "$102k - $111k"
       },
@@ -2983,9 +2936,9 @@
         "title": "detail_html"
       },
       "job_id": "44c6bd194e31e80f20f5",
-      "observation_id": "c11639095f8e8b0bb0042223",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "46e1baeda8dbc8e1865661cf",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -2995,8 +2948,8 @@
       "title": "Project and Engagement Officer",
       "url": "https://applynow.net.au/jobs/MER10178-project-and-engagement-officer",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3015,7 +2968,7 @@
       "evidence": {
         "band_text": "Band 1",
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/0149/Position-Description---School-Crossing-Supervisor---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082709Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=5986fd21ce9dc18d2da66fb8b693c0eb0bbfff26e16a85f468e7dc7c490bfc3e"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3292/0149/Position-Description---School-Crossing-Supervisor---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T150000Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=f774400adba8d3f767d7bfd96abd5596b264a7cabe084f891b6d36bbb38d97e4"
         ],
         "salary_text": "$38"
       },
@@ -3028,9 +2981,9 @@
         "title": "detail_html"
       },
       "job_id": "7986851576f2782e61ea",
-      "observation_id": "a8189bed78709d1a792774f1",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "d50091cc02559b3d430e9dff",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -3040,8 +2993,8 @@
       "title": "School Crossing Supervisor",
       "url": "https://applynow.net.au/jobs/MER10171-school-crossing-supervisor",
       "first_seen_at": "2026-11-19T00:04:26Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3060,7 +3013,7 @@
       "evidence": {
         "band_text": "Band 5/6",
         "document_urls": [
-          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3296/7798/Position-Description---Urban-Planner---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261201%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T082701Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=589defbd4e845b61137a8c57f51208aef4a9710b6c57d5ed8bf20736fa1a33de"
+          "https://candidate-office-paperclip-production.s3.ap-southeast-1.amazonaws.com/files/attachments/3296/7798/Position-Description---Urban-Planner---Nov-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJCZ6JWCHVDSOUUWA%2F20261202%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T145952Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=3f520f321c296c88fb3fd7b73078ace212c7269de13980f3662df74bdd1e8dad"
         ],
         "salary_text": "$86k - $97k"
       },
@@ -3073,9 +3026,9 @@
         "title": "detail_html"
       },
       "job_id": "6ac438dec564a74a78f7",
-      "observation_id": "b9c5bab14470aefe45dd785a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "f06c4e6f2eadf009637b4fa2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -3085,52 +3038,8 @@
       "title": "Urban Planner",
       "url": "https://applynow.net.au/jobs/MER10180-urban-planner",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 140000.0,
-      "advertised_salary_min": 135000.0,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "Salary: $135,000.00 - $140,000.00",
-      "classification_status": "salary_only",
-      "closing_date": "2026-12-01",
-      "closing_text": "Closing Date: 01/12/2026 Salary: $135,000.00 - $140,000.00 Job Type: Permanent - Full Time Location: Cobram (Main Office) Job C",
-      "council_key": "MOIRA",
-      "council_name": "Moira Shire Council",
-      "description_excerpt": "Key Responsibilities and Functions Engineering design leadership; Design development, standards and advisory services; People leadership and team management; Communication and stakeholder management; OHS - Quality Management; Risk management; Budget management; Work planning and coordination...",
-      "description_hash": "469485da9f3cac60cbcbfbee9a6b56a2",
-      "description_status": "fetched",
-      "evidence": {
-        "document_urls": [
-          "https://moira.elmotalent.com.au/uploads/moira/files/PD%20-%20Coordinator%20Design%20Engineerng.pdf"
-        ],
-        "salary_text": "$135,000.00 - $140,000.00"
-      },
-      "field_evidence": {
-        "band": "pdf_or_docx",
-        "closing_date": "pdf_or_docx",
-        "description": "pdf_or_docx",
-        "salary": "pdf_or_docx",
-        "strategy": "platform:elmo_talent",
-        "title": "detail_html"
-      },
-      "job_id": "57d7c0085cd1d7851858",
-      "observation_id": "2e4cf36e9320b3c8587a06c4",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Moira",
-      "source_id": "moira-elmo-talent",
-      "source_platform": "elmo_talent",
-      "source_strategy": "platform:elmo_talent",
-      "source_url": "https://moira.elmotalent.com.au/careers/Moira/jobs?layout=full",
-      "title": "Coordinator Design Engineering",
-      "url": "https://moira.elmotalent.com.au/careers/Moira/job/view/323",
-      "first_seen_at": "2026-08-25T18:45:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 29,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3163,9 +3072,9 @@
         "title": "detail_html"
       },
       "job_id": "b1ab15cc8246325694bd",
-      "observation_id": "1e8b3827522aad15ef1c884f",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "7263c725968da9bdec993c94",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Moira",
       "source_id": "moira-elmo-talent",
@@ -3175,8 +3084,8 @@
       "title": "Hiring Manager: Leah Thompson",
       "url": "https://moira.elmotalent.com.au/careers/Moira/job/view/345",
       "first_seen_at": "2026-11-28T01:15:56Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3208,9 +3117,9 @@
         "title": "detail_html"
       },
       "job_id": "e22bca1e5f2af573ffaa",
-      "observation_id": "21e4f55aab36dea543f5385e",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "2ac1be4d37e7b957eaa13418",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Mount Alexander",
       "source_id": "mount-alexander-native-council",
@@ -3220,8 +3129,8 @@
       "title": "Business Support Officer - Rostering",
       "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Business-Support-Officer-Rostering-1",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3254,9 +3163,9 @@
         "title": "detail_html"
       },
       "job_id": "ddcd32d2dcb30cd9bbb7",
-      "observation_id": "7f3eb134006b10eac596cef7",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "58868db8b6d463419c1c9079",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Mount Alexander",
       "source_id": "mount-alexander-native-council",
@@ -3266,8 +3175,8 @@
       "title": "Direct Care Worker (Qualified or Trainee)",
       "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Direct-Care-Worker",
       "first_seen_at": "2026-08-07T19:03:32Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 115,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 116,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3300,9 +3209,9 @@
         "title": "detail_html"
       },
       "job_id": "13a6f2c26786b6d4b491",
-      "observation_id": "63996f81a4cc3ce28cd33898",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "0d2d294b2956820abd136f41",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Moyne",
       "source_id": "moyne-native-council",
@@ -3312,8 +3221,8 @@
       "title": "Circular Economy and Environmental Health Coordinator",
       "url": "https://www.moyne.vic.gov.au/Employment/REC-57-Circular-Economy-and-Environmental-Health-Coordinator",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3346,9 +3255,9 @@
         "title": "detail_html"
       },
       "job_id": "ef2de8d8ca3a1c70cd2e",
-      "observation_id": "c931373213f6fcc97794b7a6",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "91e983c3e8f28b671236254b",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Moyne",
       "source_id": "moyne-native-council",
@@ -3358,8 +3267,8 @@
       "title": "Council Events and Marketing Officer",
       "url": "https://www.moyne.vic.gov.au/Employment/REC-59-Council-Events-and-Marketing-Officer",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3392,9 +3301,9 @@
         "title": "detail_html"
       },
       "job_id": "475f93207407120d19cb",
-      "observation_id": "4e8f83deb4ed761b810867d5",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "5f2113314e406814bc9d4e90",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Moyne",
       "source_id": "moyne-native-council",
@@ -3404,8 +3313,8 @@
       "title": "Major Projects and Investment Planner",
       "url": "https://www.moyne.vic.gov.au/Employment/REC-55-Major-Projects-and-Investment-Planner",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3430,9 +3339,9 @@
         "title": "detail_html"
       },
       "job_id": "e2139e37b28a1a140e6d",
-      "observation_id": "ff166ae0990aeb6583023aba",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "5779524557d1dd1df429f3df",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Murrindindi",
       "source_id": "murrindindi-native-council",
@@ -3442,8 +3351,8 @@
       "title": "Landfill and Resource Recovery Operator",
       "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions/Landfill-and-Resource-Recovery-Operator",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3475,9 +3384,9 @@
         "title": "detail_html"
       },
       "job_id": "f4b313e97162d4f88b5f",
-      "observation_id": "3e28dd77b974554299a8c82a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "7ee821cc85d25599e28180cc",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Pyrenees",
       "source_id": "pyrenees-native-council",
@@ -3487,8 +3396,8 @@
       "title": "Emergency Management & Response Coordinator",
       "url": "https://www.pyrenees.vic.gov.au/About-Pyrenees-Shire-Council/Work-For-Pyrenees-Shire-Council/Employment-Opportunities-with-Pyrenees-Shire-Council/Emergency-Management-Response-Coordinator",
       "first_seen_at": "2026-11-22T23:26:46Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 9,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 10,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3522,9 +3431,9 @@
         "title": "detail_html"
       },
       "job_id": "29a149b64e7ab3b435b9",
-      "observation_id": "7066e5b38cf4a19b745aad68",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a85c890d64d02b556555113d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Stonnington",
       "source_id": "stonnington-elmo-talent",
@@ -3534,53 +3443,8 @@
       "title": "Organisational Development & Diversity Advisor",
       "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1549",
       "first_seen_at": "2026-11-15T22:39:15Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 16,
-      "observed_status": "seen_latest_run"
-    },
-    {
-      "advertised_salary_max": 70236.0,
-      "advertised_salary_min": 70236.0,
-      "advertised_salary_period": "year",
-      "advertised_salary_text": "$70,236 per annum, pro-rata + 12% superannuation About Us: The Strathbogie Shire is a vibrant and",
-      "band": 4,
-      "classification_status": "explicit_band",
-      "closing_date": "2026-12-02",
-      "closing_text": "Applications close 9am, Wednesday 2 December 2026. Strathbogie Shire Council is an equal opportunity employer and a Child Safe organisatio",
-      "council_key": "STRATHBOGIE",
-      "council_name": "Strathbogie Shire Council",
-      "description_excerpt": "POSITION DESCRIPTION OFFICIAL FINANCE SUPPORT OFFICER Award Classification Victorian Local Authorities Award 2001 – Band 4 Directorate People & Governance Reports to Chief Financial Officer Supervises Nil Approved By Director People & Governance, December 2025 OUR GUIDING PRINCIPLES Strathbogie...",
-      "description_status": "document",
-      "evidence": {
-        "band_text": "Band 4",
-        "document_urls": [
-          "https://www.strathbogie.vic.gov.au/wp-content/uploads/2026/10/PD-Finance-Support-Officer.pdf"
-        ],
-        "salary_text": "$70,236"
-      },
-      "field_evidence": {
-        "band": "pdf_or_docx",
-        "closing_date": "pdf_or_docx",
-        "description": "pdf_or_docx",
-        "salary": "pdf_or_docx",
-        "strategy": "platform:native_council",
-        "title": "detail_html"
-      },
-      "job_id": "979fcb1280eafb52b1f2",
-      "observation_id": "b9879c1a6c5d92f6c11df09e",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
-      "schema_version": "jobsight.observation.v1",
-      "short_name": "Strathbogie",
-      "source_id": "strathbogie-native-council",
-      "source_platform": "native_council",
-      "source_strategy": "platform:native_council",
-      "source_url": "https://www.strathbogie.vic.gov.au/council/our-council/careers-at-council/",
-      "title": "Finance Support Officer",
-      "url": "https://www.strathbogie.vic.gov.au/job/finance-support-officer-4",
-      "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 17,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3612,9 +3476,9 @@
         "title": "detail_html"
       },
       "job_id": "2a0b94db8802e0ffb72c",
-      "observation_id": "74694b32daf559875106a35a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a76a828b06e862495fc55f62",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Strathbogie",
       "source_id": "strathbogie-native-council",
@@ -3624,8 +3488,8 @@
       "title": "Transfer Station Operator",
       "url": "https://www.strathbogie.vic.gov.au/job/transfer-station-operator-3",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3656,9 +3520,9 @@
         "title": "detail_html"
       },
       "job_id": "1725c189504753e1eb02",
-      "observation_id": "9aec715d2e10cb794cf5e2e6",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "49ada9909fd17e480d3f443e",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Surf Coast",
       "source_id": "surf-coast-elmo-talent",
@@ -3668,8 +3532,8 @@
       "title": "Environment and Sustainability Officer",
       "url": "https://surfcoast.elmotalent.com.au/careers/surfcoast/job/view/174",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3700,9 +3564,9 @@
         "title": "detail_html"
       },
       "job_id": "ac0458ddb3e88d4fc5fe",
-      "observation_id": "9c3c6e99723bde6eba25f94c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "03650d102b549e8b008991d9",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Surf Coast",
       "source_id": "surf-coast-elmo-talent",
@@ -3712,8 +3576,8 @@
       "title": "Payroll Officer",
       "url": "https://surfcoast.elmotalent.com.au/careers/surfcoast/job/view/171",
       "first_seen_at": "2026-11-17T01:46:01Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 15,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 16,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3744,9 +3608,9 @@
         "title": "detail_html"
       },
       "job_id": "9e0172865615fefd2795",
-      "observation_id": "d637823d6d15ea1e28aad019",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "e5809ba8c38a0ed9fe37e799",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Surf Coast",
       "source_id": "surf-coast-elmo-talent",
@@ -3756,8 +3620,8 @@
       "title": "Student Statutory Planner",
       "url": "https://surfcoast.elmotalent.com.au/careers/surfcoast/job/view/175",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3786,9 +3650,9 @@
       },
       "job_id": "294ab202426e1ea56f3e",
       "location_text": "Swan Hill",
-      "observation_id": "4b5b5fbb45df2b0bd4973906",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "907539320d28f0a86d3074ba",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -3799,8 +3663,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/Xq4Zol/Development-Engineer?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3829,9 +3693,9 @@
       },
       "job_id": "cdfb606901f3ee35149b",
       "location_text": "Swan Hill",
-      "observation_id": "03aff6348df0395523cc77e6",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1b476d2e5cf91b4a4329aa8a",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -3842,8 +3706,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/QJ2hzD/Economic-Growth-Development-Manager?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3872,9 +3736,9 @@
       },
       "job_id": "24794cdc915cd05d8bcf",
       "location_text": "Swan Hill",
-      "observation_id": "e7a985b4ed3cc33f425da1ac",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1e52c18b31dd1bdd118759bc",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -3885,8 +3749,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/GTezs3/Venue-and-Production-Technician?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3914,9 +3778,9 @@
         "title": "detail_html"
       },
       "job_id": "88839a6dc8b285988111",
-      "observation_id": "c01fa1059196cecfa99a3083",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "a98c1d022f633d4a7dd2f2a2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Towong",
       "source_id": "towong-employmenthero",
@@ -3926,8 +3790,8 @@
       "title": "Casual Family Support Officer (Tallangatta)",
       "url": "https://employmenthero.com/jobs/position/towong-shire-council-casual-family-support-officer-tallangatta-mnnpm",
       "first_seen_at": "2026-11-12T23:23:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 18,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 19,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3955,9 +3819,9 @@
         "title": "detail_html"
       },
       "job_id": "b9842c0a9b6510af8b9b",
-      "observation_id": "4c1af8de28d117ffa32b2e05",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "b662b6f3959cd32d747cdc47",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Towong",
       "source_id": "towong-employmenthero",
@@ -3967,8 +3831,8 @@
       "title": "Senior Customer Liaison Officer (Tallangatta)",
       "url": "https://employmenthero.com/jobs/position/towong-shire-council-senior-customer-liaison-officer-tallangatta-tnrqt",
       "first_seen_at": "2026-11-06T22:54:04Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 23,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 24,
       "observed_status": "seen_latest_run"
     },
     {
@@ -3997,9 +3861,9 @@
       },
       "job_id": "4c0c45bf96ec248fcf91",
       "location_text": "Sale",
-      "observation_id": "65b3231d3dee0a99be3dc9f7",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "98538987a93e0bdf21d2f13f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -4010,8 +3874,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/INPp1U/Accredited-Nurse-Immuniser?source=public",
       "work_type": "Casual/Vacation",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4042,9 +3906,9 @@
       },
       "job_id": "9e4e6b156d03b3e2a569",
       "location_text": "Head Office",
-      "observation_id": "d4803cc3b79d40be54cf4733",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "afb013bfda8437fa736a7ee4",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -4055,8 +3919,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/yxdIHT/Data-and-Health-Planning-Lead?source=public",
       "work_type": "Full Time Temporary",
       "first_seen_at": "2026-11-20T23:50:31Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4087,9 +3951,9 @@
       },
       "job_id": "c0602cdfa9145435e8ff",
       "location_text": "Aqua Energy and Rural Pools",
-      "observation_id": "f3bb7799626140a637a25907",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "79e73c7ac23a7dad9b32e88d",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -4100,8 +3964,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/vZNuz2/EOI-Customer-Service-Officer-Lifeguard?source=public",
       "work_type": "Casual/Vacation",
       "first_seen_at": "2026-09-15T21:04:01Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 73,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 74,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4132,9 +3996,9 @@
       },
       "job_id": "65a9698b8622e13b7925",
       "location_text": "Desailly St, Sale",
-      "observation_id": "4285caf04d3720fe2e760ed9",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "87b70970d712ed4a906c28a7",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -4145,8 +4009,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/7jE0PL/Major-Projects-and-Principal-Strategic-Planner?source=public",
       "work_type": "Part Time Temporary",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4177,9 +4041,9 @@
       },
       "job_id": "f5612d5cf146757b6dd6",
       "location_text": "Local Laws",
-      "observation_id": "8c587c6f1a6091bc2dc4519c",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "127bbefaede0d5eaf9d7e8d5",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -4190,8 +4054,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/cH4feT/School-Crossing-Supervisor?source=public",
       "work_type": "Part Time Permanent",
       "first_seen_at": "2026-11-20T00:27:33Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4210,7 +4074,7 @@
       "evidence": {
         "band_text": "Classification Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtrxUfxPGgCeH56Q6Kiv1sDH08pzFTK7lfVlmD7djCoLbO_dNdPFkeTTI48IIP8TyN8amAt7D1M9OVKF1wsZbx1olHFhpkLSIjkFvl7q9-qPQXSOM47BQqQIIeSuFIdYfICEt9-YbmWC3G5bGHOPSr2Q~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtf-F4xAhra7cW5tad3Y-NJ1Phq-oktNyXBLwT3UGtvnIPJoZhkczdI0F615lf__YI9oIaw5MVMiyfGrKbuqneofJ4w3GkSwgsvjziE5PzRxCIuRDE9datjbJgWVBrS1j62NDnbl5FTb7fqHhsz_1e5g~~"
         ],
         "salary_text": "$108,545.62"
       },
@@ -4223,9 +4087,9 @@
         "title": "detail_html"
       },
       "job_id": "4c905c6c59c05ada26ab",
-      "observation_id": "326dbfa04e47f6c7a9ab779a",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "4158a44631e1287ebfd3e37e",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4235,8 +4099,8 @@
       "title": "Capital Works Planning Officer",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497007/capital-works-planning-officer",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 8,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 9,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4255,7 +4119,7 @@
       "evidence": {
         "band_text": "Classification Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtADUjFaaELIfNEiLvhJb8eUWEb0JQco9WIqMFNWNvnQnb1lAv-UFxGk4IvMTP64YDR-sZ6ixBnAaf-kj2kiYipvK8BEl62YiXekURVgYj0DneEIYa85gfnaVaYoQJWHaArBrQ1YGDnXQwrMQJzp__IQ~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMta9qQs6OLvSLjuv7C1nwe5BDHSQQEEq169QEucYbPQYzuex46J6VHd_X0tCke9aIigfoUpJzPr1YDcYCWU46dRSJ2Nrtfyeu7lSWwVmGVZIGRFwDr0GOQHhDfUTjlC2zqZJK9LjmqeNX51ksRRFUnkA~~"
         ],
         "salary_text": "$72,735.56"
       },
@@ -4268,9 +4132,9 @@
         "title": "detail_html"
       },
       "job_id": "c667b2c89db6a479527e",
-      "observation_id": "283d8610cc6f830ec37f1ff0",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "1a743239af8951c372aa48d6",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4280,8 +4144,8 @@
       "title": "Duty Manager",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497006/duty-manager",
       "first_seen_at": "2026-11-26T01:41:42Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4300,7 +4164,7 @@
       "evidence": {
         "band_text": "Classification Band 3",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtRmHJYTmB9EnKl4GPaRrzL7H8q1V2NkxicP6Wh2R_rhphPIicO8x9BAKQLKS5_ObgzK7zijmaOOb6fN32rT3P4MqIbsJbLUi5OkzMgg7YPqNj9bDy45LE1A1IJNTgyQrvVfdmOuQMI4sqA-_PDfW1xw~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtIUlEYDTl0wGOkQPVvPbHRb_0Sk9BwvFgO87CkvRL02-Nncg3CWB_WLpV9r-rZOokFtJ9DRbdR7LPtPxJ1X7vdArYC4ildsprXrOmX-INgcsqY4DtPu_Uwr5bx3ty5GXLGNmMTwhuITUzU8DHSxcP1w~~"
         ],
         "salary_text": "$66,391.90"
       },
@@ -4313,9 +4177,9 @@
         "title": "detail_html"
       },
       "job_id": "6175cd379d5e028c177f",
-      "observation_id": "04f34f073603e9cfc297365d",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "f7b5a241030d3dde4026b4e2",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4325,8 +4189,8 @@
       "title": "Early Childhood Educator Certificate Iii Qualified",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497018/early-childhood-educator-certificate-iii-qualified",
       "first_seen_at": "2026-11-26T01:41:42Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4345,7 +4209,7 @@
       "evidence": {
         "band_text": "Classification Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtvtXaKFKDMtkUKorM57dinKUJONNFtn6aPz9BCmrgyDpq849tTCGMShcsSvXNXwvcjyaKtXGi-fsRUJBvXuy3wzOX0Suil7SCQjeEpgzxYakk-0DJd6D3jlPRq8BWh9YWdBWanRtEfunDQ363VN4Ieg~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtTtxkm2Ul6XQQWni3KhccTrLbdppd2b7akDcFRT1wjgrri4YR3VioIi6LHcidjT-F8_34MjhtETK9ozNoJclimMnvdpMNyB8k58_wdUlGPcup2BQaJE64tCTR05asI6E6Hlm7uv1kfdUVUH1_i7QD4Q~~"
         ],
         "salary_text": "$72,735.56"
       },
@@ -4358,9 +4222,9 @@
         "title": "detail_html"
       },
       "job_id": "0f629768813497077d07",
-      "observation_id": "83bf893febde60f817a67133",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "e10c10fc2ae4d4cff9ba1896",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4370,8 +4234,8 @@
       "title": "Early Childhood Educator Diploma",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497015/early-childhood-educator-diploma",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4399,9 +4263,9 @@
         "title": "detail_html"
       },
       "job_id": "9bc320803ebc0b3f7798",
-      "observation_id": "1dbbfaa8f73b049f41a4996b",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "7a4eddcad8c1e54c2ab0d08f",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4411,8 +4275,8 @@
       "title": "Early Childhood Educator Kindergarten 4652 Multiple Roles",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497017/early-childhood-educator-kindergarten-4652-multiple-roles",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4431,7 +4295,7 @@
       "evidence": {
         "band_text": "Classification Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtyN-bddrPCA0gOi8m4leNN1LFbsQ_zI5ayhVAJxYQS7AB_3Z5KoE_Sq5rVjVawVhYZsUCUUt14aIDHtLe-iPc2_O29JaXgvSETW3FYM-Zh-Nfi7oP82E-VYpWxuaAW_PwhvJNIWYWWX6XYTlp7sg4cw~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtKMd4pffPSbUSI44KEFm-M67nEyWlTWXGfksY_v1_G_IiHjNUXnZ1JyWzvMDVrIndXguOiSXHcjlBP9_qdBLyL-TVkXwd2ap-wJ9KKcOR-b3pjYbavlvxdIm1-7tNNRfTG7bpqgUGvYAXcKakdh9d4Q~~"
         ],
         "salary_text": "$97,222.14"
       },
@@ -4444,9 +4308,9 @@
         "title": "detail_html"
       },
       "job_id": "2c97a6470ab2b5f857be",
-      "observation_id": "31892014f4dfdf31756370b8",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "24e0e770489aea8227b5a1bb",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4456,8 +4320,8 @@
       "title": "Emergency Management Officer",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/496975/emergency-management-officer",
       "first_seen_at": "2026-11-26T01:41:42Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -4476,7 +4340,7 @@
       "evidence": {
         "band_text": "Classification Band 1",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMt0E_qJMGo6HaHt6YnhXS2l3GqYdvd_J8UlM5mSKTPkc2_7Blvs94qIhE-LhZr8O-X5BtbN-zwolIiaFelDlO-ocmVFQt7YCFqbCY7WdkhYr2vSOsCqQwiG3TpQnqGOT_Ons3Pzht-i0m6deIl1zqcxw~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMt5cnTLOj0YtCoOY4fPT46sL-44RmHjAfmouilp6vLDmVRKU_X7IG7qZbicXp8lUmReUrxdc985SkoCFy-VRopsBhzQazVrB3eu2UhhpwRIi4mQLAaOrf8AXN4c3KWn1o1GWLvhfNjUjmHSPnN_qLT0g~~"
         ],
         "salary_text": "$38.22"
       },
@@ -4489,9 +4353,9 @@
         "title": "detail_html"
       },
       "job_id": "500028d2d3cc0101184c",
-      "observation_id": "aadea70e84c9dc6cccba2b5d",
-      "observed_at": "2026-12-01T08:26:06Z",
-      "run_id": "20261201T082606Z",
+      "observation_id": "ed3032964c0a398c87e7d0ee",
+      "observed_at": "2026-12-02T14:58:37Z",
+      "run_id": "20261202T145837Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -4501,8 +4365,8 @@
       "title": "School Crossing Supervisor",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/496888/school-crossing-supervisor",
       "first_seen_at": "2026-08-11T19:07:13Z",
-      "last_seen_at": "2026-12-01T08:26:06Z",
-      "sighting_count": 111,
+      "last_seen_at": "2026-12-02T14:58:37Z",
+      "sighting_count": 112,
       "observed_status": "seen_latest_run"
     }
   ]

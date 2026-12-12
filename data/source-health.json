@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:01:28Z",
+  "generated_at": "2026-12-12T09:16:31Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -150,7 +150,7 @@
         "platform:native_council": 30
       },
       "degraded": 0,
-      "description_coverage": 0.9167,
+      "description_coverage": 1.0,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
@@ -163,14 +163,14 @@
       "status": "ok"
     },
     "native_council_custom": {
-      "accepted_count": 7,
-      "band_coverage": 0.8571,
-      "candidate_count": 7,
+      "accepted_count": 5,
+      "band_coverage": 0.8,
+      "candidate_count": 5,
       "chosen_strategies": {
         "platform:native_council_custom": 6
       },
       "degraded": 0,
-      "description_coverage": 0.8571,
+      "description_coverage": 0.8,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 9,
-      "band_coverage": 0.8889,
-      "candidate_count": 9,
+      "accepted_count": 8,
+      "band_coverage": 0.875,
+      "candidate_count": 8,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8889,
+      "salary_coverage": 0.875,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261211T090128Z",
+  "run_id": "20261212T091631Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -956,8 +956,8 @@
       ]
     },
     {
-      "accepted_count": 9,
-      "candidate_count": 9,
+      "accepted_count": 8,
+      "candidate_count": 8,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -985,31 +985,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 9,
-        "band_count": 8,
-        "candidate_count": 9,
-        "closing_count": 5,
-        "description_count": 9,
+        "accepted_count": 8,
+        "band_count": 7,
+        "candidate_count": 8,
+        "closing_count": 4,
+        "description_count": 8,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 8,
-        "score": 742
+        "salary_count": 7,
+        "score": 654
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 742,
+      "score": 654,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 9,
-          "candidate_count": 9,
+          "accepted_count": 8,
+          "candidate_count": 8,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 742,
+          "score": 654,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1442,8 +1442,8 @@
       "council_name": "Darebin City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Council eServices temporarily unavailable Friday 11 December Our eServices platform will be unavailable from 6pm on Friday 11 December for approximately 2–3 hours for scheduled maintenance. Quick Links Contact Us ",
-          "id": "9befcfa30aa20540",
+          "evidence": "opens in new tab or window Quick Links Contact Us Darebin Arts Darebin Libraries Your Say Darebin English (Australia) Select this as your preferred language Arabic Select this as your preferred language Chinese (Simplified) Select this as y",
+          "id": "47f316b94dd282cc",
           "kind": "form_action",
           "url": "https://www.darebin.vic.gov.au/jobs"
         },
@@ -1653,43 +1653,126 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 2,
+      "candidate_count": 2,
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "modulepreload",
+          "id": "d638dadff5224701",
+          "kind": "feed_or_link",
+          "url": "https://careers.frankston.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
+        },
+        {
+          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me -Categories- -Categories- Administrative (1) Management (1) -Employment Types- -Employment Types- Full Time (2) -Cities-",
+          "id": "07bf6bd8b1f7d525",
+          "kind": "form_action",
+          "url": "https://careers.frankston.vic.gov.au/jobs/search"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
+          "id": "314d2400270592c0",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
+          "id": "5d5ec1ae0ba12255",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
+          "id": "5913c0f2e0ba1a85",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
+          "id": "e5ace90926c64e1d",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
+          "id": "56752b914131fb24",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
+          "id": "3a90c9401be77b76",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
+          "id": "3fd585613ea60698",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
+          "id": "3024fcea6de2d78e",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
+          "id": "252f6a1fd19cb5ba",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
+          "id": "1525f284b45a85e4",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council_custom",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 2,
+        "band_count": 2,
+        "candidate_count": 2,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 352
+        "salary_count": 2,
+        "score": 176
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 352,
+      "score": 176,
       "source_id": "frankston-native-council-custom",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
-          "discovered_endpoint_count": 0,
+          "accepted_count": 2,
+          "candidate_count": 2,
+          "discovered_endpoint_count": 12,
           "message": "",
           "rejected_count": 0,
-          "score": 352,
+          "score": 176,
           "status": "ok",
           "strategy": "platform:native_council_custom"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 12,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -2646,7 +2729,80 @@
       "chosen_strategy": "platform:pageup",
       "council_key": "KNOX",
       "council_name": "Knox City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me No results found",
+          "id": "1fa00ea8cb5d6e85",
+          "kind": "form_action",
+          "url": "https://careers.knox.vic.gov.au/jobs/search"
+        },
+        {
+          "evidence": "modulepreload",
+          "id": "cc6e2164de161170",
+          "kind": "feed_or_link",
+          "url": "https://careers.knox.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
+          "id": "1f266ebe59a064fb",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
+          "id": "dec56ea2b73cd639",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
+          "id": "00b65288c2a6030e",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
+          "id": "4e1c19f3420b7b50",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
+          "id": "385d271cfe979ffb",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
+          "id": "a3cffaafe0ea6f40",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
+          "id": "473db064347b9c00",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
+          "id": "2b714692d3ae8611",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
+          "id": "a9c9a3ab8679bd01",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
+          "id": "d03229f20406207c",
+          "kind": "inline_script",
+          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "pageup",
@@ -2672,12 +2828,52 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 12,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:pageup"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 0,
+          "message": "endpoint hint is not structured JSON",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "skipped",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
+          "message": "endpoint did not return JSON",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "skipped",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 0,
+          "message": "endpoint hint is not structured JSON",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "skipped",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 12,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -3339,17 +3535,17 @@
         "band_count": 1,
         "candidate_count": 2,
         "closing_count": 2,
-        "description_count": 1,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 2,
-        "score": 150
+        "score": 158
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 150,
+      "score": 158,
       "source_id": "merri-bek-native-council",
       "status": "ok",
       "strategy_results": [
@@ -3359,7 +3555,7 @@
           "discovered_endpoint_count": 7,
           "message": "",
           "rejected_count": 0,
-          "score": 150,
+          "score": 158,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -3676,8 +3872,8 @@
       "council_name": "Moorabool Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Sign up to get your rates by email to win! Switch to email rates notices by Saturday 12 December to go in the draw to win one of five $200 vouchers to a local food venue of your choice. Click here for more informa",
-          "id": "fed4aa7afd3acc28",
+          "evidence": "opens in new tab or window Quick Links Pay Report Apply Login Contact us English (Australia) Select this as your preferred language Italian Select this as your preferred language Punjabi Select this as your preferred language Hindi Select t",
+          "id": "ffa3de0c5702c65c",
           "kind": "form_action",
           "url": "https://www.moorabool.vic.gov.au/About-Council/Careers/Vacancies"
         },

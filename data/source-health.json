@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:16:31Z",
+  "generated_at": "2026-12-13T07:25:00Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261212T091631Z",
+  "run_id": "20261213T072500Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -1054,12 +1054,12 @@
           "strategy": "json_ld"
         },
         {
-          "accepted_count": 0,
-          "candidate_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 14,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 2,
-          "score": -90,
+          "rejected_count": 13,
+          "score": -509,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
@@ -2729,80 +2729,7 @@
       "chosen_strategy": "platform:pageup",
       "council_key": "KNOX",
       "council_name": "Knox City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me No results found",
-          "id": "1fa00ea8cb5d6e85",
-          "kind": "form_action",
-          "url": "https://careers.knox.vic.gov.au/jobs/search"
-        },
-        {
-          "evidence": "modulepreload",
-          "id": "cc6e2164de161170",
-          "kind": "feed_or_link",
-          "url": "https://careers.knox.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
-          "id": "1f266ebe59a064fb",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
-          "id": "dec56ea2b73cd639",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
-          "id": "00b65288c2a6030e",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
-          "id": "4e1c19f3420b7b50",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
-          "id": "385d271cfe979ffb",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
-          "id": "a3cffaafe0ea6f40",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
-          "id": "473db064347b9c00",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
-          "id": "2b714692d3ae8611",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
-          "id": "a9c9a3ab8679bd01",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
-          "id": "d03229f20406207c",
-          "kind": "inline_script",
-          "url": "https://careers.knox.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "pageup",
@@ -2828,52 +2755,12 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 12,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:pageup"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 0,
-          "message": "endpoint hint is not structured JSON",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "skipped",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 1,
-          "message": "endpoint did not return JSON",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "skipped",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 0,
-          "message": "endpoint hint is not structured JSON",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "skipped",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 12,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
         }
       ]
     },

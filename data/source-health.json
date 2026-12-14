@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:25:00Z",
+  "generated_at": "2026-12-14T07:32:03Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -102,9 +102,9 @@
       "status": "ok"
     },
     "elmo_talent": {
-      "accepted_count": 8,
-      "band_coverage": 0.625,
-      "candidate_count": 9,
+      "accepted_count": 7,
+      "band_coverage": 0.7143,
+      "candidate_count": 8,
       "chosen_strategies": {
         "platform:elmo_talent": 4
       },
@@ -113,7 +113,7 @@
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.1111,
+      "junk_rate": 0.125,
       "ok": 4,
       "quarantined_rows": 1,
       "rejected_count": 1,
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 12,
-      "band_coverage": 0.9167,
-      "candidate_count": 12,
+      "accepted_count": 10,
+      "band_coverage": 0.9,
+      "candidate_count": 10,
       "chosen_strategies": {
         "json_ld": 2,
         "platform:native_council": 30
@@ -158,7 +158,7 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.9167,
+      "salary_coverage": 0.9,
       "sources": 32,
       "status": "ok"
     },
@@ -203,9 +203,9 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 13,
+      "accepted_count": 9,
       "band_coverage": 1.0,
-      "candidate_count": 14,
+      "candidate_count": 10,
       "chosen_strategies": {
         "platform:pageup": 4
       },
@@ -214,7 +214,7 @@
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.0714,
+      "junk_rate": 0.1,
       "ok": 4,
       "quarantined_rows": 1,
       "rejected_count": 1,
@@ -223,9 +223,9 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 24,
-      "band_coverage": 0.4583,
-      "candidate_count": 38,
+      "accepted_count": 23,
+      "band_coverage": 0.4783,
+      "candidate_count": 36,
       "chosen_strategies": {
         "discovered_endpoint": 2,
         "platform:pulse": 7
@@ -237,10 +237,10 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.3684,
+      "junk_rate": 0.3611,
       "ok": 8,
-      "quarantined_rows": 14,
-      "rejected_count": 14,
+      "quarantined_rows": 13,
+      "rejected_count": 13,
       "salary_coverage": 1.0,
       "sources": 9,
       "status": "degraded"
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 8,
-      "band_coverage": 0.875,
-      "candidate_count": 8,
+      "accepted_count": 7,
+      "band_coverage": 0.8571,
+      "candidate_count": 7,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.875,
+      "salary_coverage": 0.8571,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261213T072500Z",
+  "run_id": "20261214T073203Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -420,8 +420,8 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 3,
+      "candidate_count": 3,
       "chosen_strategy": "platform:native_council",
       "council_key": "ALPINE",
       "council_name": "Alpine Shire Council",
@@ -443,31 +443,31 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 3,
+        "band_count": 3,
+        "candidate_count": 3,
+        "closing_count": 3,
+        "description_count": 3,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 352
+        "salary_count": 3,
+        "score": 264
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 352,
+      "score": 264,
       "source_id": "alpine-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
+          "accepted_count": 3,
+          "candidate_count": 3,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
-          "score": 352,
+          "score": 264,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -584,12 +584,12 @@
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 6,
+          "accepted_count": 2,
+          "candidate_count": 7,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 5,
-          "score": -137,
+          "score": -49,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -801,8 +801,8 @@
       "council_name": "Baw Baw Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Website Impact We're aware of some issues affecting Council's website and it may cause the website to be slower than usual. English (Australia) Select this as your preferred language Arabic Select this as your pre",
-          "id": "20735fcecf618e73",
+          "evidence": "opens in new tab or window Parking Infringement Refund Scheme Baw Baw Shire Council has launched a Parking Infringement Refund Scheme after identifying an administrative issue that has resulted in an over-collection of parking infringement ",
+          "id": "4f9a262835a09253",
           "kind": "form_action",
           "url": "https://www.bawbawshire.vic.gov.au/About-Council/Our-Organisation/Join-us-and-lets-grow-together"
         },
@@ -887,18 +887,18 @@
         "accepted_count": 1,
         "band_count": 1,
         "candidate_count": 1,
-        "closing_count": 0,
+        "closing_count": 1,
         "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 1,
-        "score": 83
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 83,
+      "score": 88,
       "source_id": "bayside-native-council-custom",
       "status": "ok",
       "strategy_results": [
@@ -908,7 +908,7 @@
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 83,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }
@@ -956,8 +956,8 @@
       ]
     },
     {
-      "accepted_count": 8,
-      "candidate_count": 8,
+      "accepted_count": 7,
+      "candidate_count": 7,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -985,31 +985,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 8,
-        "band_count": 7,
-        "candidate_count": 8,
-        "closing_count": 4,
-        "description_count": 8,
+        "accepted_count": 7,
+        "band_count": 6,
+        "candidate_count": 7,
+        "closing_count": 3,
+        "description_count": 7,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 7,
-        "score": 654
+        "salary_count": 6,
+        "score": 566
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 654,
+      "score": 566,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 8,
-          "candidate_count": 8,
+          "accepted_count": 7,
+          "candidate_count": 7,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 654,
+          "score": 566,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1363,7 +1363,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Payment (eServices) Portal Unav",
-          "id": "29b88f570caf6fd7",
+          "id": "d3a4c96523443835",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -1569,8 +1569,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 3,
+      "accepted_count": 2,
+      "candidate_count": 4,
       "chosen_strategy": "platform:pulse",
       "council_key": "EAST GIPPSLAND",
       "council_name": "East Gippsland Shire Council",
@@ -1592,31 +1592,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 1,
-        "band_count": 1,
-        "candidate_count": 3,
-        "closing_count": 1,
-        "description_count": 1,
+        "accepted_count": 2,
+        "band_count": 2,
+        "candidate_count": 4,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.6667,
+        "junk_rate": 0.5,
         "rejected_count": 2,
-        "salary_count": 1,
-        "score": -2
+        "salary_count": 2,
+        "score": 86
       },
       "quarantined_rows": 2,
       "rejected_count": 2,
-      "score": -2,
+      "score": 86,
       "source_id": "east-gippsland-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 3,
+          "accepted_count": 2,
+          "candidate_count": 4,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 2,
-          "score": -2,
+          "score": 86,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -1854,18 +1854,18 @@
         "accepted_count": 1,
         "band_count": 1,
         "candidate_count": 1,
-        "closing_count": 0,
+        "closing_count": 1,
         "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 1,
-        "score": 83
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 83,
+      "score": 88,
       "source_id": "glen-eira-native-council-custom",
       "status": "ok",
       "strategy_results": [
@@ -1875,7 +1875,7 @@
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 83,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }
@@ -2103,8 +2103,8 @@
       ]
     },
     {
-      "accepted_count": 6,
-      "candidate_count": 7,
+      "accepted_count": 4,
+      "candidate_count": 5,
       "chosen_strategy": "platform:pageup",
       "council_key": "GREATER GEELONG",
       "council_name": "Greater Geelong City Council",
@@ -2116,8 +2116,8 @@
           "url": "https://careers.pageuppeople.com/887/cw/en/job/500841/customer-service-coordinator-linda-mcgill-aquatic-centre-drysdale"
         },
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 2 Permanent Full Time 7 Categories Administration & Support 1",
-          "id": "485d401a7fa8deda",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 2 Permanent Full Time 5 Categories Administration & Support 1",
+          "id": "422d28f2e57d2363",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/887/cw/en/search/"
         }
@@ -2126,31 +2126,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 6,
-        "band_count": 6,
-        "candidate_count": 7,
-        "closing_count": 6,
-        "description_count": 6,
+        "accepted_count": 4,
+        "band_count": 4,
+        "candidate_count": 5,
+        "closing_count": 4,
+        "description_count": 4,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.1429,
+        "junk_rate": 0.2,
         "rejected_count": 1,
-        "salary_count": 6,
-        "score": 483
+        "salary_count": 4,
+        "score": 307
       },
       "quarantined_rows": 1,
       "rejected_count": 1,
-      "score": 483,
+      "score": 307,
       "source_id": "greater-geelong-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 6,
-          "candidate_count": 7,
+          "accepted_count": 4,
+          "candidate_count": 5,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 1,
-          "score": 483,
+          "score": 307,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -2508,8 +2508,8 @@
       "council_name": "Hume City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "4b8ccc52872eaff5",
+          "evidence": "opens in new tab or window Online live Council meeting tonight Livestream tonight's Council meeting from 7pm Online live Council meetings English (Australia) Select this as your preferred language Arabic Select this as your preferred langua",
+          "id": "2296cc75903076ba",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -3098,12 +3098,6 @@
           "url": "https://maribyrnong.recruitmenthub.com.au/Vacancies/6949595/title/Team-Leader-Customer-Service"
         },
         {
-          "evidence": "Team Leader Financial Services",
-          "id": "b29eb9d6128f20c7",
-          "kind": "feed_or_link",
-          "url": "https://maribyrnong.recruitmenthub.com.au/Vacancies/6948314/title/Team-Leader-Financial-Services"
-        },
-        {
           "evidence": "'https://maribyrnong.recruitmenthub.com.au'",
           "id": "63f6aaafabd92d27",
           "kind": "inline_script",
@@ -3135,7 +3129,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 4,
+          "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3165,8 +3159,8 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
-          "message": "endpoint did not return JSON",
+          "discovered_endpoint_count": 0,
+          "message": "endpoint hint is not structured JSON",
           "rejected_count": 0,
           "score": 0,
           "status": "skipped",
@@ -3175,7 +3169,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 4,
+          "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3860,7 +3854,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Emergency dashboard Open Search Menu The Shire About our organisation Our organisational values Organisational structure and Executive team Organisational facts Child safety Claims About our Council Co",
-          "id": "6df4ea5bc0e1abc0",
+          "id": "3e898048eedbb55e",
           "kind": "form_action",
           "url": "https://www.mornpen.vic.gov.au/The-Shire/Careers-and-volunteering/Current-vacancies"
         },
@@ -3924,7 +3918,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Menu Open Search Search My Property Waste and recycling Find your bin collection day Your bins are changing My bins Waste transfer stations: Castlemaine and Maldon A-Z guide to waste and recycling Recycling and co",
-          "id": "e1318c20e2363f3d",
+          "id": "8f778de0f2f45d89",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -3933,12 +3927,6 @@
           "id": "66b5e992b10f214a",
           "kind": "feed_or_link",
           "url": "https://www.mountalexander.vic.gov.au/Council/News-and-updates/Provide-your-feedback-on-Council’s-vision-for-managing-waste"
-        },
-        {
-          "evidence": "Community Strengthening Officer Applications closing on Monday, 14 December 2026 Part Time Work closely with the community, providing advice, project coordination and community development support to improve local systems, service access an",
-          "id": "c4c5a513a85a4493",
-          "kind": "feed_or_link",
-          "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Community-Strengthening-Officer"
         },
         {
           "evidence": "Direct Care Worker (Qualified or Trainee) Ongoing Applications Part Time or Casual We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides se",
@@ -3984,7 +3972,7 @@
         {
           "accepted_count": 1,
           "candidate_count": 1,
-          "discovered_endpoint_count": 6,
+          "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
           "score": 88,
@@ -3994,7 +3982,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 6,
+          "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -4014,15 +4002,15 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 0,
+      "candidate_count": 0,
       "chosen_strategy": "platform:native_council",
       "council_key": "MOYNE",
       "council_name": "Moyne Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Menu Search Home Your council About Moyne Shire Council Demographics History Executive leadership team Organisational structure Council and councillors Councillors Committees Council meetings Model Councillor Code",
-          "id": "b1fe0025ed811303",
+          "id": "f6e8f9b164fe949d",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -4043,31 +4031,31 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 1,
-        "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "accepted_count": 0,
+        "band_count": 0,
+        "candidate_count": 0,
+        "closing_count": 0,
+        "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
+        "duplicate_rate": 0,
+        "junk_rate": 0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "salary_count": 0,
+        "score": 0
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 0,
       "source_id": "moyne-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 0,
+          "candidate_count": 0,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -4101,8 +4089,8 @@
       "council_name": "Murrindindi Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Website service disruption We are currently experiencing intermittent issues affecting access to our website and some website features. Our website provider, Granicus, is working to resolve these issues. We will p",
-          "id": "348dca3e6f569b93",
+          "evidence": "opens in new tab or window Commemorating the Bondi Attack Today, Monday 14 December, Council will fly its flags at half-mast in remembrance of the victims of the 2025 Bondi Beach terrorist attack and in solidarity with Australia's Jewish co",
+          "id": "d7dfb968c2cfb21d",
           "kind": "form_action",
           "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions"
         },
@@ -4382,8 +4370,8 @@
       "council_name": "Pyrenees Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas/New Year closures How to contact us in an emergency Operating hours Community Newsletter out now Read all the latest Council news Latest edition Menu Search Home Residents Contact Us Report an issue with",
-          "id": "da44b641925e1da8",
+          "evidence": "opens in new tab or window Christmas/New Year closures How to contact us in an emergency Operating hours When will your bin be picked up? Waste collections over Christmas/New Year Changes here Menu Search Home Residents Contact Us Report an",
+          "id": "7c8526fa70ae377c",
           "kind": "form_action",
           "url": "https://www.pyrenees.vic.gov.au/About-Pyrenees-Shire-Council/Work-For-Pyrenees-Shire-Council/Employment-Opportunities-with-Pyrenees-Shire-Council"
         },
@@ -4820,8 +4808,8 @@
       ]
     },
     {
-      "accepted_count": 2,
-      "candidate_count": 2,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:elmo_talent",
       "council_key": "SURF COAST",
       "council_name": "Surf Coast Shire Council",
@@ -4830,31 +4818,31 @@
       "fallback_used": false,
       "platform": "elmo_talent",
       "quality": {
-        "accepted_count": 2,
+        "accepted_count": 1,
         "band_count": 0,
-        "candidate_count": 2,
-        "closing_count": 2,
-        "description_count": 2,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 2,
-        "score": 140
+        "salary_count": 1,
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 140,
+      "score": 70,
       "source_id": "surf-coast-elmo-talent",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 2,
-          "candidate_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 1,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 140,
+          "score": 70,
           "status": "ok",
           "strategy": "platform:elmo_talent"
         }
@@ -4862,7 +4850,7 @@
     },
     {
       "accepted_count": 6,
-      "candidate_count": 7,
+      "candidate_count": 6,
       "chosen_strategy": "platform:pulse",
       "council_key": "SWAN HILL",
       "council_name": "Swan Hill Rural City Council",
@@ -4886,29 +4874,29 @@
       "quality": {
         "accepted_count": 6,
         "band_count": 0,
-        "candidate_count": 7,
+        "candidate_count": 6,
         "closing_count": 6,
         "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.1429,
-        "rejected_count": 1,
+        "junk_rate": 0.0,
+        "rejected_count": 0,
         "salary_count": 6,
-        "score": 375
+        "score": 420
       },
-      "quarantined_rows": 1,
-      "rejected_count": 1,
-      "score": 375,
+      "quarantined_rows": 0,
+      "rejected_count": 0,
+      "score": 420,
       "source_id": "swan-hill-pulse",
       "status": "ok",
       "strategy_results": [
         {
           "accepted_count": 6,
-          "candidate_count": 7,
+          "candidate_count": 6,
           "discovered_endpoint_count": 2,
           "message": "",
-          "rejected_count": 1,
-          "score": 375,
+          "rejected_count": 0,
+          "score": 420,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -5131,8 +5119,8 @@
       ]
     },
     {
-      "accepted_count": 7,
-      "candidate_count": 11,
+      "accepted_count": 5,
+      "candidate_count": 9,
       "chosen_strategy": "platform:pulse",
       "council_key": "WELLINGTON",
       "council_name": "Wellington Shire Council",
@@ -5154,31 +5142,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 7,
-        "band_count": 6,
-        "candidate_count": 11,
-        "closing_count": 7,
-        "description_count": 7,
+        "accepted_count": 5,
+        "band_count": 5,
+        "candidate_count": 9,
+        "closing_count": 5,
+        "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.3636,
+        "junk_rate": 0.4444,
         "rejected_count": 4,
-        "salary_count": 7,
-        "score": 418
+        "salary_count": 5,
+        "score": 260
       },
       "quarantined_rows": 4,
       "rejected_count": 4,
-      "score": 418,
+      "score": 260,
       "source_id": "wellington-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 7,
-          "candidate_count": 11,
+          "accepted_count": 5,
+          "candidate_count": 9,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 4,
-          "score": 418,
+          "score": 260,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -5455,15 +5443,15 @@
       ]
     },
     {
-      "accepted_count": 7,
-      "candidate_count": 7,
+      "accepted_count": 5,
+      "candidate_count": 5,
       "chosen_strategy": "platform:pageup",
       "council_key": "YARRA",
       "council_name": "Yarra City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Full Time - Permanent 6 Full Time - Temporary 1 Part Time - Permanent 1 Part Time ",
-          "id": "f22319184951ffd4",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Full Time - Permanent 3 Part Time - Permanent 1 Locations Melbourne 7 Categories A",
+          "id": "2d2e55c8a5a7d14f",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/817/cw/en/search/"
         }
@@ -5472,31 +5460,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 7,
-        "band_count": 7,
-        "candidate_count": 7,
-        "closing_count": 7,
-        "description_count": 7,
+        "accepted_count": 5,
+        "band_count": 5,
+        "candidate_count": 5,
+        "closing_count": 5,
+        "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 7,
-        "score": 616
+        "salary_count": 5,
+        "score": 440
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 616,
+      "score": 440,
       "source_id": "yarra-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 7,
-          "candidate_count": 7,
+          "accepted_count": 5,
+          "candidate_count": 5,
           "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
-          "score": 616,
+          "score": 440,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -5531,7 +5519,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Chinese (Simplified) Select this as your preferred language Chinese (Traditional) Select this as your prefer",
-          "id": "31f910aa4a13e5be",
+          "id": "c24cccb555807dda",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5726,7 +5714,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 16,
+    "quarantined_rows": 15,
     "sources": 79
   }
 }

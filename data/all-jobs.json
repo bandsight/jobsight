@@ -2,17 +2,17 @@
   "schema_version": "jobsight.all.v1",
   "summary": {
     "schema_version": "jobsight.run_summary.v1",
-    "generated_at": "2026-12-14T07:36:23Z",
-    "latest_run_id": "20261214T073203Z",
+    "generated_at": "2026-12-15T13:50:53Z",
+    "latest_run_id": "20261215T134620Z",
     "sources_configured": 79,
-    "current_jobs": 60,
-    "report_jobs": 1795,
-    "all_jobs": 3086,
-    "observations": 32295,
-    "councils_with_current_jobs": 23,
+    "current_jobs": 55,
+    "report_jobs": 1798,
+    "all_jobs": 3089,
+    "observations": 32354,
+    "councils_with_current_jobs": 24,
     "councils_with_report_jobs": 66,
     "classification_status_counts": {
-      "explicit_band": 1242,
+      "explicit_band": 1245,
       "salary_band_conflict": 56,
       "salary_only": 497
     },
@@ -23,26 +23,26 @@
       "bigredsky": 9,
       "elmo_talent": 123,
       "employmenthero": 18,
-      "native_council": 303,
-      "native_council_custom": 269,
-      "pageup": 285,
+      "native_council": 304,
+      "native_council_custom": 270,
+      "pageup": 286,
       "pulse": 369,
       "recruitmenthub": 12,
       "smartrecruiters": 5,
       "successfactors": 77
     },
     "current_classification_status_counts": {
-      "explicit_band": 46,
-      "salary_only": 14
+      "explicit_band": 42,
+      "salary_only": 13
     },
     "current_source_platform_counts": {
-      "applynow": 6,
-      "elmo_talent": 6,
-      "native_council": 10,
-      "native_council_custom": 5,
-      "pageup": 9,
-      "pulse": 18,
-      "successfactors": 6
+      "applynow": 5,
+      "elmo_talent": 5,
+      "native_council": 9,
+      "native_council_custom": 6,
+      "pageup": 8,
+      "pulse": 17,
+      "successfactors": 5
     }
   },
   "jobs": [
@@ -464,9 +464,9 @@
         "title": "detail_html"
       },
       "job_id": "4a147542304b0d00f31d",
-      "observation_id": "f8977a3b3cd4220ccfcda56a",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "e0451bb3777efe23c18120bf",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Alpine",
       "source_id": "alpine-native-council",
@@ -476,8 +476,8 @@
       "title": "Engagement Communications Coordinator",
       "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/engagement-communications-coordinator",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1144,9 +1144,9 @@
         "title": "detail_html"
       },
       "job_id": "b81d74411e998aae0b23",
-      "observation_id": "a7bee2de5a220a07d0e116c4",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "f65773061fbd5e3b7474a772",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Alpine",
       "source_id": "alpine-native-council",
@@ -1156,8 +1156,8 @@
       "title": "People Culture Officer",
       "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/people-culture-officer",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -1462,9 +1462,9 @@
         "title": "detail_html"
       },
       "job_id": "c7e19771098470155c9f",
-      "observation_id": "82cc91da022a9f1a400d0cb3",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "654b0c79231c132bc075674b",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Alpine",
       "source_id": "alpine-native-council",
@@ -1474,8 +1474,8 @@
       "title": "Senior Strategic Planner",
       "url": "https://www.alpineshire.vic.gov.au/about-us/careers/current-vacancies/senior-strategic-planner",
       "first_seen_at": "2026-12-02T14:58:37Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -7037,7 +7037,7 @@
       "first_seen_at": "2026-12-01T08:26:06Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 13,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 96497.25,
@@ -7499,7 +7499,7 @@
       "first_seen_at": "2026-12-01T08:26:06Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 13,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 110025.5,
@@ -7527,9 +7527,9 @@
       },
       "job_id": "18728f15fdb5c202e888",
       "location_text": "Operations Depot, 307-325 Waterdale Road, Bellfield",
-      "observation_id": "54aa9c2a5f9fca20bfc1d60d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "18173989995fbc0eb3b36647",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Banyule",
       "source_id": "banyule-pulse",
@@ -7540,8 +7540,8 @@
       "url": "https://banyule.pulsesoftware.com/Pulse/job/FAS6D5/Team-Leader-Cleansing?source=public",
       "work_type": "Permanent Full Time",
       "first_seen_at": "2026-12-02T14:58:37Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -7787,9 +7787,9 @@
       },
       "job_id": "65fa42ec6e379007fab9",
       "location_text": "JETS Studios, 2/24 The Concord Bundoora",
-      "observation_id": "1b02359009fcd99f1216be8e",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "10579d13b61c28481888b55f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Banyule",
       "source_id": "banyule-pulse",
@@ -7800,8 +7800,8 @@
       "url": "https://banyule.pulsesoftware.com/Pulse/job/SS1OlK/Youth-Inclusion-Consumer-Voice-Officer?source=public",
       "work_type": "Permanent Part Time",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -8235,7 +8235,7 @@
       "evidence": {
         "band_text": "Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMtDY29RC3-u996X9RJJH3YhsZXPDVyYURbIVzcT1wW93BDqL_hO_dMnwbyFC1AkSvmz4doG_Ay1IbXsF52pF38zxWnJvCJ7GPZjtJPxrSJxKM5SgvoCQWf7soIEiQ-UIkUXweUUQsYKMqEDNV8ycJsKVLMdZ1tT7KO2QDzq9MfWdA~"
+          "https://secure.dc2.pageuppeople.com/apply/1139/applicationForm/TransferFile.ashx?sData=UFUtVjMtijBm-xjuWKtfZdU0lCVrpYnLs35FrPw9ipNRF4_F2pjF2Desw4ekfF08I9qUNWa_nY_kE2nTmp-oR3uIuB8qhVUSvZz9kMQ6PeYt-L5uSdfjTtK8nyF_cglp5mzd4kZ7BSxfq-OTLRx58RUV9WRiFDbYO5yWOQq0277OHOrCCkY~"
         ],
         "salary_text": "$78,354.61"
       },
@@ -8248,9 +8248,9 @@
         "title": "detail_html"
       },
       "job_id": "3eacbbfcc9b518afac34",
-      "observation_id": "3d274317dd2c3ada1b3ab9b1",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "fa828577180e27035f521df9",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Bayside",
       "source_id": "bayside-native-council-custom",
@@ -8260,8 +8260,8 @@
       "title": "Building Surveying Technical Officer Or Building Surveying Assistant",
       "url": "https://careers.bayside.vic.gov.au/jobs/building-surveying-technical-officer-or-building-surveying-assistant-bayside-vic-australia",
       "first_seen_at": "2026-12-14T07:32:03Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -12005,7 +12005,7 @@
       "first_seen_at": "2026-05-29T04:51:29Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 207,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 100905.0,
@@ -12304,9 +12304,9 @@
         "title": "detail_html"
       },
       "job_id": "d4338ad2720313bf2ac9",
-      "observation_id": "8f5b9a0fa2f278696943a465",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "b7eeaa6fdd726dce2eb575ac",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -12316,8 +12316,8 @@
       "title": "Casual Maternal & Child Health (MCH) Nurse",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=9733&company=cityofboroP",
       "first_seen_at": "2026-05-29T04:51:29Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 205,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 206,
       "observed_status": "seen_latest_run"
     },
     {
@@ -12395,9 +12395,9 @@
         "title": "detail_html"
       },
       "job_id": "2e2337a0b67265b3054d",
-      "observation_id": "7296f2c63bef303eb3a52f89",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "bc0fbeda5b1ba191f23cbc8e",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -12407,8 +12407,8 @@
       "title": "Casual School Crossing Supervisor (Expression of Interest)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15158&company=cityofboroP",
       "first_seen_at": "2026-07-10T19:39:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 155,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 156,
       "observed_status": "seen_latest_run"
     },
     {
@@ -12720,9 +12720,9 @@
         "title": "detail_html"
       },
       "job_id": "d5938b992739ffd33a47",
-      "observation_id": "5777090e38c6b87f301eba4e",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "20cb9548b54428e3c41bb44e",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -12732,8 +12732,8 @@
       "title": "Community Grants and Engagement Officer Part Time (0.62 EFT / 24.8 hours per week)",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15321&company=cityofboroP",
       "first_seen_at": "2026-12-03T19:24:07Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -13783,9 +13783,9 @@
         "title": "detail_html"
       },
       "job_id": "be4dc73a6d4b9819548f",
-      "observation_id": "8f60ade0e5a041772d2dd342",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "a8f9c836569a43b96f76082d",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -13795,8 +13795,8 @@
       "title": "Horticultural Specialist",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15351&company=cityofboroP",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -14931,7 +14931,7 @@
       "band": 3,
       "classification_status": "explicit_band",
       "closing_date": "2026-12-20",
-      "closing_text": "Career Opportunities: Park Asset Specialist (15353) JavaScript is turned off in your web browser. Turn it on to take full advantage of this site, then refresh the page. Loading... Skip to Main Content Career Opportunities: Park Asset Specialist (15353) Requisition ID 15353 - Posted - Job Function (1) - Tenure Status (1) - Employment Status (1)  Job Description Print Preview Apply Save Job Email Job to Friend Return to List Casual opportunity available immediately based in Kew but working across the municipality as required Help keep Boroondara’s parks and playgrounds safe, functional and welcoming for our community. $37.08 per hour plus super and 25% casual loading The Role Join the City of Boroondara as a Parks Assets Specialist and play a key role in maintaining the parks, playgrounds and community spaces enjoyed by residents This hands-on role is responsible for maintaining and repairing playground equipment, park furniture and fencing assets. You will help ensure our public spaces remain safe, attractive and fit for community use while contributing to the delivery of high-quality open space services. Key Responsibilities As a Parks Assets Specialist, you will undertake maintenance and repair works across playgrounds, park furniture and fencing assets within Council's open spaces. You will identify and respond to safety hazards, carry out inspections and audits of playground equipment, and arrange for repairs or replacement works when required. About You You are a practical and safety-focused individual with experience undertaking outdoor maintenance, construction, landscaping or asset maintenance work. You enjoy working outdoors, take pride in delivering quality workmanship and have a proactive approach to identifying and resolving issues. You will bring experience in the installation, repair and maintenance of outdoor structures and assets, together with the physical capability to undertake a range of manual tasks. Experience in carpentry, landscaping, timber asset maintenance or welding will be highly regarded. Forklift, medium rigid or heavy rigid licences are desirable. Strong communication skills, a positive attitude and the ability to work both independently and collaboratively will support your success in this role. If you would like more information, please refer to the position description . Why Work at Boroondara The City of Boroondara is a vibrant and inclusive organisation delivering services and infrastructure that help create a healthy, connected and sustainable community. Our people are committed to putting customers at the centre of everything we do and delivering outcomes that matter to our community. As a casual employee, you will have the opportunity to work across some of Melbourne's most valued parks and open spaces while being part of a supportive team environment that values integrity, respect, collaboration, innovation and accountability. Employment Requirements Applicants must hold valid working rights in Australia, and those progressing through the selection process will need to complete a National Police Record Check, pre-employment medical checks and a Working with Children Check. How to Apply Please submit your application online via the Apply button by 11.59pm, Sunday 20 December 2026. All applications must be made via the online portal; no applications direct to the hiring manager or from recruitment agencies will be considered. For a confidential discussion about this position please contact Craig Woods , Coordinator Parks, on 0438 129 066 during business hours or craig.woods@boroondara.vic.gov.au Apply Save Job Email Job to Friend Return to List Email this job to a friend   The job has been sent to Please provide the information below Job title: * Your friend’s email address: Message: * Confirm you are not a robot: Send Cancel 1U1FMVD04NSZDQ09OPTAmRldSPTAmTlJFPTAmQ0VYVD0wJlNUPTE3OTcyMzM1Mzk1OTImRUlEPUVWRU5ULVVOS05PV04tVU5LTk9XTi1vYjU1YWJicTAxMDQtMjAyNjEyMTQwNzMyMTktNTk1MTI4JkNMT0M9MCZDUkVNPTAmTldSPTAmQ1BVPTIwNCZTVlQ9MzUxJlNRTEM9OTAmU0NQVT0wJkNTVVA9NTcmTUVNPTM0NDQ3JlVDUFU9MjA0JkZSRT0wJlRPSz0zQjVCQkU3ODMyRUIwOTVBQzBDOA== {\"xweb/ecsnack-content\":{\"resourceMapping\":{\"xweb/ecsnack-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d13ed20a-f3980725/verp/ui/ecsnack-content/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.4f427dfa.css\",\"static/js/main.2a50e31e.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ecsnack-content/resources_6.6.0/\"}},\"xweb/global-header\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/global-header/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8869ea8e-f3980725/verp/ui/global-header/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.c4404dde.css\",\"static/js/main.366fa10b.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/global-header/resources_0.164.17/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/people-profile\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/people-profile/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-c820c337-f3980725/verp/ui/people-profile/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.ccaf196f.css\",\"static/js/main.e5089321.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/people-profile/resources_6.45.24/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/quickcard\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/quickcard/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-589602a4-f3980725/verp/ui/quickcard/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.57eeb66e.css\",\"static/js/main.5ef54033.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/quickcard/resources_7.7.0/\"},\"dependencies\":[\"xweb/people-profile\"]},\"xweb/shellbar\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/shellbar/src/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-bf68302-f3980725/verp/ui/shellbar/resources/src/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"bundles\":{\"es5\":[\"dist/resources/bundle.es5.js\"],\"esm\":[\"dist/resources/bundle.esm.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/shellbar/resources_6.133.2/\"}},\"xweb/download-reason-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/download-reason-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8c6b7cb1-f3980725/verp/ui/download-reason-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.6a742ced.css\",\"static/js/main.0f03de76.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/download-reason-content/resources_1.2.0/\"}},\"xweb/ai-utils\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"VWA\":[\"VWA.js\"],\"VIG\":[\"VIG.js\"],\"VWA_fluent_ui\":[\"VWA_fluent_ui.js\"],\"CompInsights\":[\"CompInsights.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-utils/resources_3.4.0/\"}},\"xweb/manifest-toolkit\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/manifest-toolkit/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-6fe1fcf9-f3980725/verp/ui/manifest-toolkit/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.7cd8d19a.css\",\"static/js/main.656589e6.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/manifest-toolkit/resources_6.46.15/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/dynamic-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/dynamic-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-2258717c-f3980725/verp/ui/dynamic-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.33fb990e.css\",\"static/js/main.27bd2398.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/dynamic-content/resources_6.31.1/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/versatile-image-generator\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/versatile-image-generator/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-9b781fc3-f3980725/verp/ui/versatile-image-generator/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.78636bf1.css\",\"static/js/main.0c28cf0d.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-image-generator/resources_0.19.0/\"}},\"xweb/versatile-writing-assistant\":{\"resourceMapping\":{\"xweb/versatile-writing-assistant/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-29fc7f3d-f3980725/verp/ui/versatile-writing-assistant/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f81c390e.css\",\"static/js/main.ced241ae.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-writing-assistant/resources_3.54.0/\"}},\"xweb/calendar-widget\":{\"resourceMapping\":{\"xweb/calendar-widget/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d249db53-f3980725/verp/ui/calendar-widget/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.ff0e09f4.js\",\"static/js/68.b9f411df.chunk.js\",\"static/css/main.a3e8cba5.chunk.css\",\"static/js/main.08c1e1dd.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/calendar-widget/resources_3.16.1/\"}},\"xweb/ai-util-popups\":{\"resourceMapping\":{\"xweb/ai-util-popups/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-16b21ce6-f3980725/verp/ui/ai-util-popups/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.df91d50c.css\",\"static/js/main.fc2e5299.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-util-popups/resources_2.12.0/\"}},\"xweb/react-runtime-libraries\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"react17\":[\"react17/index.js\"],\"react19\":[\"react19/index.js\"],\"react18\":[\"react18/index.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/react-runtime-libraries/resources_0.10.0/\"}},\"xweb/error-content\":{\"resourceMapping\":{\"xweb/error-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-79a78412-f3980725/verp/ui/error-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.b277c96e.js\",\"static/js/4316.fca426ae.chunk.js\",\"static/css/main.448ed3e9.chunk.css\",\"static/js/main.443e8766.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/error-content/resources_1.2.0/\"}},\"xweb/theming-loader\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.115351ea.js\",\"static/js/3.add04e6f.chunk.js\",\"static/js/main.f2d3a7da.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/theming-loader/resources_1.1.0/\"}},\"xweb/mini-app-dialog\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f7ca6c56.css\",\"static/js/main.932eb607.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/mini-app-dialog/resources_3.17.0/\"}}} lite sapui5 {\"xweb/ecsnack-content\":{\"resourceMapping\":{\"xweb/ecsnack-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d13ed20a-f3980725/verp/ui/ecsnack-content/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.4f427dfa.css\",\"static/js/main.2a50e31e.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ecsnack-content/resources_6.6.0/\"}},\"xweb/global-header\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/global-header/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8869ea8e-f3980725/verp/ui/global-header/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.c4404dde.css\",\"static/js/main.366fa10b.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/global-header/resources_0.164.17/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/people-profile\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/people-profile/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-c820c337-f3980725/verp/ui/people-profile/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.ccaf196f.css\",\"static/js/main.e5089321.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/people-profile/resources_6.45.24/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/quickcard\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/quickcard/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-589602a4-f3980725/verp/ui/quickcard/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.57eeb66e.css\",\"static/js/main.5ef54033.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/quickcard/resources_7.7.0/\"},\"dependencies\":[\"xweb/people-profile\"]},\"xweb/shellbar\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/shellbar/src/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-bf68302-f3980725/verp/ui/shellbar/resources/src/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"bundles\":{\"es5\":[\"dist/resources/bundle.es5.js\"],\"esm\":[\"dist/resources/bundle.esm.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/shellbar/resources_6.133.2/\"}},\"xweb/download-reason-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/download-reason-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8c6b7cb1-f3980725/verp/ui/download-reason-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.6a742ced.css\",\"static/js/main.0f03de76.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/download-reason-content/resources_1.2.0/\"}},\"xweb/ai-utils\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"VWA\":[\"VWA.js\"],\"VIG\":[\"VIG.js\"],\"VWA_fluent_ui\":[\"VWA_fluent_ui.js\"],\"CompInsights\":[\"CompInsights.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-utils/resources_3.4.0/\"}},\"xweb/manifest-toolkit\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/manifest-toolkit/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-6fe1fcf9-f3980725/verp/ui/manifest-toolkit/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.7cd8d19a.css\",\"static/js/main.656589e6.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/manifest-toolkit/resources_6.46.15/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/dynamic-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/dynamic-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-2258717c-f3980725/verp/ui/dynamic-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.33fb990e.css\",\"static/js/main.27bd2398.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/dynamic-content/resources_6.31.1/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/versatile-image-generator\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/versatile-image-generator/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-9b781fc3-f3980725/verp/ui/versatile-image-generator/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.78636bf1.css\",\"static/js/main.0c28cf0d.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-image-generator/resources_0.19.0/\"}},\"xweb/versatile-writing-assistant\":{\"resourceMapping\":{\"xweb/versatile-writing-assistant/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-29fc7f3d-f3980725/verp/ui/versatile-writing-assistant/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f81c390e.css\",\"static/js/main.ced241ae.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-writing-assistant/resources_3.54.0/\"}},\"xweb/calendar-widget\":{\"resourceMapping\":{\"xweb/calendar-widget/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d249db53-f3980725/verp/ui/calendar-widget/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.ff0e09f4.js\",\"static/js/68.b9f411df.chunk.js\",\"static/css/main.a3e8cba5.chunk.css\",\"static/js/main.08c1e1dd.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/calendar-widget/resources_3.16.1/\"}},\"xweb/ai-util-popups\":{\"resourceMapping\":{\"xweb/ai-util-popups/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-16b21ce6-f3980725/verp/ui/ai-util-popups/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.df91d50c.css\",\"static/js/main.fc2e5299.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-util-popups/resources_2.12.0/\"}},\"xweb/react-runtime-libraries\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"react17\":[\"react17/index.js\"],\"react19\":[\"react19/index.js\"],\"react18\":[\"react18/index.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/react-runtime-libraries/resources_0.10.0/\"}},\"xweb/error-content\":{\"resourceMapping\":{\"xweb/error-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-79a78412-f3980725/verp/ui/error-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.b277c96e.js\",\"static/js/4316.fca426ae.chunk.js\",\"static/css/main.448ed3e9.chunk.css\",\"static/js/main.443e8766.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/error-content/resources_1.2.0/\"}},\"xweb/theming-loader\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.115351ea.js\",\"static/js/3.add04e6f.chunk.js\",\"static/js/main.f2d3a7da.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/theming-loader/resources_1.1.0/\"}},\"xweb/mini-app-dialog\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f7ca6c56.css\",\"static/js/main.932eb607.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/mini-app-dialog/resources_3.17.0/\"}}} lite sapui5 NO-CACHE Skip to Main Content Region Career Opportunities: Park Asset Specialist (15353) Required Required Confirm you are not a robot: {\"language\":\"en_GB\",\"theme\":\"sap_horizon\",\"rtl\":false,\"calendarType\":\"Gregorian\"} {\"language\":\"en_GB\",\"theme\":\"sap_horizon\",\"rtl\":false,\"calendarType\":\"Gregorian\"}",
+      "closing_text": "Career Opportunities: Park Asset Specialist (15353) JavaScript is turned off in your web browser. Turn it on to take full advantage of this site, then refresh the page. Loading... Skip to Main Content Career Opportunities: Park Asset Specialist (15353) Requisition ID 15353 - Posted - Job Function (1) - Tenure Status (1) - Employment Status (1)  Job Description Print Preview Apply Save Job Email Job to Friend Return to List Casual opportunity available immediately based in Kew but working across the municipality as required Help keep Boroondara’s parks and playgrounds safe, functional and welcoming for our community. $37.08 per hour plus super and 25% casual loading The Role Join the City of Boroondara as a Parks Assets Specialist and play a key role in maintaining the parks, playgrounds and community spaces enjoyed by residents This hands-on role is responsible for maintaining and repairing playground equipment, park furniture and fencing assets. You will help ensure our public spaces remain safe, attractive and fit for community use while contributing to the delivery of high-quality open space services. Key Responsibilities As a Parks Assets Specialist, you will undertake maintenance and repair works across playgrounds, park furniture and fencing assets within Council's open spaces. You will identify and respond to safety hazards, carry out inspections and audits of playground equipment, and arrange for repairs or replacement works when required. About You You are a practical and safety-focused individual with experience undertaking outdoor maintenance, construction, landscaping or asset maintenance work. You enjoy working outdoors, take pride in delivering quality workmanship and have a proactive approach to identifying and resolving issues. You will bring experience in the installation, repair and maintenance of outdoor structures and assets, together with the physical capability to undertake a range of manual tasks. Experience in carpentry, landscaping, timber asset maintenance or welding will be highly regarded. Forklift, medium rigid or heavy rigid licences are desirable. Strong communication skills, a positive attitude and the ability to work both independently and collaboratively will support your success in this role. If you would like more information, please refer to the position description . Why Work at Boroondara The City of Boroondara is a vibrant and inclusive organisation delivering services and infrastructure that help create a healthy, connected and sustainable community. Our people are committed to putting customers at the centre of everything we do and delivering outcomes that matter to our community. As a casual employee, you will have the opportunity to work across some of Melbourne's most valued parks and open spaces while being part of a supportive team environment that values integrity, respect, collaboration, innovation and accountability. Employment Requirements Applicants must hold valid working rights in Australia, and those progressing through the selection process will need to complete a National Police Record Check, pre-employment medical checks and a Working with Children Check. How to Apply Please submit your application online via the Apply button by 11.59pm, Sunday 20 December 2026. All applications must be made via the online portal; no applications direct to the hiring manager or from recruitment agencies will be considered. For a confidential discussion about this position please contact Craig Woods , Coordinator Parks, on 0438 129 066 during business hours or craig.woods@boroondara.vic.gov.au Apply Save Job Email Job to Friend Return to List Email this job to a friend   The job has been sent to Please provide the information below Job title: * Your friend’s email address: Message: * Confirm you are not a robot: Send Cancel 1U1FMVD03MSZDQ09OPTAmRldSPTAmTlJFPTAmQ0VYVD0wJlNUPTE3OTczNDIzOTQ2OTImRUlEPUVWRU5ULVVOS05PV04tVU5LTk9XTi1vYjU1YWJicTAxMTEtMjAyNjEyMTUxMzQ2MzQtMTExNzk4MiZDTE9DPTAmQ1JFTT0wJk5XUj0wJkNQVT0yMDUmU1ZUPTMzNyZTUUxDPTkwJlNDUFU9MCZDU1VQPTQ3Jk1FTT0zODc1MyZVQ1BVPTIwNSZGUkU9MCZUT0s9OTQzRjBGRTYyNDEyMTFBQUMxOTk= {\"xweb/ecsnack-content\":{\"resourceMapping\":{\"xweb/ecsnack-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d13ed20a-f3980725/verp/ui/ecsnack-content/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.4f427dfa.css\",\"static/js/main.2a50e31e.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ecsnack-content/resources_6.6.0/\"}},\"xweb/global-header\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/global-header/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8869ea8e-f3980725/verp/ui/global-header/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.c4404dde.css\",\"static/js/main.366fa10b.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/global-header/resources_0.164.17/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/people-profile\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/people-profile/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-c820c337-f3980725/verp/ui/people-profile/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.ccaf196f.css\",\"static/js/main.e5089321.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/people-profile/resources_6.45.24/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/quickcard\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/quickcard/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-589602a4-f3980725/verp/ui/quickcard/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.57eeb66e.css\",\"static/js/main.5ef54033.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/quickcard/resources_7.7.0/\"},\"dependencies\":[\"xweb/people-profile\"]},\"xweb/shellbar\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/shellbar/src/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-bf68302-f3980725/verp/ui/shellbar/resources/src/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"bundles\":{\"es5\":[\"dist/resources/bundle.es5.js\"],\"esm\":[\"dist/resources/bundle.esm.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/shellbar/resources_6.133.2/\"}},\"xweb/download-reason-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/download-reason-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8c6b7cb1-f3980725/verp/ui/download-reason-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.6a742ced.css\",\"static/js/main.0f03de76.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/download-reason-content/resources_1.2.0/\"}},\"xweb/ai-utils\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"VWA\":[\"VWA.js\"],\"VIG\":[\"VIG.js\"],\"VWA_fluent_ui\":[\"VWA_fluent_ui.js\"],\"CompInsights\":[\"CompInsights.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-utils/resources_3.4.0/\"}},\"xweb/manifest-toolkit\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/manifest-toolkit/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-6fe1fcf9-f3980725/verp/ui/manifest-toolkit/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.7cd8d19a.css\",\"static/js/main.656589e6.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/manifest-toolkit/resources_6.46.15/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/dynamic-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/dynamic-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-2258717c-f3980725/verp/ui/dynamic-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.33fb990e.css\",\"static/js/main.27bd2398.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/dynamic-content/resources_6.31.1/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/versatile-image-generator\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/versatile-image-generator/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-9b781fc3-f3980725/verp/ui/versatile-image-generator/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.78636bf1.css\",\"static/js/main.0c28cf0d.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-image-generator/resources_0.19.0/\"}},\"xweb/versatile-writing-assistant\":{\"resourceMapping\":{\"xweb/versatile-writing-assistant/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-29fc7f3d-f3980725/verp/ui/versatile-writing-assistant/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f81c390e.css\",\"static/js/main.ced241ae.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-writing-assistant/resources_3.54.0/\"}},\"xweb/calendar-widget\":{\"resourceMapping\":{\"xweb/calendar-widget/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d249db53-f3980725/verp/ui/calendar-widget/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.ff0e09f4.js\",\"static/js/68.b9f411df.chunk.js\",\"static/css/main.a3e8cba5.chunk.css\",\"static/js/main.08c1e1dd.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/calendar-widget/resources_3.16.1/\"}},\"xweb/ai-util-popups\":{\"resourceMapping\":{\"xweb/ai-util-popups/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-16b21ce6-f3980725/verp/ui/ai-util-popups/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.df91d50c.css\",\"static/js/main.fc2e5299.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-util-popups/resources_2.12.0/\"}},\"xweb/react-runtime-libraries\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"react17\":[\"react17/index.js\"],\"react19\":[\"react19/index.js\"],\"react18\":[\"react18/index.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/react-runtime-libraries/resources_0.10.0/\"}},\"xweb/error-content\":{\"resourceMapping\":{\"xweb/error-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-79a78412-f3980725/verp/ui/error-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.b277c96e.js\",\"static/js/4316.fca426ae.chunk.js\",\"static/css/main.448ed3e9.chunk.css\",\"static/js/main.443e8766.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/error-content/resources_1.2.0/\"}},\"xweb/theming-loader\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.115351ea.js\",\"static/js/3.add04e6f.chunk.js\",\"static/js/main.f2d3a7da.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/theming-loader/resources_1.1.0/\"}},\"xweb/mini-app-dialog\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f7ca6c56.css\",\"static/js/main.932eb607.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/mini-app-dialog/resources_3.17.0/\"}}} lite sapui5 {\"xweb/ecsnack-content\":{\"resourceMapping\":{\"xweb/ecsnack-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d13ed20a-f3980725/verp/ui/ecsnack-content/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.4f427dfa.css\",\"static/js/main.2a50e31e.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ecsnack-content/resources_6.6.0/\"}},\"xweb/global-header\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/global-header/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8869ea8e-f3980725/verp/ui/global-header/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.c4404dde.css\",\"static/js/main.366fa10b.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/global-header/resources_0.164.17/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/people-profile\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/people-profile/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-c820c337-f3980725/verp/ui/people-profile/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.ccaf196f.css\",\"static/js/main.e5089321.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/people-profile/resources_6.45.24/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react19\"]},\"xweb/quickcard\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/quickcard/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-589602a4-f3980725/verp/ui/quickcard/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.57eeb66e.css\",\"static/js/main.5ef54033.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/quickcard/resources_7.7.0/\"},\"dependencies\":[\"xweb/people-profile\"]},\"xweb/shellbar\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/shellbar/src/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-bf68302-f3980725/verp/ui/shellbar/resources/src/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"bundles\":{\"es5\":[\"dist/resources/bundle.es5.js\"],\"esm\":[\"dist/resources/bundle.esm.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/shellbar/resources_6.133.2/\"}},\"xweb/download-reason-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/download-reason-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-8c6b7cb1-f3980725/verp/ui/download-reason-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.6a742ced.css\",\"static/js/main.0f03de76.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/download-reason-content/resources_1.2.0/\"}},\"xweb/ai-utils\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"VWA\":[\"VWA.js\"],\"VIG\":[\"VIG.js\"],\"VWA_fluent_ui\":[\"VWA_fluent_ui.js\"],\"CompInsights\":[\"CompInsights.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-utils/resources_3.4.0/\"}},\"xweb/manifest-toolkit\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/manifest-toolkit/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-6fe1fcf9-f3980725/verp/ui/manifest-toolkit/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.7cd8d19a.css\",\"static/js/main.656589e6.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/manifest-toolkit/resources_6.46.15/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/dynamic-content\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/dynamic-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-2258717c-f3980725/verp/ui/dynamic-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.33fb990e.css\",\"static/js/main.27bd2398.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/dynamic-content/resources_6.31.1/\"},\"dependencies\":[\"xweb/react-runtime-libraries:react18\"]},\"xweb/versatile-image-generator\":{\"resourceMapping\":{\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\",\"xweb/versatile-image-generator/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-9b781fc3-f3980725/verp/ui/versatile-image-generator/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.78636bf1.css\",\"static/js/main.0c28cf0d.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-image-generator/resources_0.19.0/\"}},\"xweb/versatile-writing-assistant\":{\"resourceMapping\":{\"xweb/versatile-writing-assistant/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-29fc7f3d-f3980725/verp/ui/versatile-writing-assistant/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f81c390e.css\",\"static/js/main.ced241ae.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/versatile-writing-assistant/resources_3.54.0/\"}},\"xweb/calendar-widget\":{\"resourceMapping\":{\"xweb/calendar-widget/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-d249db53-f3980725/verp/ui/calendar-widget/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.ff0e09f4.js\",\"static/js/68.b9f411df.chunk.js\",\"static/css/main.a3e8cba5.chunk.css\",\"static/js/main.08c1e1dd.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/calendar-widget/resources_3.16.1/\"}},\"xweb/ai-util-popups\":{\"resourceMapping\":{\"xweb/ai-util-popups/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-16b21ce6-f3980725/verp/ui/ai-util-popups/resources/i18n/messagebundle.properties\",\"xweb/common-messagebundles/i18n/common-components/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-fafe4164-f3980725/verp/ui/common-messagebundles/resources/i18n/common-components/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.df91d50c.css\",\"static/js/main.fc2e5299.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/ai-util-popups/resources_2.12.0/\"}},\"xweb/react-runtime-libraries\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"bundles\":{\"react17\":[\"react17/index.js\"],\"react19\":[\"react19/index.js\"],\"react18\":[\"react18/index.js\"]}},\"root\":{\"url\":\"/verp/vmod_v1/ui/react-runtime-libraries/resources_0.10.0/\"}},\"xweb/error-content\":{\"resourceMapping\":{\"xweb/error-content/i18n/messagebundle.properties\":\"/messagebundle/cityofboroP/vmod_v1-79a78412-f3980725/verp/ui/error-content/resources/i18n/messagebundle.properties\"},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.b277c96e.js\",\"static/js/4316.fca426ae.chunk.js\",\"static/css/main.448ed3e9.chunk.css\",\"static/js/main.443e8766.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/error-content/resources_1.2.0/\"}},\"xweb/theming-loader\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/js/runtime-main.115351ea.js\",\"static/js/3.add04e6f.chunk.js\",\"static/js/main.f2d3a7da.chunk.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/theming-loader/resources_1.1.0/\"}},\"xweb/mini-app-dialog\":{\"resourceMapping\":{},\"manifest\":{\"async\":true,\"entrypoints\":[\"static/css/main.f7ca6c56.css\",\"static/js/main.932eb607.js\"]},\"root\":{\"url\":\"/verp/vmod_v1/ui/mini-app-dialog/resources_3.17.0/\"}}} lite sapui5 NO-CACHE Skip to Main Content Region Career Opportunities: Park Asset Specialist (15353) Required Required Confirm you are not a robot: {\"language\":\"en_GB\",\"theme\":\"sap_horizon\",\"rtl\":false,\"calendarType\":\"Gregorian\"} {\"language\":\"en_GB\",\"theme\":\"sap_horizon\",\"rtl\":false,\"calendarType\":\"Gregorian\"}",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
       "description_excerpt": "Casual opportunity available immediately based in Kew but working across the municipality as required Help keep Boroondara’s parks and playgrounds safe, functional and welcoming for our community. $37.08 per hour plus super and 25% casual loading The Role Join the City of Boroondara as a Parks...",
@@ -14953,9 +14953,9 @@
         "title": "detail_html"
       },
       "job_id": "766ef3333777fca99c37",
-      "observation_id": "44227972f26d631fcbef6902",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "935d53ecfaf5516006ca32d8",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -14965,8 +14965,8 @@
       "title": "Park Asset Specialist",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15353&company=cityofboroP",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -15479,9 +15479,9 @@
         "title": "detail_html"
       },
       "job_id": "443d85e9a308b93d37c2",
-      "observation_id": "a403e0b586474c47aee25936",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "5217079422deb77ba4ad587f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Boroondara",
       "source_id": "boroondara-successfactors",
@@ -15491,8 +15491,8 @@
       "title": "School Crossing Supervisor - Expression of Interest",
       "url": "https://career10.successfactors.com/sfcareer/jobreqcareer?jobId=15156&company=cityofboroP",
       "first_seen_at": "2026-07-10T19:39:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 154,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 155,
       "observed_status": "seen_latest_run"
     },
     {
@@ -24046,7 +24046,7 @@
       "evidence": {
         "band_text": "Band 4",
         "document_urls": [
-          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3308/5204/Position-Description---Bluewater-Leisure-Officer---08122026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261214%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261214T073334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=0c20ab94fb23e7426925ca33bdceef567638852afc9ca1b29cdd741290fafb51"
+          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3308/5204/Position-Description---Bluewater-Leisure-Officer---08122026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261215%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261215T134734Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=4e50281bfea327f2ca304e68962b811d9e1fba5440483aaab394b5d2dbcef008"
         ]
       },
       "field_evidence": {
@@ -24058,9 +24058,9 @@
         "title": "detail_html"
       },
       "job_id": "a7ae1a44598532b1fd0f",
-      "observation_id": "72b3feecf90eede5d1209ed5",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "47f57c12b74f4bf422921ecc",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Colac Otway",
       "source_id": "colac-otway-applynow",
@@ -24070,8 +24070,8 @@
       "title": "Bluewater Leisure Officer",
       "url": "https://colac-otway-shire-council-ext.applynow.net.au/jobs/COS265-bluewater-leisure-officer",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -25403,7 +25403,7 @@
       "evidence": {
         "band_text": "Band 7",
         "document_urls": [
-          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3292/1315/Position-Description---Senior-Human-Resources-Business-Partner---PFT-Position-COS262---20261116.PDF?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261214%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261214T073339Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=5640a051ecc0d9802239ebc624fd61558f4399836ea3ebea7d3d67c0265ec1c0"
+          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3292/1315/Position-Description---Senior-Human-Resources-Business-Partner---PFT-Position-COS262---20261116.PDF?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261215%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261215T134738Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7c8e7a8fea1a93d3d1fe6b265039b7d350183692ecb370e0bd3d330e3f843cb6"
         ],
         "salary_text": "$103,320.36 to $114,122.84"
       },
@@ -25416,9 +25416,9 @@
         "title": "detail_html"
       },
       "job_id": "e13b61ad417b7a32313f",
-      "observation_id": "9ecd38fe90d52b7d1ecff72b",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "6a3d39ebbdb3d848ff134391",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Colac Otway",
       "source_id": "colac-otway-applynow",
@@ -25428,8 +25428,8 @@
       "title": "Senior Human Resources Business Partner",
       "url": "https://colac-otway-shire-council-ext.applynow.net.au/jobs/COS262-senior-human-resources-business-partner",
       "first_seen_at": "2026-11-19T00:04:26Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 25,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 26,
       "observed_status": "seen_latest_run"
     },
     {
@@ -25583,7 +25583,7 @@
       "evidence": {
         "band_text": "Band 5",
         "document_urls": [
-          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3308/6267/Position-Description---Supervisor-Roads-Gellibrand---PFT-Position-COS266---20261210.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261214%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261214T073341Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=24f31b40dfaf6af8604feab6ce6c29910cea46bb0b464c271070f2fcc1f6fbdb"
+          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3308/6267/Position-Description---Supervisor-Roads-Gellibrand---PFT-Position-COS266---20261210.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261215%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261215T134740Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=f2769f6974dde97cba97f3be6ee15c2fe5999c3befa51158057a1b5b1884f90f"
         ],
         "salary_text": "$77,392.64 to $88,025.60"
       },
@@ -25596,9 +25596,9 @@
         "title": "detail_html"
       },
       "job_id": "1bb5d664528524539fb0",
-      "observation_id": "62d7e0c618c4747f40728ca1",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "8576314bed8aa236be5bc4c9",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Colac Otway",
       "source_id": "colac-otway-applynow",
@@ -25608,8 +25608,8 @@
       "title": "Supervisor Roads Gellibrand COS266",
       "url": "https://colac-otway-shire-council-ext.applynow.net.au/jobs/COS266-supervisor-roads-gellibrand-cos266",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -28975,9 +28975,9 @@
       },
       "job_id": "4eeb3ab0960a44a0413b",
       "location_text": "Bairnsdale",
-      "observation_id": "64fbc0ae267e52b63012cc3e",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "9732849ac97558ba0b813071",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "East Gippsland",
       "source_id": "east-gippsland-pulse",
@@ -28988,8 +28988,8 @@
       "url": "https://eastgippsland.pulsesoftware.com/Pulse/job/JXxqTL/Governance-Officer?source=public",
       "work_type": "Full-Time - Ongoing",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -29546,9 +29546,9 @@
       },
       "job_id": "69c6e0c8a65d11251538",
       "location_text": "Omeo",
-      "observation_id": "d3acfffe5b18e80a1d36743d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "326f748cd97f566c0fc8e846",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "East Gippsland",
       "source_id": "east-gippsland-pulse",
@@ -29559,8 +29559,8 @@
       "url": "https://eastgippsland.pulsesoftware.com/Pulse/job/o19d4d/Omeo-Mountain-Bike-Trail-Team-Leader?source=public",
       "work_type": "Full-Time - Ongoing",
       "first_seen_at": "2026-12-14T07:32:03Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -31202,7 +31202,7 @@
       "evidence": {
         "band_text": "Band 8",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtkHvrv--HJ_vMaUT_b-x_fUfb0KqY_J4sHFo6DHQN3xewt-huUAlIPIvTg1sISJQolBCF94nL621AVYpXiFzkF_WwhQPPwehnhThyu0Nlzjo_3Rq4Ws_icsGHEPbKfwjpknsYiNAK_K6-Dvf1L1Mwodrt2wRjlfnTTYkXpGPdlGE~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtliY5_Lrzb3BMCpfFrVuc9fh3TDzlDUfF3xxn8HOv4rLn3ojU1qfqUCGmCl-b3iOTyQ1vABysYnHPlqSS2VcynjNmGO57f4KEGIOFt8y0QiYsAaw5kRfHGBBkO1XpMaPIO_zoN-YfQXTngwfex7E7y_yFlH95q2Sl4IM11au_4p4~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$129,722.61"
@@ -31216,9 +31216,9 @@
         "title": "detail_html"
       },
       "job_id": "8224e6daba5e7959afc8",
-      "observation_id": "ed28d237bd8c5299bcd77ce1",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "bb2deed4fd5afdd4cb59f5b5",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -31228,8 +31228,8 @@
       "title": "Coordinator Community Care",
       "url": "https://careers.frankston.vic.gov.au/jobs/coordinator-community-care-frankston-vic-australia",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -32324,7 +32324,7 @@
       "evidence": {
         "band_text": "Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtXAHqIIl8U_b-kR6OSdtvIip54wvi_cxCZ7TTwLdTCzIa-W58DfoowgO3RowVxByZNBs4fW7UGMa9V6XCdIdBih-UOMA_UbCW9DmFTQE-VOr75k_kgHEZTqFhMrn0MbuI-dkEcvS5Z-unSqJu62bF0rL8Mz-n1_qEAxX6G_sb_1M~",
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMtc3fbAiObJ3Oi-AwaXqYnZPjvX1WGPyvOITFL0k2wszsrbeymJNP6MXjgKH1O_ErW6Cao0D2H4qN30LSxmzezND9YiEprjQbKzyjXcrhb_dPDLpJZA32hcpbnvtWPIPD-6rn6N6N1--xkuXw22BFEqePzlVx_iBbjJfkLTaBiXks~",
           "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
         ],
         "salary_text": "$100,338.66"
@@ -32338,9 +32338,9 @@
         "title": "detail_html"
       },
       "job_id": "da4aa1281b2954b57c95",
-      "observation_id": "35406845f6ddced833620e88",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "43d2f374a1b18c56ee3d9d7a",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Frankston",
       "source_id": "frankston-native-council-custom",
@@ -32350,8 +32350,8 @@
       "title": "Landscape Compliance Officer",
       "url": "https://careers.frankston.vic.gov.au/jobs/landscape-compliance-officer-frankston-vic-australia",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -33917,6 +33917,53 @@
       "observed_status": "not_seen_latest_run"
     },
     {
+      "advertised_salary_max": 100338.66,
+      "advertised_salary_min": 100338.66,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$100,338.66 per annum, plus superannuation",
+      "band": 6,
+      "classification_status": "explicit_band",
+      "closing_date": "2027-01-06",
+      "closing_text": "Closing on: 6 Jan 2027 Position Description Frankston City Council is located on the eastern shores of Port Phillip Bay where t",
+      "council_key": "FRANKSTON",
+      "council_name": "Frankston City Council",
+      "description_excerpt": "Workplace Safety Advisor 493659 Frankston, VIC Full Time Closing on: 6 Jan 2027 Position Description Frankston City Council is located on the eastern shores of Port Phillip Bay where the beach meets with the natural landscapes of the Mornington Peninsula. We are a diverse community that provides a...",
+      "description_hash": "bb0bc9317fb8ec879efdab254f13e81c",
+      "description_status": "fetched",
+      "evidence": {
+        "band_text": "Band 6",
+        "document_urls": [
+          "https://secure.dc2.pageuppeople.com/apply/1065/applicationForm/TransferFile.ashx?sData=UFUtVjMt_vNezJJwWCS1QV2pAnmpea-9qYN9_mCFsGbI_3DACcoWzxThVGOW51jKe61V6-DIDzk4-lG0XqejbQ8QT0pRm9E0yTVJuuj1N_gRFkKimNV6Q7Fz3gGts2F5RqVIiI7GGmbp18YOGJl2xMuQDYXVZLBXK74Crex337xOW61D9OQ~",
+          "https://www.frankston.vic.gov.au/files/assets/public/v/4/your-council/centralised-policies-plans-strategies/child-safety-and-wellbeing-policy-march-2025-a5469654.pdf"
+        ],
+        "salary_text": "$100,338.66"
+      },
+      "field_evidence": {
+        "band": "pdf_or_docx",
+        "closing_date": "pdf_or_docx",
+        "description": "pdf_or_docx",
+        "salary": "pdf_or_docx",
+        "strategy": "platform:native_council_custom",
+        "title": "detail_html"
+      },
+      "job_id": "09e1f8d357a74c2900b1",
+      "observation_id": "46f80e75c8b6f626c9b62492",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Frankston",
+      "source_id": "frankston-native-council-custom",
+      "source_platform": "native_council_custom",
+      "source_strategy": "platform:native_council_custom",
+      "source_url": "https://careers.frankston.vic.gov.au/jobs/search",
+      "title": "Workplace Safety Advisor",
+      "url": "https://careers.frankston.vic.gov.au/jobs/workplace-safety-advisor-frankston-vic-australia",
+      "first_seen_at": "2026-12-15T13:46:20Z",
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 1,
+      "observed_status": "seen_latest_run"
+    },
+    {
       "band": 4,
       "classification_status": "explicit_band",
       "closing_date": "2026-10-22",
@@ -34222,7 +34269,7 @@
       "evidence": {
         "band_text": "Classification Band 7",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/468/applicationForm/TransferFile.ashx?sData=UFUtVjMtP0bbksbq2hjf8Ms-0KzEHkTT25Y5tMSWq1f3kCfGVNETbXwjvmUP_PYirD3xogsaa5C56iiwk4ZyjnUFn8pe4fFzfu_cxVsJYF395Ta9cCfzbATauz4kxbqte8btH8JvzlsHWR3XKxa2MApmK6uw2A~~"
+          "https://secure.dc2.pageuppeople.com/apply/468/applicationForm/TransferFile.ashx?sData=UFUtVjMtw-bKPSPPsE2cvyP6sizDzMXWleXyg2Wk5CrRXM8j_KsmoY7CD5zNs_jLJeuW57S2qtu5TMJzNzE1vEpIMBlO6JP_eAJwTce1e_5K1RAdnnPYZteCLmJkk11qog5f-Azg6CDS2MKrw5SLZAZefjl4Tg~~"
         ],
         "salary_text": "$71.59 to $80.20"
       },
@@ -34235,9 +34282,9 @@
         "title": "detail_html"
       },
       "job_id": "2efd399d8d2a64bb83c5",
-      "observation_id": "3bdbc7f8bd3658a4f528f8d7",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "1fc6fffc182f1db46c17aa1f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Glen Eira",
       "source_id": "glen-eira-native-council-custom",
@@ -34247,8 +34294,8 @@
       "title": "Ai Solutions Engineer",
       "url": "https://careers.gleneira.vic.gov.au/jobs/ai-solutions-engineer-glen-eira-vic-australia",
       "first_seen_at": "2026-12-14T07:32:03Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -40463,9 +40510,9 @@
         "title": "detail_html"
       },
       "job_id": "7b10b3db409c24560ee8",
-      "observation_id": "ef09d031c0a25e0abe09420e",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "340d4729a76376f1a3d225ab",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Dandenong",
       "source_id": "greater-dandenong-native-council-custom",
@@ -40475,8 +40522,8 @@
       "title": "Maternal and Child Health Mch Nurse Relievers",
       "url": "https://jobs.greaterdandenong.vic.gov.au/jobs/maternal-and-child-health-mch-nurse-relievers",
       "first_seen_at": "2026-05-29T04:51:29Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 207,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 208,
       "observed_status": "seen_latest_run"
     },
     {
@@ -43385,7 +43432,7 @@
       "first_seen_at": "2026-12-01T08:26:06Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 13,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 125701.97,
@@ -43520,7 +43567,7 @@
       "first_seen_at": "2026-12-01T08:26:06Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 13,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 109342.91,
@@ -43718,7 +43765,7 @@
       "evidence": {
         "band_text": "Band 5",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMt-PrCuTNYpQy-4VNBi17VCa-4DLu4ICi3L_XcyGg3N4RAIiU9zXIwLsTCqdD27hdllkdFmT45lzl7Qs1MTbCyNg7LyUbv0DMp4-nkwcCLC6ywh20mINx9KMAQKDoOOynjnIK4ueHELHpIkA41Z4ChmXPcYQWqivQE9uIkj7SPgYk~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtlg--G6QRg373dvDcEJGur6fI1AFUHR4Kcpo_mtaSD5ux0VPq0TjlmsZmijcq4fHogqAKw7HtE-YuK0iQ1FA88nSITsIFE7nWEkOAF8jRAPDyuhx1OzqHZF2xaCCqx8HrPVcqKt99ylHpgSPc3gjtnwR1v0Enr6AZ5JdDWT1OS_c~"
         ],
         "salary_text": "$83,436.03"
       },
@@ -43731,9 +43778,9 @@
         "title": "detail_html"
       },
       "job_id": "7e96b4c97194d601e892",
-      "observation_id": "4da9e429cd5066ad2bcf7100",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "a033760b0ed96e793acd76bc",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -43743,8 +43790,8 @@
       "title": "Customer Service Coordinator Linda Mcgill Aquatic Centre Drysdale",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500841/customer-service-coordinator-linda-mcgill-aquatic-centre-drysdale",
       "first_seen_at": "2026-12-09T03:30:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -47087,7 +47134,7 @@
       "evidence": {
         "band_text": "Band 8",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtC6KY9XvAVxDsPoLydH2Q-qXX5QvnsI3BDIXm1obISHQdBaUfpL6_gueec0Q_KXQPtueJ4ZyRqjsxNLkkEZ3IBZkkdBugoRqDP-vgW-8Y2ZT1W7Dchcl8-I6XDtjrDaYBLYUMQP_-EdOCw3q5vimsIzeiBPf8uXI-nhSJX5jk5Yk~"
+          "https://secure.dc2.pageuppeople.com/apply/887/applicationForm/TransferFile.ashx?sData=UFUtVjMtkRpoqVsXhWdjmvz3bBiwVGFIzJD5pDJpGDy5R4f6AhMAqIgIuxjgIcQxFQr3Y7R9vx5JQDpCA6LTQW6994oMoWRdCJCcqqcPGE-_powfLFpnZmkMACoxN4hzomjFu4rLLNlGtjhr20i5YwSdhVeO8Bi2JEHdlWOEOIed97y5CtE~"
         ],
         "salary_text": "$125,701.97"
       },
@@ -47100,9 +47147,9 @@
         "title": "detail_html"
       },
       "job_id": "93e9dd9346e37535eaf8",
-      "observation_id": "7f4dc4ce6d666d34841cfa14",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "c20a2d447f8c13f9a08cfd30",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Greater Geelong",
       "source_id": "greater-geelong-pageup",
@@ -47112,8 +47159,8 @@
       "title": "Senior Procurement Planning and Contract Management Officer",
       "url": "https://careers.pageuppeople.com/887/cw/en/job/500919/senior-procurement-planning-and-contract-management-officer",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -54952,6 +54999,52 @@
       "observed_status": "not_seen_latest_run"
     },
     {
+      "advertised_salary_max": 97258.47,
+      "advertised_salary_min": 83593.07,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "Remuneration will be $83,593.07 to $97,258.47 (depending on experience) (pro-rata for part time) plus superannuation in accordance with",
+      "band": 5,
+      "classification_status": "explicit_band",
+      "closing_date": "2026-12-23",
+      "closing_text": "Closing on: 23 Dec 2026 Position Description About the role Are you a recent graduate with a passion for technology, data and p",
+      "council_key": "KNOX",
+      "council_name": "Knox City Council",
+      "description_excerpt": "Graduate – Data Management and Analytics 496701 Knox Civic Centre Permanent Full-time Closing on: 23 Dec 2026 Position Description About the role Are you a recent graduate with a passion for technology, data and problem solving, and highly motivated to develop your technical skills across a range...",
+      "description_hash": "b309e6a7a9601a90ddb2f577723cd4fa",
+      "description_status": "fetched",
+      "evidence": {
+        "band_text": "Classification Band 5",
+        "document_urls": [
+          "https://secure.dc2.pageuppeople.com/apply/1000/applicationForm/TransferFile.ashx?sData=UFUtVjMtLGBelfdq9nQpUiHSpguDBMFXQxQPOJhFjMmAJK0V5q3vCgpe4S670_Qb5EyKDVRHYljjp1xadbztcd3GvUovLl5YWjGDbvZ_d5Y7Pbx0Jkaju5TnWezkV_WlBci7_-krZZuLlr40uezj2yERvFDhYfnTaXZSIUgBhGTKK1Ca9eI~"
+        ],
+        "salary_text": "$83,593.07 to $97,258.47"
+      },
+      "field_evidence": {
+        "band": "pdf_or_docx",
+        "closing_date": "pdf_or_docx",
+        "description": "pdf_or_docx",
+        "salary": "pdf_or_docx",
+        "strategy": "platform:pageup",
+        "title": "detail_html"
+      },
+      "job_id": "7036354e2a8c32dec819",
+      "observation_id": "313fe641f478b46b951d6b3f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Knox",
+      "source_id": "knox-pageup",
+      "source_platform": "pageup",
+      "source_strategy": "platform:pageup",
+      "source_url": "https://careers.pageuppeople.com/1000/cw/en/listing/",
+      "title": "Graduate – Data Management and Analytics",
+      "url": "https://careers.knox.vic.gov.au/jobs/graduate-data-management-and-analytics-knox-civic-centre-vic-australia",
+      "first_seen_at": "2026-12-15T13:46:20Z",
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 1,
+      "observed_status": "seen_latest_run"
+    },
+    {
       "advertised_salary_max": 70.33,
       "advertised_salary_min": 66.6,
       "advertised_salary_period": "hour",
@@ -57520,9 +57613,9 @@
       },
       "job_id": "f937901e10f3cd148e1e",
       "location_text": "Morwell",
-      "observation_id": "cebc7e052d1b256a2f28d5e7",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "43e5cd65510c90397df217d3",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -57533,8 +57626,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/SbnPD9/Learning-Development-Advisor?source=public",
       "work_type": "Full Time Employee",
       "first_seen_at": "2026-12-09T03:30:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -58175,9 +58268,9 @@
       },
       "job_id": "f9fb262f9e12c6a64108",
       "location_text": "Morwell",
-      "observation_id": "3e17ba029d5091865a5d8ed6",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "aea72b2ba53e6884ec8946dd",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -58188,8 +58281,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/xbbU5M/Procurement-Officer?source=public",
       "work_type": "Part Time - Temporary",
       "first_seen_at": "2026-12-09T03:30:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -58486,9 +58579,9 @@
       },
       "job_id": "dbfa045f0ed8c1461aa5",
       "location_text": "Across Latrobe City",
-      "observation_id": "64abb616ebedfde88457a778",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "61be235de77b585f7639936a",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Latrobe",
       "source_id": "latrobe-pulse",
@@ -58499,8 +58592,8 @@
       "url": "https://latrobe.pulsesoftware.com/Pulse/job/uyz0CP/School-Crossing-Supervisor?source=public",
       "work_type": "Casual Employee",
       "first_seen_at": "2026-07-31T19:41:11Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 128,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 129,
       "observed_status": "seen_latest_run"
     },
     {
@@ -60137,9 +60230,9 @@
       },
       "job_id": "a6febdab6cf9b37ee1d8",
       "location_text": "Wedderburn",
-      "observation_id": "5bb01f95312291e251976a77",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "ee272218f6b37103a1ed73f9",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Loddon",
       "source_id": "loddon-pulse",
@@ -60150,8 +60243,8 @@
       "url": "https://loddon.pulsesoftware.com/Pulse/job/QMgNIK/Works-Coordinator?source=public",
       "work_type": "Full Time",
       "first_seen_at": "2026-12-14T07:32:03Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -66190,7 +66283,7 @@
       "first_seen_at": "2026-12-01T08:26:06Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 13,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 122758.0,
@@ -68048,9 +68141,9 @@
         "title": "detail_html"
       },
       "job_id": "8d4e07bf5bd3e13a1cc5",
-      "observation_id": "69d910103ac46375467d1cbe",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "2143cfea87913f22e9455453",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -68060,8 +68153,8 @@
       "title": "Internal Communications Coordinator",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1961-internal-communications-coordinator",
       "first_seen_at": "2026-12-03T19:24:07Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -69018,9 +69111,9 @@
         "title": "detail_html"
       },
       "job_id": "909709a5f35b9bff1490",
-      "observation_id": "f53b9f35408139e3d8facdba",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "7ef05b3d43ed854405dcea8f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Melton",
       "source_id": "melton-applynow",
@@ -69030,8 +69123,8 @@
       "title": "Property Coordinator",
       "url": "https://meltoncity-external.applynow.net.au/jobs/MEL1960-property-coordinator",
       "first_seen_at": "2026-12-02T14:58:37Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 12,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 13,
       "observed_status": "seen_latest_run"
     },
     {
@@ -72405,7 +72498,7 @@
       "description_status": "document",
       "evidence": {
         "document_urls": [
-          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3295/6984/Position-Description---Maternal-and-Child-Health-Nurse---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261214%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261214T073249Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7e58b5840dcd0f0e4e2fbd638ccf4d08ca351f4363b0408ea125c2ad54e2a6bd"
+          "https://scouttalent-prod-au-scout-files-097590976289.s3.ap-southeast-2.amazonaws.com/files/attachments/3295/6984/Position-Description---Maternal-and-Child-Health-Nurse---November-2026.pdf?response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARNOHAD4Q2II675R2%2F20261215%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261215T134659Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=f94c44303b2cb5517a5b19dc74b9a3a653d8cd840bc284e2c4b61834c088b524"
         ],
         "salary_text": "$71.22"
       },
@@ -72418,9 +72511,9 @@
         "title": "detail_html"
       },
       "job_id": "172413eaef04f8db142e",
-      "observation_id": "d58bb530c17ae2878d54f32b",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "fae026d11de1f927f1db237e",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Merri-bek",
       "source_id": "merri-bek-native-council",
@@ -72430,8 +72523,8 @@
       "title": "Maternal and Child Health Nurse",
       "url": "https://applynow.net.au/jobs/MER10176-maternal-and-child-health-nurse",
       "first_seen_at": "2026-11-24T03:54:08Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 20,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 21,
       "observed_status": "seen_latest_run"
     },
     {
@@ -73036,7 +73129,7 @@
       "first_seen_at": "2026-11-19T00:04:26Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 25,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 128000.0,
@@ -80915,9 +81008,9 @@
         "title": "detail_html"
       },
       "job_id": "85d20cd4dde1fe908479",
-      "observation_id": "c7451aa76923d7364441b45b",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "a9e0b555de89aab3c173ccf2",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Moira",
       "source_id": "moira-elmo-talent",
@@ -80927,8 +81020,8 @@
       "title": "Coordinator Finance",
       "url": "https://moira.elmotalent.com.au/careers/Moira/job/view/347",
       "first_seen_at": "2026-12-14T07:32:03Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 1,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 2,
       "observed_status": "seen_latest_run"
     },
     {
@@ -86495,7 +86588,7 @@
       "band": 2,
       "classification_status": "explicit_band",
       "closing_date": "2023-06-20",
-      "closing_text": "Direct Care Worker (Qualified or Trainee) | Mount Alexander Shire Council Skip to main content opens in new tab or window Menu Open Search Search My Property Waste and recycling Find your bin collection day Your bins are changing My bins Waste transfer stations: Castlemaine and Maldon A-Z guide to waste and recycling Recycling and composting Hard rubbish Illegal rubbish dumping Free mulch now available Rates Paying your rates What your rates pay for How rates are calculated Rates information Rates objections and queries Change your address or details Get your rates notice via email Hardship and assistance Pets and animals Pets Wildlife and pests Animal issues and concerns Animal business registrations Lost animals Keeping multiple animals Livestock and farm animals Permits for owners My Area - information and what's near you Drains and stormwater Trees and vegetation Respecting your neighbours Preparing your home for an emergency Community and Wellbeing About our shire People Traditional Owners Getting here Employment and economy Recreation Guide for new residents Sustainability Community buildings and facilities Venues for hire Public toilets Grants, funding and awards Community Grants Event grants Business grants Youth grants Community Christmas celebration grants Help finding grant opportunities Awards Emergencies and preparation Fire and heat Summer Preparedness Events January 2026 fire event Storms and floods Pets and animals during emergencies Emergency Dashboard Emergency contacts Council's role in an emergency Emergency Planning Assistance H5 bird flu Environment and climate Natural environment Climate change Weed management Pest control Healthy Landscapes regenerative agriculture program Sustainability newsletter Roads, footpaths, drains and other infrastructure Streets and roads Drains and stormwater Bridges Footpaths, trails and nature strips Improvement projects Children and families Schools, kindergartens and childcare services Maternal and child health Immunisation Council is conducting a Childcare Feasibility Study Mount Alexander Early Years Plan Mount Alexander Middle Years Plan Kids' activities Young people Mount Alexander Shire Youth Youth programs and events Youth services and support Youth grants Subscribe to the Youth Newsletter Aged care and home support services Getting help for the first time Social connection and activities Support in your home Access and inclusion Support for carers Community wellbeing bus Aged care service fees Providing you with a safe and quality service Update on Council's aged care services Parking and transport Parking fines and restrictions Parking permits Transport Host an event Register your event Venue hire Event grants Information for event managers Filming in the shire Volunteer Community directory Healthy living Healthy Loddon Campaspe Fun kids activities Community wellbeing bus Youth programs and events Social activities for older adults and people with disability Volunteering Alcohol harm prevention Active Transport Strategy Community safety and awareness Flying-foxes Local laws and fines Graffiti Respecting your neighbours Asbestos Food safety School crossing safety Tobacco Water pollution Diversity, inclusion and equal access Gender equity LGBTIQA+ community Disability and equal access Help shape Mount Alexander Shire Current projects on Shape Councillor listening posts Learn more about community consultation Mental health services and support Council Work with us Current vacancies Why work with us? Hear from our people Volunteer with us Information for applicants Council meetings Upcoming Council Meetings 2026 Past Council Meeting Agendas and Minutes Public questions and comments Petitions Council information Meet your Councillors Council elections Policies, publications and strategies Our organisation All Council fees and charges Report an issue Bin collection - missed bin Drainage and flooding Fire hazards Footpaths and trails Damaged buildings or facilities Graffiti Potholes Road maintenance issues Rubbish dumping Signs - damage or maintenance Trees and pruning Other issues Dead wildlife removal Animals Noise Make an online payment Contact us Call us Email us Visit us Connect with us Meet your Councillors Report an issue News and updates Australia Day – Survival Day community event Council releases proposed budget for 2023/2024 Council News - 20 June 2023 Council adopts 2023/2024 Budget Local law changed to allow tiny homes on wheels Provide your feedback on Council’s vision for managing waste Let’s talk about dogs at Western Reserve Meet the friendly faces at Council Healthy Loddon Campaspe announces new projects in region New team members to help with flood recovery and preparedness Council commits to providing aged care services to community Have your say on proposal to increase affordable housing Council news - 23 July 2024 Council news – 4 February 2025 Castlemaine stars in new feature film – Latest updates! Council invites families to shape the future of childcare in our shire Council invites local artists to exhibit at Phee Broadway foyer Artists invited to apply for public art commission Council funds 15 community groups through Event Grants program Mount Alexander Shire Active Living Census results are here Castlemaine Community House calls for Christmas Lunch volunteers Have your say on Council’s draft Biodiversity Strategy Rates Have your say Governance and transparency Public registers Child Safe Standards Freedom of Information Making a complaint Claims against Council Public Interest Disclosures Local laws, permits, and fines Local laws Fines and infringements Local law permits and forms Committees Tenders and quotations Submit and view tenders Doing business with Council Eftsure - Supplier payment verification system Citizenship ceremonies Building and Planning Do I need a building or planning permit? Install a pool or spa Renovate, extend or alter my house Build a shed, garage or carport Build a deck or balcony Replace your roof Install an antenna, mast or pole Demolish a building Install or replace doors and windows Build or replace a fence Restump, reblock or change underpinnings on a building Build a retaining wall Relocate a shipping container Fit out a shop or run a home based business Installing a sign Erecting a tent, stage or other temporary structure Build a verandah, porch, pergola or patio Install a wood heater Something else? Septic tanks Building services Do I need a building permit? Applying for a building permit Request building plans or property information Swimming pools and spas Septic tanks Asset protection permits Conducting works on Council property? Building in bushfire prone areas Report and consent Planning services Do I need a planning permit? Preparing and lodging a planning permit Current and past planning applications Understanding the application process Speak with a planner Apply to change or extend a planning permit Subdividing your land Development Contributions The Planning Scheme Forms, fees and checklists Council projects Major projects Projects and works Maintenance programs Planning for the future The planning scheme Planning scheme amendments Strategic planning projects Affordable housing Development plans Heritage What is heritage? Heritage overlays Heritage resources Heritage studies Roads, footpaths, drains and other infrastructure Wastewater and septic tanks Resources for professionals Developer information Infrastructure Design Manual Model for Urban Stormwater Improvement Conceptualisation (MUSIC) guide Site Environmental Management Plans (SEMP) Business and Growth Business support Business support services Business networks Business grants Subscribe to our business newsletter Business Resource Hub Bushfire recovery for businesses Business recovery hub and advisory service Financial assistance Insurance, legal and dispute support Clean-up and property matters Workforce and employment issues Wellbeing and mental health support Business permits Outdoor trading Accommodation businesses Mobile food business A-Frame signboards Register your animal business Food businesses Health and beauty businesses Signage Planning permits Building permits Training and events Business newsletter Economic profile Doing business with Council Tenders and Quotations Business Directory Business Directory Terms and Conditions Local spotlight EnviroShop Newstead Flying Fox Chauffeur Service Migrant Women in Business (MWIP) Maldon Bakery StartUp Central Victoria Workspace Australia Virtual Contact Centre Goodness Flour Castlemaine Graffiti Busters and NHW Inc. Blumes Historic Bakery Daedulux Forêt Distilling Harcourt Valley Community House Explore the shire What’s on in Castlemaine, Maldon and Surrounds Community events and things to do Parks, reserves, and playgrounds Our creative community Public art Filming and photography Busking permits Arts News newsletter Grants and funding Creative industry events Walks, tracks and trails Castlemaine Library Community buildings and venues for hire Our exhibitions and event venues Boorp Boorp Boondyil Phee Broadway Theatre foyer Mechanics Lane Council venues for hire Market Building Old Bank Corner Castlemaine Town Hall Public pools Castlemaine Pool Harcourt Pool Maldon Swimming Pool Newstead and District Swimming Pool Chewton Pool Visitor information Visit our tourism website Visitor Information Centres Castlemaine Botanical Gardens Explore the collections History of the gardens Significant trees Lake Joanna Playgrounds, BBQ's and more Educational sheets Gastronomy Eat and drink in Castlemaine, Maldon and surrounds Bendigo, region of gastronomy Sign up to our tourism newsletter Permit finder Septic tank permits - install or alter Footpath trading Accommodation business registration A-frame signs permit Animal business registrations Food business registrations Health and beauty business registration Signage permits Pet registrations Tourism marketing partnership application Works within a road reserve permit Request building plans or property information Filming in the shire permit Works on Council land permit Asset protection permit Residential parking permit Accessible parking permit Planning permit Busking permit Open air burn permit Excess animals permit Mobile food business (on Council land) permit Road closure for events permit Community event signage permit Event registration Amend a planning permit Extension of time to a planning permit Siting variation consent application Projections beyond the street alignment consent application Build on flood-prone land consent application Building demolition consent application Building permit Swimming pool or spa registration Certificate of Barrier Compliance Places of public entertainment permit (POPE) Temporary structures permit Fundraising Collecting charitable money or gifts permit Camping on public or private land VicSmart Planning Permit Home / Council / Work with us / Current vacancies / Direct Care Worker (Qualified or Trainee) Direct Care Worker (Qualified or Trainee) Ongoing Applications Reference number 23-DCW Job Type Part Time or Casual Package Band 2 Position Description Position-Description-Direct-Care-Worker-Part-Time-or-Casual.pdf (PDF, 182KB) Part Time or Casual positions Ongoing Band 2 Part time - commencing $63,921 pa (pro-rata) / $33.51 per hour + Super + Allowances Casual - $41.88 per hour (incl. loading) + Super + Allowances Closing Date: Applications are accepted at all times. We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. We currently provide services in Mount Alexander Shire and Central Goldfields Shire. This is your opportunity to bring your passion and skills to be part of a professional and dedicated team providing high quality in-home support to frail older people and people with disabilities in our community. The role provides tailored services to help clients live healthy, independent and active lives through assistance with daily tasks and activities. Direct Care Worker Traineeship Opportunities: If you don’t already have a certificate III in Individual Support, you can also apply here for a Trainee Direct Care Worker position, to earn and learn on the job. Minimum Qualifications and Experience You must have, or be willing to obtain: Current Police Check Current Working with Children Check Triple vaccinated for COVID (2 doses plus a booster). Current Drivers license and roadworthy, registered and comprehensively insured vehicle for work travel Applicants must be able to work weekends. First Aid and CPR certificate will be gained though training and applied to the role as required If you have any queries or would like to discuss the role, the key contacts are: Sarah Newstead In Home Support Coordinator – East (03) 5471 1845 Talia Jenkin In Home Support Coordinator – West (03) 5471 1728 To apply for a Direct Care Worker or Direct Care Worker Trainee position, please provide a cover letter (no more than 2 pages) outlining why you are interested and the best candidate for this role, and your current resume. Additional information Mount Alexander Shire Council is committed to providing a safe, inclusive, and respectful workplace. We are an equal opportunity employer and are committed to child safety with zero tolerance for child abuse. We value a diverse workforce and encourage applicants from all cultures, sexual orientations, gender identities and backgrounds. Applicants can expect that the recruitment process will include interviewing, reference checks and criminal history checks. Some positions will also be required to provide a Working with Children Check, and medical assessments including drug and alcohol testing may be undertaken. For more information on the recruitment process, please download the Candidate information document from our website. Apply now Email this job Back to top Site Footer Acknowledgement of Country Mount Alexander Shire Council acknowledges that the Traditional Custodians of this land, the Dja Dja Wurrung and Taungurung peoples, proudly survive. We acknowledge their continued practise of custom and their close cultural, spiritual, physical, social, historical and economic relationship with the land and waters that make up their Country, which includes Mount Alexander Shire. Site Footer Contact Us 27 Lyttleton Street Castlemaine, Victoria 3450 Djaara Country T (03) 5471 1700 E info@mountalexander.vic.gov.au Visit our Contact us page . Site Footer Quick Links Castlemaine, Maldon and Surrounds Mount Alexander Youth Shape Mount Alexander National Relay Service Site Footer Share & Connect Like us on Facebook Follow us on Instagram Watch our Youtube Channel Join us on LinkedIn Disclaimer & copyright | Privacy Statement | Sitemap © 2026 Mount Alexander Shire Council | Powered by Granicus IE=edge,chrome=1 #FFFFFF OpenCities - https://granicus.com/product/opencities width=device-width, initial-scale=1.0 yes We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. article https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Direct-Care-Worker Direct Care Worker (Qualified or Trainee) We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. https://www.mountalexander.vic.gov.au/files/ocwebsite/Public/HeroImage/MASC_OGV_2020-social.jpg?w=1200 summary Direct Care Worker (Qualified or Trainee) We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. https://www.mountalexander.vic.gov.au/files/ocwebsite/Public/HeroImage/MASC_OGV_2020-social.jpg?w=1080 L8QpI-9IfjSeOEo9pMqxsIGkMOJ8YWnoqTjQZXdaRN4 #000000 /files/ocfavicon/Public/browserconfig.xml?V=638116306734860987 Mount Alexander Shire Council - Home - Logo primary Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand You Are Here : Position-Description-Direct-Care-Worker-Part-Time-or-Casual.pdf Apply now Email this job",
+      "closing_text": "Direct Care Worker (Qualified or Trainee) | Mount Alexander Shire Council Skip to main content opens in new tab or window Menu Open Search Search My Property Waste and recycling Find your bin collection day Your bins are changing Waste transfer stations: Castlemaine and Maldon My bins A-Z guide to waste and recycling Recycling and composting Hard rubbish Illegal rubbish dumping Free mulch now available Rates Paying your rates What your rates pay for How rates are calculated Rates information Rates objections and queries Change your address or details Get your rates notice via email Hardship and assistance Pets and animals Pets Wildlife and pests Animal issues and concerns Animal business registrations Lost animals Keeping multiple animals Livestock and farm animals Permits for owners My Area - information and what's near you Drains and stormwater Trees and vegetation Respecting your neighbours Preparing your home for an emergency Community and Wellbeing About our shire People Traditional Owners Getting here Employment and economy Recreation Guide for new residents Sustainability Community buildings and facilities Venues for hire Public toilets Grants, funding and awards Community Grants Event grants Business grants Youth grants Community Christmas celebration grants Help finding grant opportunities Awards Emergencies and preparation Fire and heat Summer Preparedness Events January 2026 fire event Storms and floods Pets and animals during emergencies Emergency Dashboard Emergency contacts Council's role in an emergency Emergency Planning Assistance H5 bird flu Environment and climate Natural environment Climate change Weed management Pest control Healthy Landscapes regenerative agriculture program Sustainability newsletter Roads, footpaths, drains and other infrastructure Streets and roads Drains and stormwater Bridges Footpaths, trails and nature strips Improvement projects Children and families Schools, kindergartens and childcare services Maternal and child health Immunisation Council is conducting a Childcare Feasibility Study Mount Alexander Early Years Plan Mount Alexander Middle Years Plan Kids' activities Young people Mount Alexander Shire Youth Youth programs and events Youth services and support Youth grants Subscribe to the Youth Newsletter Parking and transport Parking fines and restrictions Parking permits Transport Aged care and home support services Getting help for the first time Social connection and activities Support in your home Access and inclusion Support for carers Community wellbeing bus Aged care service fees Providing you with a safe and quality service Update on Council's aged care services Volunteer Host an event Register your event Venue hire Event grants Information for event managers Filming in the shire Community directory Healthy living Healthy Loddon Campaspe Fun kids activities Community wellbeing bus Youth programs and events Social activities for older adults and people with disability Volunteering Alcohol harm prevention Active Transport Strategy Community safety and awareness Flying-foxes Local laws and fines Graffiti Respecting your neighbours Asbestos Food safety School crossing safety Tobacco Water pollution Diversity, inclusion and equal access Gender equity LGBTIQA+ community Disability and equal access Help shape Mount Alexander Shire Current projects on Shape Councillor listening posts Learn more about community consultation Mental health services and support Council Work with us Current vacancies Why work with us? Hear from our people Volunteer with us Information for applicants Council meetings Upcoming Council Meetings 2026 Past Council Meeting Agendas and Minutes Public questions and comments Petitions Council information Meet your Councillors Council elections Policies, publications and strategies Our organisation All Council fees and charges Report an issue Bin collection - missed bin Drainage and flooding Fire hazards Footpaths and trails Damaged buildings or facilities Graffiti Potholes Road maintenance issues Rubbish dumping Signs - damage or maintenance Trees and pruning Other issues Dead wildlife removal Animals Noise Make an online payment Contact us Call us Email us Visit us Connect with us Meet your Councillors Report an issue News and updates Australia Day – Survival Day community event Council releases proposed budget for 2023/2024 Council News - 20 June 2023 Council adopts 2023/2024 Budget Local law changed to allow tiny homes on wheels Provide your feedback on Council’s vision for managing waste Let’s talk about dogs at Western Reserve Meet the friendly faces at Council Healthy Loddon Campaspe announces new projects in region New team members to help with flood recovery and preparedness Council commits to providing aged care services to community Have your say on proposal to increase affordable housing Council news - 23 July 2024 Council news – 4 February 2025 Castlemaine stars in new feature film – Latest updates! Council invites families to shape the future of childcare in our shire Council invites local artists to exhibit at Phee Broadway foyer Artists invited to apply for public art commission Council funds 15 community groups through Event Grants program Mount Alexander Shire Active Living Census results are here Castlemaine Community House calls for Christmas Lunch volunteers Have your say on Council’s draft Biodiversity Strategy Rates Have your say Governance and transparency Public registers Child Safe Standards Freedom of Information Making a complaint Claims against Council Public Interest Disclosures Local laws, permits, and fines Local laws Fines and infringements Local law permits and forms Committees Tenders and quotations Submit and view tenders Doing business with Council Eftsure - Supplier payment verification system Citizenship ceremonies Building and Planning Do I need a building or planning permit? Install a pool or spa Renovate, extend or alter my house Build a shed, garage or carport Build a deck or balcony Replace your roof Install an antenna, mast or pole Demolish a building Install or replace doors and windows Build or replace a fence Restump, reblock or change underpinnings on a building Build a retaining wall Relocate a shipping container Fit out a shop or run a home based business Installing a sign Erecting a tent, stage or other temporary structure Build a verandah, porch, pergola or patio Install a wood heater Something else? Septic tanks Building services Do I need a building permit? Applying for a building permit Request building plans or property information Swimming pools and spas Septic tanks Asset protection permits Conducting works on Council property? Building in bushfire prone areas Report and consent Planning services Do I need a planning permit? Preparing and lodging a planning permit Current and past planning applications Understanding the application process Speak with a planner Apply to change or extend a planning permit Subdividing your land Development Contributions The Planning Scheme Forms, fees and checklists Council projects Major projects Projects and works Maintenance programs Planning for the future The planning scheme Planning scheme amendments Strategic planning projects Affordable housing Development plans Heritage What is heritage? Heritage overlays Heritage resources Heritage studies Roads, footpaths, drains and other infrastructure Wastewater and septic tanks Resources for professionals Developer information Infrastructure Design Manual Model for Urban Stormwater Improvement Conceptualisation (MUSIC) guide Site Environmental Management Plans (SEMP) Business and Growth Business support Business support services Business networks Business grants Subscribe to our business newsletter Business Resource Hub Bushfire recovery for businesses Business recovery hub and advisory service Financial assistance Insurance, legal and dispute support Clean-up and property matters Workforce and employment issues Wellbeing and mental health support Business permits Outdoor trading Accommodation businesses Mobile food business A-Frame signboards Register your animal business Food businesses Health and beauty businesses Signage Planning permits Building permits Training and events Business newsletter Economic profile Doing business with Council Tenders and Quotations Business Directory Business Directory Terms and Conditions Local spotlight EnviroShop Newstead Flying Fox Chauffeur Service Migrant Women in Business (MWIP) Maldon Bakery StartUp Central Victoria Workspace Australia Virtual Contact Centre Goodness Flour Castlemaine Graffiti Busters and NHW Inc. Blumes Historic Bakery Daedulux Forêt Distilling Harcourt Valley Community House Explore the shire What’s on in Castlemaine, Maldon and Surrounds Community events and things to do Parks, reserves, and playgrounds Our creative community Public art Filming and photography Busking permits Arts News newsletter Grants and funding Creative industry events Walks, tracks and trails Castlemaine Library Community buildings and venues for hire Our exhibitions and event venues Boorp Boorp Boondyil Phee Broadway Theatre foyer Mechanics Lane Council venues for hire Market Building Old Bank Corner Castlemaine Town Hall Public pools Castlemaine Pool Harcourt Pool Maldon Swimming Pool Newstead and District Swimming Pool Chewton Pool Visitor information Visit our tourism website Visitor Information Centres Castlemaine Botanical Gardens Explore the collections History of the gardens Significant trees Lake Joanna Playgrounds, BBQ's and more Educational sheets Gastronomy Eat and drink in Castlemaine, Maldon and surrounds Bendigo, region of gastronomy Sign up to our tourism newsletter Permit finder Septic tank permits - install or alter Footpath trading Accommodation business registration A-frame signs permit Animal business registrations Food business registrations Health and beauty business registration Signage permits Pet registrations Tourism marketing partnership application Works within a road reserve permit Request building plans or property information Filming in the shire permit Works on Council land permit Asset protection permit Residential parking permit Accessible parking permit Planning permit Busking permit Open air burn permit Excess animals permit Mobile food business (on Council land) permit Road closure for events permit Community event signage permit Event registration Amend a planning permit Extension of time to a planning permit Siting variation consent application Projections beyond the street alignment consent application Build on flood-prone land consent application Building demolition consent application Building permit Swimming pool or spa registration Certificate of Barrier Compliance Places of public entertainment permit (POPE) Temporary structures permit Fundraising Collecting charitable money or gifts permit Camping on public or private land VicSmart Planning Permit Home / Council / Work with us / Current vacancies / Direct Care Worker (Qualified or Trainee) Direct Care Worker (Qualified or Trainee) Ongoing Applications Reference number 23-DCW Job Type Part Time or Casual Package Band 2 Position Description Position-Description-Direct-Care-Worker-Part-Time-or-Casual.pdf (PDF, 182KB) Part Time or Casual positions Ongoing Band 2 Part time - commencing $63,921 pa (pro-rata) / $33.51 per hour + Super + Allowances Casual - $41.88 per hour (incl. loading) + Super + Allowances Closing Date: Applications are accepted at all times. We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. We currently provide services in Mount Alexander Shire and Central Goldfields Shire. This is your opportunity to bring your passion and skills to be part of a professional and dedicated team providing high quality in-home support to frail older people and people with disabilities in our community. The role provides tailored services to help clients live healthy, independent and active lives through assistance with daily tasks and activities. Direct Care Worker Traineeship Opportunities: If you don’t already have a certificate III in Individual Support, you can also apply here for a Trainee Direct Care Worker position, to earn and learn on the job. Minimum Qualifications and Experience You must have, or be willing to obtain: Current Police Check Current Working with Children Check Triple vaccinated for COVID (2 doses plus a booster). Current Drivers license and roadworthy, registered and comprehensively insured vehicle for work travel Applicants must be able to work weekends. First Aid and CPR certificate will be gained though training and applied to the role as required If you have any queries or would like to discuss the role, the key contacts are: Sarah Newstead In Home Support Coordinator – East (03) 5471 1845 Talia Jenkin In Home Support Coordinator – West (03) 5471 1728 To apply for a Direct Care Worker or Direct Care Worker Trainee position, please provide a cover letter (no more than 2 pages) outlining why you are interested and the best candidate for this role, and your current resume. Additional information Mount Alexander Shire Council is committed to providing a safe, inclusive, and respectful workplace. We are an equal opportunity employer and are committed to child safety with zero tolerance for child abuse. We value a diverse workforce and encourage applicants from all cultures, sexual orientations, gender identities and backgrounds. Applicants can expect that the recruitment process will include interviewing, reference checks and criminal history checks. Some positions will also be required to provide a Working with Children Check, and medical assessments including drug and alcohol testing may be undertaken. For more information on the recruitment process, please download the Candidate information document from our website. Apply now Email this job Back to top Site Footer Acknowledgement of Country Mount Alexander Shire Council acknowledges that the Traditional Custodians of this land, the Dja Dja Wurrung and Taungurung peoples, proudly survive. We acknowledge their continued practise of custom and their close cultural, spiritual, physical, social, historical and economic relationship with the land and waters that make up their Country, which includes Mount Alexander Shire. Site Footer Contact Us 27 Lyttleton Street Castlemaine, Victoria 3450 Djaara Country T (03) 5471 1700 E info@mountalexander.vic.gov.au Visit our Contact us page . Site Footer Quick Links Castlemaine, Maldon and Surrounds Mount Alexander Youth Shape Mount Alexander National Relay Service Site Footer Share & Connect Like us on Facebook Follow us on Instagram Watch our Youtube Channel Join us on LinkedIn Disclaimer & copyright | Privacy Statement | Sitemap © 2026 Mount Alexander Shire Council | Powered by Granicus IE=edge,chrome=1 #FFFFFF OpenCities - https://granicus.com/product/opencities width=device-width, initial-scale=1.0 yes We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. article https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Direct-Care-Worker Direct Care Worker (Qualified or Trainee) We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. https://www.mountalexander.vic.gov.au/files/ocwebsite/Public/HeroImage/MASC_OGV_2020-social.jpg?w=1200 summary Direct Care Worker (Qualified or Trainee) We are seeking skilled and experienced professional care workers who love supporting people to live independently in the community. This position provides services to Mount Alexander Shire and the Maryborough region. https://www.mountalexander.vic.gov.au/files/ocwebsite/Public/HeroImage/MASC_OGV_2020-social.jpg?w=1080 L8QpI-9IfjSeOEo9pMqxsIGkMOJ8YWnoqTjQZXdaRN4 #000000 /files/ocfavicon/Public/browserconfig.xml?V=638116306734860987 Mount Alexander Shire Council - Home - Logo primary Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand Expand You Are Here : Position-Description-Direct-Care-Worker-Part-Time-or-Casual.pdf Apply now Email this job",
       "council_key": "MOUNT ALEXANDER",
       "council_name": "Mount Alexander Shire Council",
       "description_excerpt": "Reference number 23-DCW Job Type Part Time or Casual Package Band 2 Position Description Position-Description-Direct-Care-Worker-Part-Time-or-Casual.pdf (PDF, 182KB)",
@@ -86517,9 +86610,9 @@
         "title": "detail_html"
       },
       "job_id": "ddcd32d2dcb30cd9bbb7",
-      "observation_id": "a01e5bf1e99c6b8701b9e86d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "0cf7ee4356459ad8312c2b23",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Mount Alexander",
       "source_id": "mount-alexander-native-council",
@@ -86529,8 +86622,8 @@
       "title": "Direct Care Worker (Qualified or Trainee)",
       "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies/Direct-Care-Worker",
       "first_seen_at": "2026-08-07T19:03:32Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 127,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 128,
       "observed_status": "seen_latest_run"
     },
     {
@@ -88584,6 +88677,49 @@
       "observed_status": "not_seen_latest_run"
     },
     {
+      "advertised_salary_max": 75761.0,
+      "advertised_salary_min": 75761.0,
+      "advertised_salary_period": "year",
+      "advertised_salary_text": "$75,761 + super and RDO Position",
+      "band": 5,
+      "classification_status": "explicit_band",
+      "closing_date": "2027-01-10",
+      "closing_text": "closing on 10 January 2027, 11:45 PM Reference Number SF/5707 Job Type Full Time Package Band 5 from $75,761 + super and RDO Po",
+      "council_key": "MURRINDINDI",
+      "council_name": "Murrindindi Shire Council",
+      "description_excerpt": "Reference Number SF/5707 Job Type Full Time Package Band 5 from $75,761 + super and RDO Position Description Position-Description-Job-642-Governance-Officer_1.pdf (PDF, 1MB)",
+      "description_hash": "c7e396207c3f4365f9c1e86a3549d7cd",
+      "description_status": "fetched",
+      "evidence": {
+        "band_text": " Band 5",
+        "salary_text": "$75,761"
+      },
+      "field_evidence": {
+        "band": "detail_html",
+        "closing_date": "detail_html",
+        "description": "detail_html",
+        "salary": "detail_html",
+        "strategy": "platform:native_council",
+        "title": "detail_html"
+      },
+      "job_id": "94444e82fa18a30de904",
+      "observation_id": "b99bb658432f046fcc4feacd",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
+      "schema_version": "jobsight.observation.v1",
+      "short_name": "Murrindindi",
+      "source_id": "murrindindi-native-council",
+      "source_platform": "native_council",
+      "source_strategy": "platform:native_council",
+      "source_url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions",
+      "title": "Governance Officer – Council Support",
+      "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions/Governance-Officer-%E2%80%93-Council-Support",
+      "first_seen_at": "2026-12-15T13:46:20Z",
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 1,
+      "observed_status": "seen_latest_run"
+    },
+    {
       "band": 5,
       "classification_status": "explicit_band",
       "closing_date": "2026-08-16",
@@ -88643,9 +88779,9 @@
         "title": "detail_html"
       },
       "job_id": "e2139e37b28a1a140e6d",
-      "observation_id": "2bc4bb4b4ac10a89252dc84c",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "aa2f3b5dd1b8b8abad75b7c6",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Murrindindi",
       "source_id": "murrindindi-native-council",
@@ -88655,8 +88791,8 @@
       "title": "Landfill and Resource Recovery Operator",
       "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions/Landfill-and-Resource-Recovery-Operator",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 16,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 17,
       "observed_status": "seen_latest_run"
     },
     {
@@ -93166,9 +93302,9 @@
         "title": "detail_html"
       },
       "job_id": "e6c477cd5cfd58096de2",
-      "observation_id": "1c91407bb08f743feeb45d6d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "cbfac801e06eca426663d5ac",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Stonnington",
       "source_id": "stonnington-elmo-talent",
@@ -93178,8 +93314,8 @@
       "title": "Branch Technician",
       "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1563",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -93978,9 +94114,9 @@
         "title": "detail_html"
       },
       "job_id": "d6e1098fd3d0d3b45e1c",
-      "observation_id": "881f1d5c8feb1badd2aac4e2",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "c165b896a8ab95f26e773adf",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Stonnington",
       "source_id": "stonnington-elmo-talent",
@@ -93990,8 +94126,8 @@
       "title": "Graduate Maternal & Child Health Nurse",
       "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1558",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -94258,9 +94394,9 @@
         "title": "detail_html"
       },
       "job_id": "ca5032fcc334377ca728",
-      "observation_id": "9a1aed26077dc75e504e898a",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "3c7da34b9618783c9df19ee3",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Stonnington",
       "source_id": "stonnington-elmo-talent",
@@ -94270,8 +94406,8 @@
       "title": "Librarian, Children's & Youth Services",
       "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1564",
       "first_seen_at": "2026-12-10T07:27:23Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 5,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 6,
       "observed_status": "seen_latest_run"
     },
     {
@@ -94319,7 +94455,7 @@
       "first_seen_at": "2026-12-08T06:01:19Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 7,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 78153.0,
@@ -94352,9 +94488,9 @@
         "title": "detail_html"
       },
       "job_id": "a8140a17b4321b74d8be",
-      "observation_id": "7796e7c95318e391de3e1415",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "07660d321cd899dad41e0a28",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Stonnington",
       "source_id": "stonnington-elmo-talent",
@@ -94364,8 +94500,8 @@
       "title": "Library Officer Children's & Youth Services",
       "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1561",
       "first_seen_at": "2026-12-09T03:30:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -96073,9 +96209,9 @@
         "title": "detail_html"
       },
       "job_id": "fd9f168b68de012a531f",
-      "observation_id": "c48ab71dcafec4eeb0368f3e",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "9046e896037017847dbed379",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Strathbogie",
       "source_id": "strathbogie-native-council",
@@ -96085,8 +96221,8 @@
       "title": "Community Development Officer",
       "url": "https://www.strathbogie.vic.gov.au/job/community-development-officer-2",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -96282,9 +96418,9 @@
         "title": "detail_html"
       },
       "job_id": "2dcbaa5a9f4ae73396a8",
-      "observation_id": "e4a01ed93399e2666c124e69",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "f5af5f3c7d4bf82a166eee5e",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Strathbogie",
       "source_id": "strathbogie-native-council",
@@ -96294,8 +96430,8 @@
       "title": "Coordinator Community Safety",
       "url": "https://www.strathbogie.vic.gov.au/job/coordinator-community-safety-2",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -97008,7 +97144,7 @@
       "first_seen_at": "2026-12-05T00:46:22Z",
       "last_seen_at": "2026-12-14T07:32:03Z",
       "sighting_count": 10,
-      "observed_status": "seen_latest_run"
+      "observed_status": "not_seen_latest_run"
     },
     {
       "advertised_salary_max": 89236.0,
@@ -97744,9 +97880,9 @@
         "title": "detail_html"
       },
       "job_id": "0b517d4a47492afe6982",
-      "observation_id": "437987f50e775372eacbe943",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "2b0a4cce3fee875c32d1639b",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Surf Coast",
       "source_id": "surf-coast-elmo-talent",
@@ -97756,8 +97892,8 @@
       "title": "Early Childhood Educator - 4 opportunities",
       "url": "https://surfcoast.elmotalent.com.au/careers/surfcoast/job/view/176",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -98797,9 +98933,9 @@
       },
       "job_id": "42f94805d88e95085a3d",
       "location_text": "Swan Hill",
-      "observation_id": "77cb1db760407c207034135d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "b27538dfb9fe2f2b36c73b39",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -98810,8 +98946,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/ymaLBZ/Contracts-and-Procurement-Business-Partner?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -98926,9 +99062,9 @@
       },
       "job_id": "a9413f2b033b9bb33021",
       "location_text": "Swan Hill",
-      "observation_id": "5b0c0fcabe4c53dbcb9a910b",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "3dd502c82d7c207d92bc0dde",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -98939,8 +99075,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/UVwecc/Customer-Service-Revenue-Officer?source=public",
       "work_type": "Temporary Full Time / Funded Position",
       "first_seen_at": "2026-12-03T19:24:07Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 11,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 12,
       "observed_status": "seen_latest_run"
     },
     {
@@ -98969,9 +99105,9 @@
       },
       "job_id": "294ab202426e1ea56f3e",
       "location_text": "Swan Hill",
-      "observation_id": "f6817fd9668f37b5d6688978",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "54415065a5daedcc4e552cae",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -98982,8 +99118,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/Xq4Zol/Development-Engineer?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 17,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 18,
       "observed_status": "seen_latest_run"
     },
     {
@@ -99055,9 +99191,9 @@
       },
       "job_id": "cdfb606901f3ee35149b",
       "location_text": "Swan Hill",
-      "observation_id": "5c31861fc644e586922b436b",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "5c1a2e8f49929707c0011c78",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -99068,8 +99204,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/QJ2hzD/Economic-Growth-Development-Manager?source=public",
       "work_type": "Permanent Full Time Position",
       "first_seen_at": "2026-11-27T01:35:55Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 17,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 18,
       "observed_status": "seen_latest_run"
     },
     {
@@ -99528,9 +99664,9 @@
       },
       "job_id": "86e8ca8c4121c4de6f7b",
       "location_text": "Swan Hill",
-      "observation_id": "84071094b254f6aa1e787213",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "ae5b0b4570d18b0e8c50937f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -99541,8 +99677,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/xc8yBe/Senior-Revenue-Customer-Service-Officer?source=public",
       "work_type": "Temporary Full Time / Funded Position",
       "first_seen_at": "2026-12-09T03:30:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 6,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 7,
       "observed_status": "seen_latest_run"
     },
     {
@@ -99571,9 +99707,9 @@
       },
       "job_id": "ec97fe94e44594f2d22b",
       "location_text": "Swan Hill",
-      "observation_id": "c7fcb76ec8d9335e038d73e7",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "40b09829019fbb4672b27fa0",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Swan Hill",
       "source_id": "swan-hill-pulse",
@@ -99584,8 +99720,8 @@
       "url": "https://swanhill.pulsesoftware.com/Pulse/job/cuZJkc/Town-Hall-Administration-Officer?source=public",
       "work_type": "Temporary Part Time / Funded Position",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -101925,9 +102061,9 @@
       },
       "job_id": "a1e9a6bf49ffe124555d",
       "location_text": "Sale",
-      "observation_id": "6143f052b98f19802c528f22",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "a4d6e65a57f9b63279e06e53",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -101938,8 +102074,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/AKNW5V/Asset-Management-Officer?source=public",
       "work_type": "Full Time Permanent",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -102567,9 +102703,9 @@
       },
       "job_id": "606495749ca2a350a2a2",
       "location_text": "Sale and Maffra",
-      "observation_id": "8905ff65d3888ad5726abeae",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "bfd32d8d0634e6941d746e98",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -102580,8 +102716,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/d6QeoG/Drainage-Technical-Officer?source=public",
       "work_type": "Full Time Permanent",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -103456,9 +103592,9 @@
       },
       "job_id": "24438581b82c52480c82",
       "location_text": "Sale",
-      "observation_id": "bc953d5d8747280140e8f0a4",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "2b0dcffe5f5d3d487849c0c9",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -103469,8 +103605,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/tUPhDp/Project-Manager-Waste?source=public",
       "work_type": "Full Time Temporary",
       "first_seen_at": "2026-12-11T09:01:28Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 4,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 5,
       "observed_status": "seen_latest_run"
     },
     {
@@ -103580,9 +103716,9 @@
       },
       "job_id": "69ed2af4ac01bf015228",
       "location_text": "Yarram depot",
-      "observation_id": "a89cc03b1f50f9d1ca5c14a4",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "753bced51a2f7391324c1662",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -103593,8 +103729,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/2WYQ4A/RM-O-General-Operator-Rural-South?source=public",
       "work_type": "Full Time Permanent",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -103670,9 +103806,9 @@
       },
       "job_id": "fa8c14022f6d489389e7",
       "location_text": "Yarram depot",
-      "observation_id": "1fb08ec8691664e8c400da6f",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "1c03d8a704c1afffff31a6f5",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Wellington",
       "source_id": "wellington-pulse",
@@ -103683,8 +103819,8 @@
       "url": "https://wellingtonvic.pulsesoftware.com/Pulse/job/t2TdAH/RM-O-Plant-Operator-Rural-South?source=public",
       "work_type": "Full Time Permanent",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -106107,7 +106243,7 @@
       "evidence": {
         "band_text": "Classification Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtk-HijO2jHeOViv9YWRabzXm_TI4GYsy_IPPBeEI8lf9N8S1BA_BzMLkI3NOtW9AE6Ph2RhEfin2SL_r0gOl3hphClz-rR3DsyAft_FI2XQHelJkO2FUpvd3NCEC5Dpxc0QKwGqr4VAwuDNbgYyD6pg~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtCwsGmmFiaALl5Z7H8YUts7iVPoOJDMIlDwRUvitn5HNS2NpCgievT4dw4zwBzBVVD2k63cOc4623i3Fqx3PuSqlJyGsXbUl3_DPQiQ7nVBnpTweOI4GBjiBSaHUgz6JculfvNtU8QnKwFBD52OD6EA~~"
         ],
         "salary_text": "$72,735.56"
       },
@@ -106120,9 +106256,9 @@
         "title": "detail_html"
       },
       "job_id": "4d68e81a2ebdd89d8c99",
-      "observation_id": "9bee991be34bc86ffd5d4fa8",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "8daf915c568a7c9e34ce719c",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -106132,8 +106268,8 @@
       "title": "Corporate Records Officer",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/496993/corporate-records-officer",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -106495,7 +106631,7 @@
       "evidence": {
         "band_text": "Classification Band 4",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtoG6dLE7p4-7GHkM9-Fdb9tJvEefoSO5KvsBczzKRhmPGv_TzqBVMaaaFQxr3mPTNaQhZ9H4U0RZZ_jBviGq7eRuVK7VcmXfm8NuSMEenOt0zk0EtIva2CQjR9_EAqQlcJNJcH6gKQvyJwXNGlQoyzQ~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtZvrzWtsNXnXSLMtZxUDwGzqDBsZSiVgjBukm13qs69ro3eNNF5sGZ006k-rjGIeyPjrlBhyP6QfMlkWm-MnFpXobBwrT11Sj6JymTardbD8BlhKsrHWupCil9c9HtVEOdHBZAScS8Hah0XP4xNIdjQ~~"
         ],
         "salary_text": "$72,735.56"
       },
@@ -106508,9 +106644,9 @@
         "title": "detail_html"
       },
       "job_id": "0f629768813497077d07",
-      "observation_id": "564b0b21fc1e1921dd81652a",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "0e607ec514859084fd2a9d9d",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -106520,8 +106656,8 @@
       "title": "Early Childhood Educator Diploma",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497015/early-childhood-educator-diploma",
       "first_seen_at": "2026-12-01T08:26:06Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 13,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 14,
       "observed_status": "seen_latest_run"
     },
     {
@@ -108533,7 +108669,7 @@
       "evidence": {
         "band_text": "Classification Band 1",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtiC-CKWlAJFltNpH4gU1-sqj2DsKL7B56R235QhngfseAfDvUIpt6cBPqoSGYl3_7wy-_V9zqlGl9F8PW3MjnXoAdufLr4IejHYeGmJSwEFquT3739361lRcFNsPuJsdnn5G5Y3WPGnIMh8DRtxljsw~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtxDIbnHGwWjeXZ0a5jD0cUsoyL3RzpAMzGrhj0a4PtTeDAzJU2seR-5fbTH8eIBH5cLIOpkfPCAhtuQ4TZsWTha0PTMehGilOZh6hu4Y3x_-JZY-t6-wE0Aqp6pTnVlfnBJHCxNmHdH5cueBwfT9B7A~~"
         ],
         "salary_text": "$38.22"
       },
@@ -108546,9 +108682,9 @@
         "title": "detail_html"
       },
       "job_id": "500028d2d3cc0101184c",
-      "observation_id": "b8f22e0953cd78ee436f16e6",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "dfb28ca7619b16e8b7e95a05",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -108558,8 +108694,8 @@
       "title": "School Crossing Supervisor",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/496888/school-crossing-supervisor",
       "first_seen_at": "2026-08-11T19:07:13Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 123,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 124,
       "observed_status": "seen_latest_run"
     },
     {
@@ -108909,7 +109045,7 @@
       "evidence": {
         "band_text": "Classification Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtzSHNMC0SS4uexA-IW6bFMDmLtYh_IL7sq5hHxtiK4-IiggwdYSUOA1okwMPQMg4gSvgD7wcMZPw3UIQeRYHVeUNa4FWJa0ohWAdQlL0Eh8eNSQTMVCyQRPYCOiMVJ74rFRlnZbtn0GQs0pqop02JpQ~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtz4TSXJHRoVEdJ1V-9IHJRgx739cn72hyD5lVvHKDt6jIyNFlZl7HVLtej9dYSck--uFBhLs6ydvoD5I6wFYC2EOEdQZ06IzjfXbFTSxoohNeccSv7DVj1CamiaNjv4hc8KQW2F-SlaaLCl7LppZk8w~~"
         ],
         "salary_text": "$97,222"
       },
@@ -108922,9 +109058,9 @@
         "title": "detail_html"
       },
       "job_id": "15435c217919f8beb800",
-      "observation_id": "fef24d98da6d4b44f9ce41f4",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "8c06e8190a91bb6542a77313",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -108934,8 +109070,8 @@
       "title": "Strategic Planner",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497023/strategic-planner",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {
@@ -109130,7 +109266,7 @@
       "evidence": {
         "band_text": "Classification Band 6",
         "document_urls": [
-          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMtISDGoOihFAGR9o3sm4h7obTGniR4uI-lbb9Mp1FcvDd8q0M4TCushCPKnXHUmlVZgj3rSHHPqE4stdrj1ie62uuxW0qn-88_tuj-mCbUfpmAReV6rvqXMQ3qeZGAaurT94C86a2RTD6qKXin31F9Jg~~"
+          "https://secure.dc2.pageuppeople.com/apply/817/applicationForm/TransferFile.ashx?sData=UFUtVjMt7kDvHUUHA3lRKDV6womlzTQjebnCNieeMFn59ctM-Ib6RyZoPfd9mpHS6oE1IxzEetkLMoWj1zHGpt-ZidlnAlx15kbykwOusi71UTbngzl6W4on7rI8_z4OxPBgA8CP8VNtD74Kx3pY7nBwoe-HEg~~"
         ],
         "salary_text": "$97,222.13"
       },
@@ -109143,9 +109279,9 @@
         "title": "detail_html"
       },
       "job_id": "d3a8f934275b1b637b61",
-      "observation_id": "776c77d6cb2aeef56bf05f7d",
-      "observed_at": "2026-12-14T07:32:03Z",
-      "run_id": "20261214T073203Z",
+      "observation_id": "26e46fec9196f88ed50c6d3f",
+      "observed_at": "2026-12-15T13:46:20Z",
+      "run_id": "20261215T134620Z",
       "schema_version": "jobsight.observation.v1",
       "short_name": "Yarra",
       "source_id": "yarra-pageup",
@@ -109155,8 +109291,8 @@
       "title": "Traffic and Transport Engineer",
       "url": "https://careers.pageuppeople.com/817/cw/en/job/497008/traffic-and-transport-engineer",
       "first_seen_at": "2026-12-08T06:01:19Z",
-      "last_seen_at": "2026-12-14T07:32:03Z",
-      "sighting_count": 7,
+      "last_seen_at": "2026-12-15T13:46:20Z",
+      "sighting_count": 8,
       "observed_status": "seen_latest_run"
     },
     {

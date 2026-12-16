@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:46:20Z",
+  "generated_at": "2026-12-16T08:24:52Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -22,14 +22,14 @@
       "status": "ok"
     },
     "applynow": {
-      "accepted_count": 5,
+      "accepted_count": 6,
       "band_coverage": 1.0,
-      "candidate_count": 5,
+      "candidate_count": 6,
       "chosen_strategies": {
         "platform:applynow": 6
       },
       "degraded": 0,
-      "description_coverage": 0.6,
+      "description_coverage": 0.6667,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
@@ -37,7 +37,7 @@
       "ok": 6,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8,
+      "salary_coverage": 0.8333,
       "sources": 6,
       "status": "ok"
     },
@@ -102,9 +102,9 @@
       "status": "ok"
     },
     "elmo_talent": {
-      "accepted_count": 6,
-      "band_coverage": 0.6667,
-      "candidate_count": 6,
+      "accepted_count": 8,
+      "band_coverage": 0.75,
+      "candidate_count": 8,
       "chosen_strategies": {
         "platform:elmo_talent": 4
       },
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 9,
-      "band_coverage": 0.8889,
-      "candidate_count": 9,
+      "accepted_count": 11,
+      "band_coverage": 0.9091,
+      "candidate_count": 11,
       "chosen_strategies": {
         "json_ld": 2,
         "platform:native_council": 30
@@ -158,19 +158,19 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8889,
+      "salary_coverage": 0.9091,
       "sources": 32,
       "status": "ok"
     },
     "native_council_custom": {
-      "accepted_count": 6,
-      "band_coverage": 0.8333,
-      "candidate_count": 6,
+      "accepted_count": 5,
+      "band_coverage": 1.0,
+      "candidate_count": 5,
       "chosen_strategies": {
         "platform:native_council_custom": 6
       },
       "degraded": 0,
-      "description_coverage": 0.8333,
+      "description_coverage": 1.0,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
@@ -223,27 +223,25 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 21,
-      "band_coverage": 0.5238,
-      "candidate_count": 35,
+      "accepted_count": 25,
+      "band_coverage": 0.48,
+      "candidate_count": 39,
       "chosen_strategies": {
         "discovered_endpoint": 2,
         "platform:pulse": 7
       },
-      "degraded": 1,
+      "degraded": 0,
       "description_coverage": 1.0,
-      "drift_flags": {
-        "junk_inflation": 1
-      },
+      "drift_flags": {},
       "failed": 0,
-      "fallback_used": 1,
-      "junk_rate": 0.4,
-      "ok": 8,
+      "fallback_used": 0,
+      "junk_rate": 0.359,
+      "ok": 9,
       "quarantined_rows": 14,
       "rejected_count": 14,
       "salary_coverage": 1.0,
       "sources": 9,
-      "status": "degraded"
+      "status": "ok"
     },
     "recruitmenthub": {
       "accepted_count": 0,
@@ -286,9 +284,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 6,
-      "band_coverage": 0.8333,
-      "candidate_count": 6,
+      "accepted_count": 8,
+      "band_coverage": 0.25,
+      "candidate_count": 8,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +299,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 1.0,
+      "salary_coverage": 0.875,
       "sources": 1,
       "status": "ok"
     },
@@ -326,99 +324,9 @@
       "status": "ok"
     }
   },
-  "run_id": "20261215T134620Z",
+  "run_id": "20261216T082452Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
-    {
-      "accepted_count": 0,
-      "candidate_count": 5,
-      "chosen_strategy": "platform:pulse",
-      "council_key": "BRIMBANK",
-      "council_name": "Brimbank City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "{1} ##LOC[OK]## {1} ##LOC[OK]## ##LOC[Cancel]## {1} ##LOC[OK]## ##LOC[Cancel]## Logout",
-          "id": "53fa3c3d0ad30d4e",
-          "kind": "form_action",
-          "url": "https://brimbank.pulsesoftware.com/Pulse/jobs"
-        },
-        {
-          "evidence": "'/RCM/Jobs/Jobs?internalOnly='",
-          "id": "843806e60f46ef02",
-          "kind": "inline_script",
-          "url": "https://brimbank.pulsesoftware.com/RCM/Jobs/Jobs?internalOnly="
-        }
-      ],
-      "drift_flags": [
-        {
-          "code": "junk_inflation",
-          "message": "junk rate 0.6",
-          "severity": "severe"
-        }
-      ],
-      "fallback_used": true,
-      "platform": "pulse",
-      "quality": {
-        "accepted_count": 2,
-        "band_count": 1,
-        "candidate_count": 5,
-        "closing_count": 2,
-        "description_count": 2,
-        "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.6,
-        "rejected_count": 3,
-        "salary_count": 2,
-        "score": 23
-      },
-      "quarantined_rows": 3,
-      "rejected_count": 3,
-      "score": 23,
-      "source_id": "brimbank-pulse",
-      "status": "degraded",
-      "strategy_results": [
-        {
-          "accepted_count": 2,
-          "candidate_count": 5,
-          "discovered_endpoint_count": 2,
-          "message": "",
-          "rejected_count": 3,
-          "score": 23,
-          "status": "ok",
-          "strategy": "platform:pulse"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 1,
-          "message": "endpoint did not return JSON",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "skipped",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 1,
-          "message": "HTTP 404",
-          "rejected_count": 0,
-          "score": -100,
-          "status": "failed",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 2,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
-        }
-      ]
-    },
     {
       "accepted_count": 3,
       "candidate_count": 3,
@@ -956,8 +864,8 @@
       ]
     },
     {
-      "accepted_count": 6,
-      "candidate_count": 6,
+      "accepted_count": 8,
+      "candidate_count": 8,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -985,31 +893,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 6,
-        "band_count": 5,
-        "candidate_count": 6,
-        "closing_count": 2,
-        "description_count": 6,
+        "accepted_count": 8,
+        "band_count": 2,
+        "candidate_count": 8,
+        "closing_count": 4,
+        "description_count": 8,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 6,
-        "score": 490
+        "salary_count": 7,
+        "score": 564
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 490,
+      "score": 564,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 6,
-          "candidate_count": 6,
+          "accepted_count": 8,
+          "candidate_count": 8,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 490,
+          "score": 564,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1054,14 +962,98 @@
           "strategy": "json_ld"
         },
         {
-          "accepted_count": 0,
-          "candidate_count": 3,
+          "accepted_count": 1,
+          "candidate_count": 14,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 3,
-          "score": -135,
+          "rejected_count": 13,
+          "score": -509,
           "status": "ok",
           "strategy": "sitemap_feed"
+        }
+      ]
+    },
+    {
+      "accepted_count": 6,
+      "candidate_count": 9,
+      "chosen_strategy": "platform:pulse",
+      "council_key": "BRIMBANK",
+      "council_name": "Brimbank City Council",
+      "discovered_endpoints": [
+        {
+          "evidence": "{1} ##LOC[OK]## {1} ##LOC[OK]## ##LOC[Cancel]## {1} ##LOC[OK]## ##LOC[Cancel]## Logout",
+          "id": "53fa3c3d0ad30d4e",
+          "kind": "form_action",
+          "url": "https://brimbank.pulsesoftware.com/Pulse/jobs"
+        },
+        {
+          "evidence": "'/RCM/Jobs/Jobs?internalOnly='",
+          "id": "843806e60f46ef02",
+          "kind": "inline_script",
+          "url": "https://brimbank.pulsesoftware.com/RCM/Jobs/Jobs?internalOnly="
+        }
+      ],
+      "drift_flags": [],
+      "fallback_used": false,
+      "platform": "pulse",
+      "quality": {
+        "accepted_count": 6,
+        "band_count": 2,
+        "candidate_count": 9,
+        "closing_count": 6,
+        "description_count": 6,
+        "duplicate_count": 0,
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.3333,
+        "rejected_count": 3,
+        "salary_count": 6,
+        "score": 321
+      },
+      "quarantined_rows": 3,
+      "rejected_count": 3,
+      "score": 321,
+      "source_id": "brimbank-pulse",
+      "status": "ok",
+      "strategy_results": [
+        {
+          "accepted_count": 6,
+          "candidate_count": 9,
+          "discovered_endpoint_count": 2,
+          "message": "",
+          "rejected_count": 3,
+          "score": 321,
+          "status": "ok",
+          "strategy": "platform:pulse"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
+          "message": "endpoint did not return JSON",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "skipped",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
+          "message": "HTTP 404",
+          "rejected_count": 0,
+          "score": -100,
+          "status": "failed",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 2,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -1071,7 +1063,20 @@
       "chosen_strategy": "platform:native_council",
       "council_key": "BULOKE",
       "council_name": "Buloke Shire Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Search SKIP TO CONTENT TOURISM SITE MAKE A PAYMENT FACEBOOK TWITTER Home About Council Your Council Council Meetings News and Consultation Have Your Say Employment What's On In Buloke Governance Publications Rates Local Laws Australia Day A",
+          "id": "82f6b800d330c9a6",
+          "kind": "form_action",
+          "url": "https://www.buloke.vic.gov.au/employment"
+        },
+        {
+          "evidence": "SITEMAP",
+          "id": "f07d41240a4fc686",
+          "kind": "feed_or_link",
+          "url": "https://www.buloke.vic.gov.au/site-map/default.aspx"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
@@ -1097,12 +1102,32 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 2,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 4,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 4,
+          "score": -180,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -1784,8 +1809,8 @@
       "council_name": "Gannawarra Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas-New Year arrangements Various service changes will be in place between Friday, 18 December and Monday, 11 January. Council's 2026/27 Christmas, New Year arrangements Quick Links Contact Us Report an issu",
-          "id": "2b48c52d4608bc63",
+          "evidence": "opens in new tab or window Total Fire Ban - 17 December The Country Fire Authority has declared a Total Fire Ban for the Mallee Fire District, which covers the Gannawarra Shire Council, for Thursday, 17 December. Christmas-New Year arrangem",
+          "id": "cf87a89ae07a1fae",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -2039,8 +2064,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 0,
+      "candidate_count": 0,
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "GREATER DANDENONG",
       "council_name": "Greater Dandenong City Council",
@@ -2062,31 +2087,31 @@
       "fallback_used": false,
       "platform": "native_council_custom",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 0,
         "band_count": 0,
-        "candidate_count": 1,
-        "closing_count": 1,
+        "candidate_count": 0,
+        "closing_count": 0,
         "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
+        "duplicate_rate": 0,
+        "junk_rate": 0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 62
+        "salary_count": 0,
+        "score": 0
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 62,
+      "score": 0,
       "source_id": "greater-dandenong-native-council-custom",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 0,
+          "candidate_count": 0,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
-          "score": 62,
+          "score": 0,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         },
@@ -2509,7 +2534,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "069682f3184ed62e",
+          "id": "e58673474a741c1e",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -2933,8 +2958,8 @@
       ]
     },
     {
-      "accepted_count": 0,
-      "candidate_count": 0,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:applynow",
       "council_key": "MACEDON RANGES",
       "council_name": "Macedon Ranges Shire Council",
@@ -2943,31 +2968,31 @@
       "fallback_used": false,
       "platform": "applynow",
       "quality": {
-        "accepted_count": 0,
-        "band_count": 0,
-        "candidate_count": 0,
-        "closing_count": 0,
-        "description_count": 0,
+        "accepted_count": 1,
+        "band_count": 1,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
-        "duplicate_rate": 0,
-        "junk_rate": 0,
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 0,
-        "score": 0
+        "salary_count": 1,
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 0,
+      "score": 88,
       "source_id": "macedon-ranges-applynow",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 0,
-          "candidate_count": 0,
+          "accepted_count": 1,
+          "candidate_count": 1,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 0,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:applynow"
         }
@@ -3022,6 +3047,12 @@
       "council_name": "Mansfield Shire Council",
       "discovered_endpoints": [
         {
+          "evidence": "Search Content type Jobs Webforms News Page Consultations",
+          "id": "01ade443533c4a35",
+          "kind": "form_action",
+          "url": "https://www.mansfield.vic.gov.au/search"
+        },
+        {
           "evidence": "Search Job Type - Any - Casual Fixed Term, Part-Time Fixed Term, Full-Time Permanent, Full-Time Permanent, Part-Time Permanent, Full-Time/ Part-Time / Casual Fixed Term, Part / Full Time",
           "id": "2454469460f165e0",
           "kind": "form_action",
@@ -3053,7 +3084,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3063,7 +3094,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3457,15 +3488,15 @@
       ]
     },
     {
-      "accepted_count": 0,
-      "candidate_count": 0,
+      "accepted_count": 2,
+      "candidate_count": 2,
       "chosen_strategy": "platform:native_council",
       "council_key": "MILDURA",
       "council_name": "Mildura Rural City Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links 03 5018 8100 Like us on Facebook Watch our YouTube channel Connect with us on LinkedIn English (Australia) Select this as your preferred language Albanian Select this as your preferred language Amharic",
-          "id": "991a817e83a5f0ee",
+          "id": "36081a250426a3d1",
           "kind": "form_action",
           "url": "https://www.mildura.vic.gov.au/Council/Careers/Current-Job-Vacancies"
         },
@@ -3488,41 +3519,41 @@
           "url": "https://www.mildura.vic.gov.au/General-Pages/Sitemap"
         },
         {
-          "evidence": "\"/$720CFBD8-DF7E-4B88-BF92-E218D51EE173$/Council/Careers/Current-Job-Vacancies\"",
+          "evidence": "\"/$720cfbd8-df7e-4b88-bf92-e218d51ee173$/Council/Careers/Current-Job-Vacancies\"",
           "id": "370407bc5f17779e",
           "kind": "linked_script",
-          "url": "https://www.mildura.vic.gov.au/$720CFBD8-DF7E-4B88-BF92-E218D51EE173$/Council/Careers/Current-Job-Vacancies"
+          "url": "https://www.mildura.vic.gov.au/$720cfbd8-df7e-4b88-bf92-e218d51ee173$/Council/Careers/Current-Job-Vacancies"
         }
       ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 0,
-        "band_count": 0,
-        "candidate_count": 0,
-        "closing_count": 0,
-        "description_count": 0,
+        "accepted_count": 2,
+        "band_count": 2,
+        "candidate_count": 2,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
-        "duplicate_rate": 0,
-        "junk_rate": 0,
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 0,
-        "score": 0
+        "salary_count": 2,
+        "score": 176
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 0,
+      "score": 176,
       "source_id": "mildura-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 0,
-          "candidate_count": 0,
+          "accepted_count": 2,
+          "candidate_count": 2,
           "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
-          "score": 0,
+          "score": 176,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -3590,8 +3621,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 3,
+      "candidate_count": 3,
       "chosen_strategy": "platform:elmo_talent",
       "council_key": "MOIRA",
       "council_name": "Moira Shire Council",
@@ -3600,31 +3631,31 @@
       "fallback_used": false,
       "platform": "elmo_talent",
       "quality": {
-        "accepted_count": 1,
-        "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "accepted_count": 3,
+        "band_count": 3,
+        "candidate_count": 3,
+        "closing_count": 3,
+        "description_count": 3,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "salary_count": 3,
+        "score": 264
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 264,
       "source_id": "moira-elmo-talent",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 3,
+          "candidate_count": 3,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 264,
           "status": "ok",
           "strategy": "platform:elmo_talent"
         }
@@ -3748,7 +3779,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Pay Report Apply Login Contact us English (Australia) Select this as your preferred language Italian Select this as your preferred language Punjabi Select this as your preferred language Hindi Select t",
-          "id": "ffa3de0c5702c65c",
+          "id": "39368bb913f23a3a",
           "kind": "form_action",
           "url": "https://www.moorabool.vic.gov.au/About-Council/Careers/Vacancies"
         },
@@ -3848,7 +3879,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Emergency dashboard Open Search Menu The Shire About our organisation Our organisational values Organisational structure and Executive team Organisational facts Child safety Claims About our Council Co",
-          "id": "6f268431139aad5f",
+          "id": "e801d6fe85fa6e39",
           "kind": "form_action",
           "url": "https://www.mornpen.vic.gov.au/The-Shire/Careers-and-volunteering/Current-vacancies"
         },
@@ -3911,8 +3942,8 @@
       "council_name": "Mount Alexander Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Menu Open Search Search My Property Waste and recycling Find your bin collection day Your bins are changing Waste transfer stations: Castlemaine and Maldon My bins A-Z guide to waste and recycling Recycling and co",
-          "id": "6eff7d521f99deef",
+          "evidence": "opens in new tab or window Menu Open Search Search My Property Waste and recycling Food Organics and Garden Organics (FOGO) Green waste disposal Find your bin collection day Your bins are changing My bins Waste transfer stations: Castlemain",
+          "id": "bf51a5bf83dc5dca",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -4238,7 +4269,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Contact Us Facebook LinkedIn YouTube English (Australia) Select this as your preferred language Chinese (Simplified) Select this as your preferred language Tagalog (Filipino) Select this as your prefer",
-          "id": "eeb9db18e7f45f2b",
+          "id": "34272b1f5f7a5c1c",
           "kind": "form_action",
           "url": "https://www.ngshire.vic.gov.au/Careers"
         },
@@ -4365,7 +4396,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas/New Year closures How to contact us in an emergency Operating hours When will your bin be picked up? Waste collections over Christmas/New Year Changes here Menu Search Home Residents Contact Us Report an",
-          "id": "7c8526fa70ae377c",
+          "id": "f749a51ba7d7baae",
           "kind": "form_action",
           "url": "https://www.pyrenees.vic.gov.au/About-Pyrenees-Shire-Council/Work-For-Pyrenees-Shire-Council/Employment-Opportunities-with-Pyrenees-Shire-Council"
         },
@@ -4544,7 +4575,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window 2026 Council Services Christmas Operating Hours During the Christmas and New Year period, there will be some changes to operating hours of Council run venues and facilities, including our Customer Service office. ",
-          "id": "6abc5fbcd0299095",
+          "id": "b6c2e774bfaae2a1",
           "kind": "form_action",
           "url": "https://www.sthgrampians.vic.gov.au/Careers"
         },
@@ -4932,7 +4963,50 @@
       "chosen_strategy": "platform:employmenthero",
       "council_key": "TOWONG",
       "council_name": "Towong Shire Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "alternate application/rss+xml Employment Hero » Feed",
+          "id": "297f2d65ff707f55",
+          "kind": "feed_or_link",
+          "url": "https://employmenthero.com/feed/"
+        },
+        {
+          "evidence": "alternate application/rss+xml Employment Hero » Comments Feed",
+          "id": "402fee1f2076b5e6",
+          "kind": "feed_or_link",
+          "url": "https://employmenthero.com/comments/feed/"
+        },
+        {
+          "evidence": "https://api.w.org/",
+          "id": "e2400044faf37cdd",
+          "kind": "feed_or_link",
+          "url": "https://employmenthero.com/wp-json/"
+        },
+        {
+          "evidence": "\"https://employmenthero.com/jobs/organisations/towongshirecouncil/#organization\"",
+          "id": "137470ee3ff3caba",
+          "kind": "inline_script",
+          "url": "https://employmenthero.com/jobs/organisations/towongshirecouncil/"
+        },
+        {
+          "evidence": "\"https://employmenthero.com/jobs/position/towong-shire-council-kindergarten-teacher-corryongwalwa-r78o0/\"",
+          "id": "a278629b6b0bc26e",
+          "kind": "inline_script",
+          "url": "https://employmenthero.com/jobs/position/towong-shire-council-kindergarten-teacher-corryongwalwa-r78o0/"
+        },
+        {
+          "evidence": "\"https://employmenthero.com/jobs/position/towong-shire-council-early-childhood-multiple-roles-expression-of-interest-a5u82/\"",
+          "id": "540c91dae837a5c5",
+          "kind": "inline_script",
+          "url": "https://employmenthero.com/jobs/position/towong-shire-council-early-childhood-multiple-roles-expression-of-interest-a5u82/"
+        },
+        {
+          "evidence": "\"https://employmenthero.com/jobs/position/\"",
+          "id": "dcbc68f008c8dc52",
+          "kind": "inline_script",
+          "url": "https://employmenthero.com/jobs/position/"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "employmenthero",
@@ -4958,12 +5032,32 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 7,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:employmenthero"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 7,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 2,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 2,
+          "score": -90,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -5450,7 +5544,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Chinese (Simplified) Select this as your preferred language Chinese (Traditional) Select this as your prefer",
-          "id": "c24cccb555807dda",
+          "id": "d615b7b9f87f63ed",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5641,10 +5735,10 @@
     }
   ],
   "summary": {
-    "degraded": 1,
+    "degraded": 0,
     "failed": 0,
-    "fallback_used": 1,
-    "ok": 78,
+    "fallback_used": 0,
+    "ok": 79,
     "quarantined_rows": 15,
     "sources": 79
   }

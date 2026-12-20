@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:01:28Z",
+  "generated_at": "2026-12-20T21:18:42Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -102,9 +102,9 @@
       "status": "ok"
     },
     "elmo_talent": {
-      "accepted_count": 10,
-      "band_coverage": 0.7,
-      "candidate_count": 10,
+      "accepted_count": 9,
+      "band_coverage": 0.7778,
+      "candidate_count": 9,
       "chosen_strategies": {
         "platform:elmo_talent": 4
       },
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 19,
-      "band_coverage": 0.9474,
-      "candidate_count": 19,
+      "accepted_count": 18,
+      "band_coverage": 0.9444,
+      "candidate_count": 18,
       "chosen_strategies": {
         "json_ld": 2,
         "platform:native_council": 30
@@ -158,14 +158,14 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.9474,
+      "salary_coverage": 1.0,
       "sources": 32,
       "status": "ok"
     },
     "native_council_custom": {
-      "accepted_count": 6,
+      "accepted_count": 5,
       "band_coverage": 1.0,
-      "candidate_count": 6,
+      "candidate_count": 5,
       "chosen_strategies": {
         "platform:native_council_custom": 6
       },
@@ -203,9 +203,9 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 8,
+      "accepted_count": 6,
       "band_coverage": 1.0,
-      "candidate_count": 8,
+      "candidate_count": 6,
       "chosen_strategies": {
         "platform:pageup": 4
       },
@@ -225,7 +225,7 @@
     "pulse": {
       "accepted_count": 28,
       "band_coverage": 0.6429,
-      "candidate_count": 46,
+      "candidate_count": 45,
       "chosen_strategies": {
         "discovered_endpoint": 1,
         "platform:pulse": 8
@@ -237,10 +237,10 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.3913,
+      "junk_rate": 0.3778,
       "ok": 8,
-      "quarantined_rows": 18,
-      "rejected_count": 18,
+      "quarantined_rows": 17,
+      "rejected_count": 17,
       "salary_coverage": 1.0,
       "sources": 9,
       "status": "degraded"
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 8,
-      "band_coverage": 0.875,
-      "candidate_count": 8,
+      "accepted_count": 7,
+      "band_coverage": 0.8571,
+      "candidate_count": 7,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.875,
+      "salary_coverage": 0.8571,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261219T210128Z",
+  "run_id": "20261220T211842Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -872,8 +872,8 @@
       ]
     },
     {
-      "accepted_count": 8,
-      "candidate_count": 8,
+      "accepted_count": 7,
+      "candidate_count": 7,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -901,31 +901,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 8,
-        "band_count": 7,
-        "candidate_count": 8,
-        "closing_count": 4,
-        "description_count": 8,
+        "accepted_count": 7,
+        "band_count": 6,
+        "candidate_count": 7,
+        "closing_count": 3,
+        "description_count": 7,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 7,
-        "score": 654
+        "salary_count": 6,
+        "score": 566
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 654,
+      "score": 566,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 8,
-          "candidate_count": 8,
+          "accepted_count": 7,
+          "candidate_count": 7,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 654,
+          "score": 566,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -970,12 +970,12 @@
           "strategy": "json_ld"
         },
         {
-          "accepted_count": 0,
-          "candidate_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 14,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 2,
-          "score": -90,
+          "rejected_count": 13,
+          "score": -509,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
@@ -1653,8 +1653,8 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 3,
+      "candidate_count": 3,
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
@@ -1663,31 +1663,31 @@
       "fallback_used": false,
       "platform": "native_council_custom",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 3,
+        "band_count": 3,
+        "candidate_count": 3,
+        "closing_count": 3,
+        "description_count": 3,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 352
+        "salary_count": 3,
+        "score": 264
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 352,
+      "score": 264,
       "source_id": "frankston-native-council-custom",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
+          "accepted_count": 3,
+          "candidate_count": 3,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 352,
+          "score": 264,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }
@@ -2020,21 +2020,15 @@
       ]
     },
     {
-      "accepted_count": 2,
-      "candidate_count": 2,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:pageup",
       "council_key": "GREATER GEELONG",
       "council_name": "Greater Geelong City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Customer Service Coordinator – Linda McGill Aquatic Centre (Drysdale)",
-          "id": "9f6e5e843ce5a01f",
-          "kind": "feed_or_link",
-          "url": "https://careers.pageuppeople.com/887/cw/en/job/500841/customer-service-coordinator-linda-mcgill-aquatic-centre-drysdale"
-        },
-        {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Permanent Full Time 2 Categories Property & Procurement 1 Swim, Sport & Leisure 5 ",
-          "id": "68491ec780faf1a2",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Permanent Full Time 1 Categories Property & Procurement 1 Swim, Sport & Leisure 4 ",
+          "id": "caf02525fb6b8f65",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/887/cw/en/search/"
         }
@@ -2043,31 +2037,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 2,
-        "band_count": 2,
-        "candidate_count": 2,
-        "closing_count": 2,
-        "description_count": 2,
+        "accepted_count": 1,
+        "band_count": 1,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 2,
-        "score": 176
+        "salary_count": 1,
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 176,
+      "score": 88,
       "source_id": "greater-geelong-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 2,
-          "candidate_count": 2,
-          "discovered_endpoint_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 1,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
-          "score": 176,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -2085,16 +2079,6 @@
           "accepted_count": 0,
           "candidate_count": 0,
           "discovered_endpoint_count": 1,
-          "message": "endpoint did not return JSON",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "skipped",
-          "strategy": "discovered_endpoint"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -2426,7 +2410,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "341549fa21ee066b",
+          "id": "2501ac855abd0393",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -2449,10 +2433,40 @@
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/City-Services-and-Living"
         },
         {
-          "evidence": "Share your feedback",
-          "id": "703696c5b2908a69",
+          "evidence": "Customer and feedback",
+          "id": "7fccefccff7245c8",
           "kind": "feed_or_link",
-          "url": "https://www.hume.vic.gov.au/Your-Council/Contact-Us/Share-your-feedback"
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback"
+        },
+        {
+          "evidence": "Share your feedback",
+          "id": "a66d4f79b467da59",
+          "kind": "feed_or_link",
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback/Share-your-feedback"
+        },
+        {
+          "evidence": "Customer Commitments",
+          "id": "9e77a4763d4969b9",
+          "kind": "feed_or_link",
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback/Customer-Commitments"
+        },
+        {
+          "evidence": "Respectful and Safe Interactions",
+          "id": "52f29b024c9fe20e",
+          "kind": "feed_or_link",
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback/Respectful-and-Safe-Interactions"
+        },
+        {
+          "evidence": "Raise a Complaint",
+          "id": "48f3e10ae9725df8",
+          "kind": "feed_or_link",
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback/Raise-a-Complaint"
+        },
+        {
+          "evidence": "Contact Council",
+          "id": "94c2028696191fd1",
+          "kind": "feed_or_link",
+          "url": "https://www.hume.vic.gov.au/Your-Council/Customer-and-feedback/Contact-Council"
         },
         {
           "evidence": "\"/$B9015858-988C-48A4-9473-7C193DF083E4$/Your-Council/Careers-at-Hume/Jobs-and-Opportunities\"",
@@ -2486,7 +2500,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 6,
+          "discovered_endpoint_count": 11,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -2496,7 +2510,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 6,
+          "discovered_endpoint_count": 11,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -2683,7 +2697,7 @@
     },
     {
       "accepted_count": 5,
-      "candidate_count": 8,
+      "candidate_count": 7,
       "chosen_strategy": "platform:pulse",
       "council_key": "LATROBE",
       "council_name": "Latrobe City Council",
@@ -2707,29 +2721,29 @@
       "quality": {
         "accepted_count": 5,
         "band_count": 4,
-        "candidate_count": 8,
+        "candidate_count": 7,
         "closing_count": 5,
         "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.375,
-        "rejected_count": 3,
+        "junk_rate": 0.2857,
+        "rejected_count": 2,
         "salary_count": 5,
-        "score": 287
+        "score": 332
       },
-      "quarantined_rows": 3,
-      "rejected_count": 3,
-      "score": 287,
+      "quarantined_rows": 2,
+      "rejected_count": 2,
+      "score": 332,
       "source_id": "latrobe-pulse",
       "status": "ok",
       "strategy_results": [
         {
           "accepted_count": 5,
-          "candidate_count": 8,
+          "candidate_count": 7,
           "discovered_endpoint_count": 2,
           "message": "",
-          "rejected_count": 3,
-          "score": 287,
+          "rejected_count": 2,
+          "score": 332,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -3754,8 +3768,8 @@
       "council_name": "Mornington Peninsula Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Shire Christmas closure Our offices will be closed from 2pm on Thursday 24 December 2026 and will reopen on Monday 4 January 2027. See the details of service changes during the Christmas closure period. Quick Link",
-          "id": "4a77cb248fc6bf20",
+          "evidence": "opens in new tab or window Shire Christmas closure Our offices will be closed from 2pm on Thursday 24 December 2026 and will reopen on Monday 4 January 2027. For urgent queries, please call 1300 850 600. See the details of service changes d",
+          "id": "7e803a00b364c6ad",
           "kind": "form_action",
           "url": "https://www.mornpen.vic.gov.au/The-Shire/Careers-and-volunteering/Current-vacancies"
         },
@@ -3983,15 +3997,15 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 3,
+      "candidate_count": 3,
       "chosen_strategy": "platform:native_council",
       "council_key": "MURRINDINDI",
       "council_name": "Murrindindi Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Emergency information for Murrindindi Shire Stay up to date with current warnings and emergency information. View Murrindindi Emergency Dashboard Open Search Menu Home Council Who We Are Councillors Executive Mana",
-          "id": "10b9bebf5dafd600",
+          "id": "a18b61ca9de46cf0",
           "kind": "form_action",
           "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions"
         },
@@ -4018,31 +4032,31 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 3,
+        "band_count": 3,
+        "candidate_count": 3,
+        "closing_count": 3,
+        "description_count": 3,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 3,
-        "score": 340
+        "score": 264
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 340,
+      "score": 264,
       "source_id": "murrindindi-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
+          "accepted_count": 3,
+          "candidate_count": 3,
           "discovered_endpoint_count": 4,
           "message": "",
           "rejected_count": 0,
-          "score": 340,
+          "score": 264,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -4144,8 +4158,8 @@
       "council_name": "Northern Grampians Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Quick Links Contact Us Facebook LinkedIn YouTube English (Australia) Select this as your preferred language Chinese (Simplified) Select this as your preferred language Tagalog (Filipino) Select this as your prefer",
-          "id": "0b15b2c42e653b1f",
+          "evidence": "opens in new tab or window Council Christmas Holiday Support Our Customer Service offices in Stawell and St Arnaud will be closed from 12pm on Christmas Eve, Thursday, December 24 and reopen as normal from 8.30am on Monday, January 4, howev",
+          "id": "1dcc8b5eeadd0a19",
           "kind": "form_action",
           "url": "https://www.ngshire.vic.gov.au/Careers"
         },
@@ -4523,8 +4537,8 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 5,
+      "accepted_count": 4,
+      "candidate_count": 4,
       "chosen_strategy": "platform:elmo_talent",
       "council_key": "STONNINGTON",
       "council_name": "Stonnington City Council",
@@ -4558,31 +4572,31 @@
       "fallback_used": false,
       "platform": "elmo_talent",
       "quality": {
-        "accepted_count": 5,
+        "accepted_count": 4,
         "band_count": 4,
-        "candidate_count": 5,
-        "closing_count": 5,
-        "description_count": 5,
+        "candidate_count": 4,
+        "closing_count": 4,
+        "description_count": 4,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 5,
-        "score": 422
+        "salary_count": 4,
+        "score": 352
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 422,
+      "score": 352,
       "source_id": "stonnington-elmo-talent",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 5,
+          "accepted_count": 4,
+          "candidate_count": 4,
           "discovered_endpoint_count": 4,
           "message": "",
           "rejected_count": 0,
-          "score": 422,
+          "score": 352,
           "status": "ok",
           "strategy": "platform:elmo_talent"
         },
@@ -5350,15 +5364,15 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 5,
+      "accepted_count": 4,
+      "candidate_count": 4,
       "chosen_strategy": "platform:pageup",
       "council_key": "YARRA",
       "council_name": "Yarra City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Full Time - Permanent 3 Part Time - Permanent 1 Locations Melbourne 7 Categories A",
-          "id": "2d2e55c8a5a7d14f",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Full Time - Permanent 3 Locations Melbourne 6 Categories Administration 1 Communit",
+          "id": "5816ce5767c6b039",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/817/cw/en/search/"
         }
@@ -5367,31 +5381,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 5,
-        "candidate_count": 5,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 4,
+        "band_count": 4,
+        "candidate_count": 4,
+        "closing_count": 4,
+        "description_count": 4,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 5,
-        "score": 440
+        "salary_count": 4,
+        "score": 352
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 440,
+      "score": 352,
       "source_id": "yarra-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 5,
+          "accepted_count": 4,
+          "candidate_count": 4,
           "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
-          "score": 440,
+          "score": 352,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -5621,7 +5635,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 18,
+    "quarantined_rows": 17,
     "sources": 79
   }
 }

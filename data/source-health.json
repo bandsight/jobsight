@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:18:42Z",
+  "generated_at": "2026-12-22T00:15:21Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -22,22 +22,22 @@
       "status": "ok"
     },
     "applynow": {
-      "accepted_count": 4,
-      "band_coverage": 1.0,
-      "candidate_count": 4,
+      "accepted_count": 5,
+      "band_coverage": 0.8,
+      "candidate_count": 7,
       "chosen_strategies": {
         "platform:applynow": 6
       },
       "degraded": 0,
-      "description_coverage": 1.0,
+      "description_coverage": 0.8,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.0,
+      "junk_rate": 0.2857,
       "ok": 6,
-      "quarantined_rows": 0,
-      "rejected_count": 0,
-      "salary_coverage": 0.75,
+      "quarantined_rows": 2,
+      "rejected_count": 2,
+      "salary_coverage": 0.8,
       "sources": 6,
       "status": "ok"
     },
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 18,
-      "band_coverage": 0.9444,
-      "candidate_count": 18,
+      "accepted_count": 20,
+      "band_coverage": 0.95,
+      "candidate_count": 20,
       "chosen_strategies": {
         "json_ld": 2,
         "platform:native_council": 30
@@ -158,14 +158,14 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 1.0,
+      "salary_coverage": 0.95,
       "sources": 32,
       "status": "ok"
     },
     "native_council_custom": {
-      "accepted_count": 5,
+      "accepted_count": 6,
       "band_coverage": 1.0,
-      "candidate_count": 5,
+      "candidate_count": 6,
       "chosen_strategies": {
         "platform:native_council_custom": 6
       },
@@ -203,9 +203,9 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 6,
+      "accepted_count": 3,
       "band_coverage": 1.0,
-      "candidate_count": 6,
+      "candidate_count": 3,
       "chosen_strategies": {
         "platform:pageup": 4
       },
@@ -223,9 +223,9 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 28,
-      "band_coverage": 0.6429,
-      "candidate_count": 45,
+      "accepted_count": 32,
+      "band_coverage": 0.6875,
+      "candidate_count": 49,
       "chosen_strategies": {
         "discovered_endpoint": 1,
         "platform:pulse": 8
@@ -237,7 +237,7 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.3778,
+      "junk_rate": 0.3469,
       "ok": 8,
       "quarantined_rows": 17,
       "rejected_count": 17,
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 7,
-      "band_coverage": 0.8571,
-      "candidate_count": 7,
+      "accepted_count": 8,
+      "band_coverage": 0.875,
+      "candidate_count": 8,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8571,
+      "salary_coverage": 0.875,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261220T211842Z",
+  "run_id": "20261222T001521Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -718,7 +718,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Parking Infringement Refund Scheme Baw Baw Shire Council has launched a Parking Infringement Refund Scheme after identifying an administrative issue that has resulted in an over-collection of parking infringement ",
-          "id": "4f9a262835a09253",
+          "id": "258a6e9221028957",
           "kind": "form_action",
           "url": "https://www.bawbawshire.vic.gov.au/About-Council/Our-Organisation/Join-us-and-lets-grow-together"
         },
@@ -872,8 +872,8 @@
       ]
     },
     {
-      "accepted_count": 7,
-      "candidate_count": 7,
+      "accepted_count": 8,
+      "candidate_count": 8,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -901,31 +901,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 7,
-        "band_count": 6,
-        "candidate_count": 7,
-        "closing_count": 3,
-        "description_count": 7,
+        "accepted_count": 8,
+        "band_count": 7,
+        "candidate_count": 8,
+        "closing_count": 4,
+        "description_count": 8,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 6,
-        "score": 566
+        "salary_count": 7,
+        "score": 654
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 566,
+      "score": 654,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 7,
-          "candidate_count": 7,
+          "accepted_count": 8,
+          "candidate_count": 8,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 566,
+          "score": 654,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -982,8 +982,8 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 7,
+      "accepted_count": 6,
+      "candidate_count": 8,
       "chosen_strategy": "platform:pulse",
       "council_key": "BRIMBANK",
       "council_name": "Brimbank City Council",
@@ -1005,31 +1005,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 2,
-        "candidate_count": 7,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 6,
+        "band_count": 3,
+        "candidate_count": 8,
+        "closing_count": 6,
+        "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.2857,
+        "junk_rate": 0.25,
         "rejected_count": 2,
-        "salary_count": 5,
-        "score": 296
+        "salary_count": 6,
+        "score": 384
       },
       "quarantined_rows": 2,
       "rejected_count": 2,
-      "score": 296,
+      "score": 384,
       "source_id": "brimbank-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 7,
+          "accepted_count": 6,
+          "candidate_count": 8,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 2,
-          "score": 296,
+          "score": 384,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -1442,8 +1442,8 @@
       "council_name": "Darebin City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas and New Year holiday services Some of our services are closed or have different hours over the holiday period, including waste collection and customer service. Find public holiday service and facility ho",
-          "id": "42dc256567e70e7c",
+          "evidence": "opens in new tab or window Waste collection services for Christmas and New Year holiday period Friday 25 December 2026: No collections. Bins collected on Saturday 26 December. Monday 28 to Thursday 31 December – Collections as usual. Friday",
+          "id": "ebd29275264cbb05",
           "kind": "form_action",
           "url": "https://www.darebin.vic.gov.au/jobs"
         },
@@ -1653,8 +1653,8 @@
       ]
     },
     {
-      "accepted_count": 3,
-      "candidate_count": 3,
+      "accepted_count": 4,
+      "candidate_count": 4,
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
@@ -1663,31 +1663,31 @@
       "fallback_used": false,
       "platform": "native_council_custom",
       "quality": {
-        "accepted_count": 3,
-        "band_count": 3,
-        "candidate_count": 3,
-        "closing_count": 3,
-        "description_count": 3,
+        "accepted_count": 4,
+        "band_count": 4,
+        "candidate_count": 4,
+        "closing_count": 4,
+        "description_count": 4,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 3,
-        "score": 264
+        "salary_count": 4,
+        "score": 352
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 264,
+      "score": 352,
       "source_id": "frankston-native-council-custom",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 3,
-          "candidate_count": 3,
+          "accepted_count": 4,
+          "candidate_count": 4,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 264,
+          "score": 352,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }
@@ -1701,8 +1701,8 @@
       "council_name": "Gannawarra Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas-New Year arrangements Various service changes will be in place between Friday, 18 December and Monday, 11 January. Council's 2026/27 Christmas, New Year arrangements Quick Links Contact Us Report an issu",
-          "id": "2b48c52d4608bc63",
+          "evidence": "opens in new tab or window Total Fire Ban - 22 December The Country Fire Authority has declared a Total Fire Ban for the Mallee Fire District, which covers the Gannawarra Shire Council, for Tuesday, 22 December. Christmas-New Year arrangeme",
+          "id": "9dcab15b8d9470f8",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -2221,7 +2221,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Subscribe to our E-news Sign up to receive fortnightly updates on Council news, updates, events, projects and other up-to-date information. Subscribe to E-news Menu Search Council Councillors Youth Councillors Cou",
-          "id": "0e40866f78e70407",
+          "id": "cec8132995e8dac1",
           "kind": "form_action",
           "url": "https://www.hindmarsh.vic.gov.au/Council/Working-With-Us/Work-In-Council"
         },
@@ -2300,8 +2300,8 @@
       "council_name": "Hobsons Bay City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Position No Job Title Work Type Closing Date 865359 Expressions of Interest - School Crossing Supervisor Casual 10/03/2027",
-          "id": "248c2605de7c61c7",
+          "evidence": "Position No Job Title Work Type Closing Date 865359 Expressions of Interest - School Crossing Supervisor Casual 10/03/2027 866665 Governance Officer Fixed Term - Full Time 10/01/2027",
+          "id": "1b291178de82637c",
           "kind": "form_action",
           "url": "https://hobsonsbay.bigredsky.com/page.php?pageID=106"
         }
@@ -2409,8 +2409,8 @@
       "council_name": "Hume City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "2501ac855abd0393",
+          "evidence": "opens in new tab or window Bolinda Rd Campbellfield Resource Recovery Centre is partially closed. Bolinda Rd (Campbellfield) RRC is partially closed due to severe weather. Our unloading bays are temporarily unavailable. Waste must be manual",
+          "id": "4e74c88ce2d4599d",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -2696,8 +2696,8 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 7,
+      "accepted_count": 6,
+      "candidate_count": 8,
       "chosen_strategy": "platform:pulse",
       "council_key": "LATROBE",
       "council_name": "Latrobe City Council",
@@ -2719,31 +2719,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 4,
-        "candidate_count": 7,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 6,
+        "band_count": 5,
+        "candidate_count": 8,
+        "closing_count": 6,
+        "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.2857,
+        "junk_rate": 0.25,
         "rejected_count": 2,
-        "salary_count": 5,
-        "score": 332
+        "salary_count": 6,
+        "score": 420
       },
       "quarantined_rows": 2,
       "rejected_count": 2,
-      "score": 332,
+      "score": 420,
       "source_id": "latrobe-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 7,
+          "accepted_count": 6,
+          "candidate_count": 8,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 2,
-          "score": 332,
+          "score": 420,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -2864,43 +2864,70 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 2,
+      "candidate_count": 4,
       "chosen_strategy": "platform:applynow",
       "council_key": "MACEDON RANGES",
       "council_name": "Macedon Ranges Shire Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Manager Digital Technology Services",
+          "id": "3f9499a14f854061",
+          "kind": "feed_or_link",
+          "url": "https://macedon-ranges-ext-shire-portal.applynow.net.au/jobs/MRSC07002-manager-digital-technology-services"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "applynow",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 2,
         "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
+        "candidate_count": 4,
+        "closing_count": 2,
         "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
-        "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "junk_rate": 0.5,
+        "rejected_count": 2,
+        "salary_count": 2,
+        "score": 60
       },
-      "quarantined_rows": 0,
-      "rejected_count": 0,
-      "score": 88,
+      "quarantined_rows": 2,
+      "rejected_count": 2,
+      "score": 60,
       "source_id": "macedon-ranges-applynow",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
-          "discovered_endpoint_count": 0,
+          "accepted_count": 2,
+          "candidate_count": 4,
+          "discovered_endpoint_count": 1,
           "message": "",
-          "rejected_count": 0,
-          "score": 88,
+          "rejected_count": 2,
+          "score": 60,
           "status": "ok",
           "strategy": "platform:applynow"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
+          "message": "endpoint did not return JSON",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "skipped",
+          "strategy": "discovered_endpoint"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -2953,12 +2980,6 @@
       "council_name": "Mansfield Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "Search Content type Jobs Webforms News Page Consultations",
-          "id": "01ade443533c4a35",
-          "kind": "form_action",
-          "url": "https://www.mansfield.vic.gov.au/search"
-        },
-        {
           "evidence": "Search Job Type - Any - Casual Fixed Term, Part-Time Fixed Term, Full-Time Permanent, Full-Time Permanent, Part-Time Permanent, Full-Time/ Part-Time / Casual Fixed Term, Part / Full Time",
           "id": "2454469460f165e0",
           "kind": "form_action",
@@ -2990,7 +3011,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3000,7 +3021,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3101,8 +3122,8 @@
       "council_name": "Maroondah City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Waste collections continuing as usual Council is aware that Cleanaway contractors may be planning industrial action. All Council waste collections in Maroondah will continue as usual, and will not be affected by t",
-          "id": "450045e9a03b4a10",
+          "evidence": "opens in new tab or window Quick Links Contact Us Email us Print this page Book hard waste English (Australia) Select this as your preferred language မြန်မာ (ဗမာ) - (Myanmar - Burmese) Select this as your preferred language 简体中文 (Chinese - ",
+          "id": "62e5342461854e06",
           "kind": "form_action",
           "url": "https://www.maroondah.vic.gov.au/About-Council/CareersMaroondah"
         },
@@ -3386,7 +3407,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links 03 5018 8100 Like us on Facebook Watch our YouTube channel Connect with us on LinkedIn English (Australia) Select this as your preferred language Albanian Select this as your preferred language Amharic",
-          "id": "082fb81725af7a95",
+          "id": "553798741742c82b",
           "kind": "form_action",
           "url": "https://www.mildura.vic.gov.au/Council/Careers/Current-Job-Vacancies"
         },
@@ -3459,11 +3480,11 @@
         },
         {
           "accepted_count": 0,
-          "candidate_count": 21,
+          "candidate_count": 22,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 21,
-          "score": -945,
+          "rejected_count": 22,
+          "score": -990,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
@@ -3669,7 +3690,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window CHANGES TO BIN COLLECTIONS - CHRISTMAS 2026 There will be changes to kerbside waste collections over the Christmas period. We encourage residents to check the arrangements and plan ahead. Find out more Christmas O",
-          "id": "90fcd7f840c69910",
+          "id": "d26f1b47f8faf73d",
           "kind": "form_action",
           "url": "https://www.moorabool.vic.gov.au/About-Council/Careers/Vacancies"
         },
@@ -3832,8 +3853,8 @@
       "council_name": "Mount Alexander Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Bin collection changes Bin collection days will change over the Christmas and New Year period, including Christmas Day and New Year's Day. Bin collection details Menu Open Search Search My Property Waste and recyc",
-          "id": "00f7a4320536a8b1",
+          "evidence": "opens in new tab or window Total Fire Ban Total Fire Ban is declared for Tuesday 22 December. Castlemaine and Maldon transfer stations will be closed. Stay informed through emergency channels. Total Fire Ban rules Bin collection changes Bin",
+          "id": "f05efc0a5b9fb238",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -3925,7 +3946,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Menu Search Home Your council About Moyne Shire Council Demographics History Executive leadership team Organisational structure Council and councillors Councillors Committees Council meetings Model Councillor Code",
-          "id": "cf751a29d53e29a8",
+          "id": "1bedb5b2dcbc24bd",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -3997,15 +4018,15 @@
       ]
     },
     {
-      "accepted_count": 3,
-      "candidate_count": 3,
+      "accepted_count": 5,
+      "candidate_count": 5,
       "chosen_strategy": "platform:native_council",
       "council_key": "MURRINDINDI",
       "council_name": "Murrindindi Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Emergency information for Murrindindi Shire Stay up to date with current warnings and emergency information. View Murrindindi Emergency Dashboard Open Search Menu Home Council Who We Are Councillors Executive Mana",
-          "id": "a18b61ca9de46cf0",
+          "id": "d60ebae3d73b046f",
           "kind": "form_action",
           "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions"
         },
@@ -4014,6 +4035,12 @@
           "id": "cea2258a4dca00c2",
           "kind": "feed_or_link",
           "url": "https://www.murrindindi.vic.gov.au/Community/Support-for-Community-Groups/Shaping-Murrindindi’s-Future"
+        },
+        {
+          "evidence": "Administration Officer (Fire Recovery AGRN 1242) Applications closing on Sunday, 10 January 2027 Casual Murrindindi Shire Council has an exciting opportunity for an Administration Officer (Fire Recovery Team) to support communities affected",
+          "id": "f8e245e769ca562b",
+          "kind": "feed_or_link",
+          "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions/Administration-Officer-Fire-Recovery-AGRN-1242"
         },
         {
           "evidence": "Sitemap",
@@ -4032,38 +4059,38 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 3,
-        "band_count": 3,
-        "candidate_count": 3,
-        "closing_count": 3,
-        "description_count": 3,
+        "accepted_count": 5,
+        "band_count": 5,
+        "candidate_count": 5,
+        "closing_count": 5,
+        "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 3,
-        "score": 264
+        "salary_count": 4,
+        "score": 428
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 264,
+      "score": 428,
       "source_id": "murrindindi-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 3,
-          "candidate_count": 3,
-          "discovered_endpoint_count": 4,
+          "accepted_count": 5,
+          "candidate_count": 5,
+          "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
-          "score": 264,
+          "score": 428,
           "status": "ok",
           "strategy": "platform:native_council"
         },
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 4,
+          "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -4159,7 +4186,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Council Christmas Holiday Support Our Customer Service offices in Stawell and St Arnaud will be closed from 12pm on Christmas Eve, Thursday, December 24 and reopen as normal from 8.30am on Monday, January 4, howev",
-          "id": "1dcc8b5eeadd0a19",
+          "id": "0dc424e6e7e736e0",
           "kind": "form_action",
           "url": "https://www.ngshire.vic.gov.au/Careers"
         },
@@ -4465,7 +4492,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window 2026 Council Services Christmas Operating Hours During the Christmas and New Year period, there will be some changes to operating hours of Council run venues and facilities, including our Customer Service office. ",
-          "id": "0f515d8052877cd3",
+          "id": "d985053a317b0a92",
           "kind": "form_action",
           "url": "https://www.sthgrampians.vic.gov.au/Careers"
         },
@@ -5040,8 +5067,8 @@
       ]
     },
     {
-      "accepted_count": 6,
-      "candidate_count": 10,
+      "accepted_count": 8,
+      "candidate_count": 12,
       "chosen_strategy": "platform:pulse",
       "council_key": "WELLINGTON",
       "council_name": "Wellington Shire Council",
@@ -5063,31 +5090,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 6,
-        "band_count": 6,
-        "candidate_count": 10,
-        "closing_count": 6,
-        "description_count": 6,
+        "accepted_count": 8,
+        "band_count": 8,
+        "candidate_count": 12,
+        "closing_count": 8,
+        "description_count": 8,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.4,
+        "junk_rate": 0.3333,
         "rejected_count": 4,
-        "salary_count": 6,
-        "score": 348
+        "salary_count": 8,
+        "score": 524
       },
       "quarantined_rows": 4,
       "rejected_count": 4,
-      "score": 348,
+      "score": 524,
       "source_id": "wellington-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 6,
-          "candidate_count": 10,
+          "accepted_count": 8,
+          "candidate_count": 12,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 4,
-          "score": 348,
+          "score": 524,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -5364,15 +5391,15 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:pageup",
       "council_key": "YARRA",
       "council_name": "Yarra City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Full Time - Permanent 3 Locations Melbourne 6 Categories Administration 1 Communit",
-          "id": "5816ce5767c6b039",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Locations Melbourne 3 Categories Community 3 Search results Position Location Clos",
+          "id": "3e77037517bb8d8d",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/817/cw/en/search/"
         }
@@ -5381,31 +5408,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 1,
+        "band_count": 1,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 352
+        "salary_count": 1,
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 352,
+      "score": 88,
       "source_id": "yarra-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
+          "accepted_count": 1,
+          "candidate_count": 1,
           "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
-          "score": 352,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -5439,8 +5466,8 @@
       "council_name": "Yarra Ranges Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Chinese (Simplified) Select this as your preferred language Chinese (Traditional) Select this as your prefer",
-          "id": "d615b7b9f87f63ed",
+          "evidence": "opens in new tab or window Community Link holiday opening hours Our Community Links will close at 12 noon on Thursday 24 December 2026. Lilydale Community Link will remain open over the Christmas and New Year period, except on public holida",
+          "id": "dca2dacb657c7c95",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5635,7 +5662,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 17,
+    "quarantined_rows": 19,
     "sources": 79
   }
 }

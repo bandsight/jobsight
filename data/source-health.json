@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:51:54Z",
+  "generated_at": "2026-12-23T22:42:58Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -102,9 +102,9 @@
       "status": "ok"
     },
     "elmo_talent": {
-      "accepted_count": 11,
-      "band_coverage": 0.8182,
-      "candidate_count": 11,
+      "accepted_count": 14,
+      "band_coverage": 0.7857,
+      "candidate_count": 14,
       "chosen_strategies": {
         "platform:elmo_talent": 4
       },
@@ -143,7 +143,7 @@
     },
     "native_council": {
       "accepted_count": 20,
-      "band_coverage": 0.95,
+      "band_coverage": 1.0,
       "candidate_count": 20,
       "chosen_strategies": {
         "json_ld": 2,
@@ -203,18 +203,18 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 3,
-      "band_coverage": 1.0,
-      "candidate_count": 4,
+      "accepted_count": 4,
+      "band_coverage": 0.5,
+      "candidate_count": 5,
       "chosen_strategies": {
         "platform:pageup": 4
       },
       "degraded": 0,
-      "description_coverage": 1.0,
+      "description_coverage": 0.75,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.25,
+      "junk_rate": 0.2,
       "ok": 4,
       "quarantined_rows": 1,
       "rejected_count": 1,
@@ -223,9 +223,9 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 33,
-      "band_coverage": 0.697,
-      "candidate_count": 50,
+      "accepted_count": 36,
+      "band_coverage": 0.6667,
+      "candidate_count": 52,
       "chosen_strategies": {
         "discovered_endpoint": 1,
         "platform:pulse": 8
@@ -237,10 +237,10 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.34,
+      "junk_rate": 0.3077,
       "ok": 8,
-      "quarantined_rows": 17,
-      "rejected_count": 17,
+      "quarantined_rows": 16,
+      "rejected_count": 16,
       "salary_coverage": 1.0,
       "sources": 9,
       "status": "degraded"
@@ -286,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 8,
-      "band_coverage": 0.875,
-      "candidate_count": 8,
+      "accepted_count": 6,
+      "band_coverage": 0.3333,
+      "candidate_count": 6,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.875,
+      "salary_coverage": 0.8333,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261222T225154Z",
+  "run_id": "20261223T224258Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -542,8 +542,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 2,
+      "candidate_count": 2,
       "chosen_strategy": "platform:pulse",
       "council_key": "BANYULE",
       "council_name": "Banyule City Council",
@@ -565,31 +565,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 2,
         "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "candidate_count": 2,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "salary_count": 2,
+        "score": 158
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 158,
       "source_id": "banyule-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 2,
+          "candidate_count": 2,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 158,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -717,8 +717,8 @@
       "council_name": "Baw Baw Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Parking Infringement Refund Scheme Baw Baw Shire Council has launched a Parking Infringement Refund Scheme after identifying an administrative issue that has resulted in an over-collection of parking infringement ",
-          "id": "258a6e9221028957",
+          "evidence": "opens in new tab or window Holiday Season Customer Service Centre Hours Customer Service will be closed from midday on Thursday, 24 December 2026 and will reopen at 8.30am on Monday, 4 January 2027. We wish you a Merry Christmas and Happy N",
+          "id": "e2eabdb2abb27ae7",
           "kind": "form_action",
           "url": "https://www.bawbawshire.vic.gov.au/About-Council/Our-Organisation/Join-us-and-lets-grow-together"
         },
@@ -872,8 +872,8 @@
       ]
     },
     {
-      "accepted_count": 8,
-      "candidate_count": 8,
+      "accepted_count": 6,
+      "candidate_count": 6,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -901,31 +901,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 8,
-        "band_count": 7,
-        "candidate_count": 8,
-        "closing_count": 4,
-        "description_count": 8,
+        "accepted_count": 6,
+        "band_count": 2,
+        "candidate_count": 6,
+        "closing_count": 3,
+        "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 7,
-        "score": 654
+        "salary_count": 5,
+        "score": 429
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 654,
+      "score": 429,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 8,
-          "candidate_count": 8,
+          "accepted_count": 6,
+          "candidate_count": 6,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 654,
+          "score": 429,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1363,7 +1363,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Welcome to Corangamite Shire Pl",
-          "id": "40d29bfacdcd732f",
+          "id": "e1e9237f4d9f7909",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -2749,7 +2749,7 @@
       "platform": "pageup",
       "quality": {
         "accepted_count": 1,
-        "band_count": 1,
+        "band_count": 0,
         "candidate_count": 1,
         "closing_count": 1,
         "description_count": 1,
@@ -2758,11 +2758,11 @@
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 1,
-        "score": 88
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 70,
       "source_id": "knox-pageup",
       "status": "ok",
       "strategy_results": [
@@ -2772,7 +2772,7 @@
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 70,
           "status": "ok",
           "strategy": "platform:pageup"
         }
@@ -2780,7 +2780,7 @@
     },
     {
       "accepted_count": 6,
-      "candidate_count": 8,
+      "candidate_count": 7,
       "chosen_strategy": "platform:pulse",
       "council_key": "LATROBE",
       "council_name": "Latrobe City Council",
@@ -2804,29 +2804,29 @@
       "quality": {
         "accepted_count": 6,
         "band_count": 5,
-        "candidate_count": 8,
+        "candidate_count": 7,
         "closing_count": 6,
         "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.25,
-        "rejected_count": 2,
+        "junk_rate": 0.1429,
+        "rejected_count": 1,
         "salary_count": 6,
-        "score": 420
+        "score": 465
       },
-      "quarantined_rows": 2,
-      "rejected_count": 2,
-      "score": 420,
+      "quarantined_rows": 1,
+      "rejected_count": 1,
+      "score": 465,
       "source_id": "latrobe-pulse",
       "status": "ok",
       "strategy_results": [
         {
           "accepted_count": 6,
-          "candidate_count": 8,
+          "candidate_count": 7,
           "discovered_endpoint_count": 2,
           "message": "",
-          "rejected_count": 2,
-          "score": 420,
+          "rejected_count": 1,
+          "score": 465,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -2863,8 +2863,8 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 2,
+      "accepted_count": 2,
+      "candidate_count": 3,
       "chosen_strategy": "platform:pulse",
       "council_key": "LODDON",
       "council_name": "Loddon Shire Council",
@@ -2886,31 +2886,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 2,
         "band_count": 0,
-        "candidate_count": 2,
-        "closing_count": 1,
-        "description_count": 1,
+        "candidate_count": 3,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.5,
+        "junk_rate": 0.3333,
         "rejected_count": 1,
-        "salary_count": 1,
-        "score": 25
+        "salary_count": 2,
+        "score": 95
       },
       "quarantined_rows": 1,
       "rejected_count": 1,
-      "score": 25,
+      "score": 95,
       "source_id": "loddon-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 2,
+          "accepted_count": 2,
+          "candidate_count": 3,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 1,
-          "score": 25,
+          "score": 95,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -3378,106 +3378,43 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 0,
+      "candidate_count": 0,
       "chosen_strategy": "platform:native_council",
       "council_key": "MERRI BEK",
       "council_name": "Merri-bek City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "Give our staff a compliment",
-          "id": "be210e3a6f97fa27",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/contact/give-positive-feedback/"
-        },
-        {
-          "evidence": "Council to implement community feedback in transition to fortnightly waste collection",
-          "id": "89b9c856a1377b0a",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/council-to-implement-community-feedback-in-transition-to-fortnightly-waste-collection/"
-        },
-        {
-          "evidence": "Coburg is here: Merri-bek City Council releases central Coburg concept for community feedback",
-          "id": "cf5b9dee176e0708",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/coburg-is-here-merri-bek-city-council-releases-central-coburg-concept-for-community-feedback2/"
-        },
-        {
-          "evidence": "Distribution of free rapid antigen tests to end",
-          "id": "f55e88e119eb3cfb",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/distribution-of-free-rapid-antigen-tests-to-end/"
-        },
-        {
-          "evidence": "Learn about our biggest Capital Works Program ever!",
-          "id": "b47b2d291972c4ba",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/learn-about-our-biggest-capital-works-program-ever/"
-        },
-        {
-          "evidence": "Moving Around Merri-bek Discussion Paper launches for community feedback",
-          "id": "282f0f5e0dd7d9ad",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/moving-around-merri-bek-discussion-paper-launches-for-community-feedback/"
-        },
-        {
-          "evidence": "Council’s Proposed Budget 2023-27 delivers on roads and footpaths, major capital works and parks and open spaces for our community",
-          "id": "3392d50f063026b7",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/councils-proposed-budget-2023-27-delivers-on-roads-and-footpaths-major-capital-works-and-parks-and-open-spaces-for-our-community/"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 0,
         "band_count": 0,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "candidate_count": 0,
+        "closing_count": 0,
+        "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
+        "duplicate_rate": 0,
+        "junk_rate": 0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 70
+        "salary_count": 0,
+        "score": 0
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 70,
+      "score": 0,
       "source_id": "merri-bek-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
-          "discovered_endpoint_count": 7,
-          "message": "",
-          "rejected_count": 0,
-          "score": 70,
-          "status": "ok",
-          "strategy": "platform:native_council"
-        },
-        {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 7,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
-          "strategy": "json_ld"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 26,
-          "discovered_endpoint_count": 0,
-          "message": "",
-          "rejected_count": 26,
-          "score": -1170,
-          "status": "ok",
-          "strategy": "sitemap_feed"
+          "strategy": "platform:native_council"
         }
       ]
     },
@@ -3615,8 +3552,8 @@
       ]
     },
     {
-      "accepted_count": 4,
-      "candidate_count": 4,
+      "accepted_count": 7,
+      "candidate_count": 7,
       "chosen_strategy": "platform:elmo_talent",
       "council_key": "MOIRA",
       "council_name": "Moira Shire Council",
@@ -3625,31 +3562,31 @@
       "fallback_used": false,
       "platform": "elmo_talent",
       "quality": {
-        "accepted_count": 4,
-        "band_count": 4,
-        "candidate_count": 4,
-        "closing_count": 4,
-        "description_count": 4,
+        "accepted_count": 7,
+        "band_count": 6,
+        "candidate_count": 7,
+        "closing_count": 7,
+        "description_count": 7,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 352
+        "salary_count": 7,
+        "score": 598
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 352,
+      "score": 598,
       "source_id": "moira-elmo-talent",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 4,
-          "candidate_count": 4,
+          "accepted_count": 7,
+          "candidate_count": 7,
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 352,
+          "score": 598,
           "status": "ok",
           "strategy": "platform:elmo_talent"
         }
@@ -3937,7 +3874,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Bin collection changes Bin collection days will change over the Christmas and New Year period, including Christmas Day and New Year's Day. Bin collection details Menu Open Search Search My Property Waste and recyc",
-          "id": "00f7a4320536a8b1",
+          "id": "c240b71e645b91b1",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -4021,15 +3958,15 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 2,
+      "candidate_count": 2,
       "chosen_strategy": "platform:native_council",
       "council_key": "MOYNE",
       "council_name": "Moyne Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Menu Search Home Your council About Moyne Shire Council Demographics History Executive leadership team Organisational structure Council and councillors Councillors Committees Council meetings Model Councillor Code",
-          "id": "1bedb5b2dcbc24bd",
+          "id": "ea91516e48948f2d",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -4050,31 +3987,31 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 1,
-        "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "accepted_count": 2,
+        "band_count": 2,
+        "candidate_count": 2,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "salary_count": 2,
+        "score": 176
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 176,
       "source_id": "moyne-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 2,
+          "candidate_count": 2,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 176,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -4269,7 +4206,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Council Christmas Holiday Support Our Customer Service offices in Stawell and St Arnaud will be closed from 12pm on Christmas Eve, Thursday, December 24 and reopen as normal from 8.30am on Monday, January 4, howev",
-          "id": "0dc424e6e7e736e0",
+          "id": "fa0f246855d2677e",
           "kind": "form_action",
           "url": "https://www.ngshire.vic.gov.au/Careers"
         },
@@ -5156,8 +5093,8 @@
       ]
     },
     {
-      "accepted_count": 9,
-      "candidate_count": 13,
+      "accepted_count": 10,
+      "candidate_count": 14,
       "chosen_strategy": "platform:pulse",
       "council_key": "WELLINGTON",
       "council_name": "Wellington Shire Council",
@@ -5179,31 +5116,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 9,
-        "band_count": 9,
-        "candidate_count": 13,
-        "closing_count": 9,
-        "description_count": 9,
+        "accepted_count": 10,
+        "band_count": 10,
+        "candidate_count": 14,
+        "closing_count": 10,
+        "description_count": 10,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.3077,
+        "junk_rate": 0.2857,
         "rejected_count": 4,
-        "salary_count": 9,
-        "score": 612
+        "salary_count": 10,
+        "score": 700
       },
       "quarantined_rows": 4,
       "rejected_count": 4,
-      "score": 612,
+      "score": 700,
       "source_id": "wellington-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 9,
-          "candidate_count": 13,
+          "accepted_count": 10,
+          "candidate_count": 14,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 4,
-          "score": 612,
+          "score": 700,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -5247,28 +5184,16 @@
       "council_name": "West Wimmera Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Open Search Menu Council About Us Inside council Council Meetings Mayor and Councillors Local Government Elections Audit and Risk Committee News and media Latest News Newsletters Public notices Major Projects Comp",
-          "id": "bec0d72e59f9cd1f",
+          "evidence": "opens in new tab or window West Wimmera Shire Council offices are currently closed Our Edenhope and Kaniva Council Customer Service Centres will be closed from 5pm on Wednesday 23rd December 2026 until 8.30am on Monday 4th January 2027. Mor",
+          "id": "3e5dfe395452216a",
           "kind": "form_action",
           "url": "https://www.westwimmera.vic.gov.au/Council/Employment"
         },
         {
-          "evidence": "Early Years Educator Applications closing on Thursday, 17 December 2026 Part Time West Wimmera Shire Council is seeking qualified Early Childhood Educators to join our Edenhope Early Childhood Service on a part-time basis. These positions s",
-          "id": "c184aa0ece820422",
+          "evidence": "Early Years Educator Applications closing on Thursday, 24 December 2026 Part Time West Wimmera Shire Council is seeking qualified Early Childhood Educators to join our Edenhope Early Childhood Service on a part-time basis. These positions s",
+          "id": "f10bc0361559cb58",
           "kind": "feed_or_link",
           "url": "https://www.westwimmera.vic.gov.au/Council/Employment/Early-Years-Educator-Nov-2026"
-        },
-        {
-          "evidence": "Early Years Educator - Goroke Applications closing on Wednesday, 16 December 2026 Part Time West Wimmera Shire Council is seeking qualified Early Childhood Educators to join our Goroke Kindergaten on a part-time basis. These positions suppo",
-          "id": "223e2b203fefc101",
-          "kind": "feed_or_link",
-          "url": "https://www.westwimmera.vic.gov.au/Council/Employment/Early-Years-Educator-Goroke2026"
-        },
-        {
-          "evidence": "Early Years Educator Ongoing Applications Casual West Wimmera Shire Council is seeking qualified Early Childhood Educators to join our Edenhope Early Childhood Service on a casual basis. These positions support the delivery of high-quality ",
-          "id": "a10a38e2d8ec9b32",
-          "kind": "feed_or_link",
-          "url": "https://www.westwimmera.vic.gov.au/Council/Employment/Early-Years-Educator-August-2026"
         }
       ],
       "drift_flags": [],
@@ -5295,18 +5220,18 @@
       "strategy_results": [
         {
           "accepted_count": 0,
-          "candidate_count": 3,
+          "candidate_count": 1,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 3,
-          "score": -135,
+          "rejected_count": 1,
+          "score": -45,
           "status": "ok",
           "strategy": "platform:native_council"
         },
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 4,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -5480,15 +5405,15 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 2,
+      "candidate_count": 2,
       "chosen_strategy": "platform:pageup",
       "council_key": "YARRA",
       "council_name": "Yarra City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Locations Melbourne 3 Categories Community 3 Search results Position Location Clos",
-          "id": "3e77037517bb8d8d",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 3 Part Time - Permanent 1 Locations Melbourne 4 Categories Community 4 Search result",
+          "id": "86077bb52f996daa",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/817/cw/en/search/"
         }
@@ -5497,31 +5422,31 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 2,
         "band_count": 1,
-        "candidate_count": 1,
-        "closing_count": 1,
+        "candidate_count": 2,
+        "closing_count": 2,
         "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 88
+        "salary_count": 2,
+        "score": 150
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 150,
       "source_id": "yarra-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
+          "accepted_count": 2,
+          "candidate_count": 2,
           "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 150,
           "status": "ok",
           "strategy": "platform:pageup"
         },
@@ -5556,7 +5481,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Community Link holiday opening hours Our Community Links will close at 12 noon on Thursday 24 December 2026. Lilydale Community Link will remain open over the Christmas and New Year period, except on public holida",
-          "id": "dcd7af741e097236",
+          "id": "e79922c99a53e8c1",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5751,7 +5676,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 20,
+    "quarantined_rows": 19,
     "sources": 79
   }
 }

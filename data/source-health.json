@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:42:58Z",
+  "generated_at": "2026-12-24T22:37:28Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -142,12 +142,12 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 20,
-      "band_coverage": 1.0,
-      "candidate_count": 20,
+      "accepted_count": 22,
+      "band_coverage": 0.9545,
+      "candidate_count": 22,
       "chosen_strategies": {
-        "json_ld": 2,
-        "platform:native_council": 30
+        "json_ld": 1,
+        "platform:native_council": 31
       },
       "degraded": 0,
       "description_coverage": 1.0,
@@ -158,7 +158,7 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.95,
+      "salary_coverage": 0.9091,
       "sources": 32,
       "status": "ok"
     },
@@ -204,7 +204,7 @@
     },
     "pageup": {
       "accepted_count": 4,
-      "band_coverage": 0.5,
+      "band_coverage": 0.75,
       "candidate_count": 5,
       "chosen_strategies": {
         "platform:pageup": 4
@@ -223,9 +223,9 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 36,
-      "band_coverage": 0.6667,
-      "candidate_count": 52,
+      "accepted_count": 34,
+      "band_coverage": 0.6471,
+      "candidate_count": 49,
       "chosen_strategies": {
         "discovered_endpoint": 1,
         "platform:pulse": 8
@@ -237,10 +237,10 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.3077,
+      "junk_rate": 0.3061,
       "ok": 8,
-      "quarantined_rows": 16,
-      "rejected_count": 16,
+      "quarantined_rows": 15,
+      "rejected_count": 15,
       "salary_coverage": 1.0,
       "sources": 9,
       "status": "degraded"
@@ -287,7 +287,7 @@
     },
     "successfactors": {
       "accepted_count": 6,
-      "band_coverage": 0.3333,
+      "band_coverage": 0.8333,
       "candidate_count": 6,
       "chosen_strategies": {
         "platform:successfactors": 1
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261223T224258Z",
+  "run_id": "20261224T223728Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -542,8 +542,8 @@
       ]
     },
     {
-      "accepted_count": 2,
-      "candidate_count": 2,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:pulse",
       "council_key": "BANYULE",
       "council_name": "Banyule City Council",
@@ -565,31 +565,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 2,
-        "band_count": 1,
-        "candidate_count": 2,
-        "closing_count": 2,
-        "description_count": 2,
+        "accepted_count": 1,
+        "band_count": 0,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 2,
-        "score": 158
+        "salary_count": 1,
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 158,
+      "score": 70,
       "source_id": "banyule-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 2,
-          "candidate_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 1,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
-          "score": 158,
+          "score": 70,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -902,7 +902,7 @@
       "platform": "successfactors",
       "quality": {
         "accepted_count": 6,
-        "band_count": 2,
+        "band_count": 5,
         "candidate_count": 6,
         "closing_count": 3,
         "description_count": 6,
@@ -911,11 +911,11 @@
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 5,
-        "score": 429
+        "score": 483
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 429,
+      "score": 483,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
@@ -925,7 +925,7 @@
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 429,
+          "score": 483,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -982,8 +982,8 @@
       ]
     },
     {
-      "accepted_count": 6,
-      "candidate_count": 8,
+      "accepted_count": 5,
+      "candidate_count": 6,
       "chosen_strategy": "platform:pulse",
       "council_key": "BRIMBANK",
       "council_name": "Brimbank City Council",
@@ -1005,31 +1005,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 6,
-        "band_count": 3,
-        "candidate_count": 8,
-        "closing_count": 6,
-        "description_count": 6,
+        "accepted_count": 5,
+        "band_count": 2,
+        "candidate_count": 6,
+        "closing_count": 5,
+        "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.25,
-        "rejected_count": 2,
-        "salary_count": 6,
-        "score": 384
+        "junk_rate": 0.1667,
+        "rejected_count": 1,
+        "salary_count": 5,
+        "score": 341
       },
-      "quarantined_rows": 2,
-      "rejected_count": 2,
-      "score": 384,
+      "quarantined_rows": 1,
+      "rejected_count": 1,
+      "score": 341,
       "source_id": "brimbank-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 6,
-          "candidate_count": 8,
+          "accepted_count": 5,
+          "candidate_count": 6,
           "discovered_endpoint_count": 2,
           "message": "",
-          "rejected_count": 2,
-          "score": 384,
+          "rejected_count": 1,
+          "score": 341,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -1363,7 +1363,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Welcome to Corangamite Shire Pl",
-          "id": "e1e9237f4d9f7909",
+          "id": "8a7a2f80480a02d1",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -1658,80 +1658,7 @@
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "modulepreload",
-          "id": "d638dadff5224701",
-          "kind": "feed_or_link",
-          "url": "https://careers.frankston.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
-        },
-        {
-          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me -Categories- -Categories- Administrative (2) Management (1) -Employment Types- -Employment Types- Full Time (3) -Cities-",
-          "id": "d8ee650a2a59d387",
-          "kind": "form_action",
-          "url": "https://careers.frankston.vic.gov.au/jobs/search"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
-          "id": "314d2400270592c0",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
-          "id": "5d5ec1ae0ba12255",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
-          "id": "5913c0f2e0ba1a85",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
-          "id": "e5ace90926c64e1d",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
-          "id": "56752b914131fb24",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
-          "id": "3a90c9401be77b76",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
-          "id": "3fd585613ea60698",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
-          "id": "3024fcea6de2d78e",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
-          "id": "252f6a1fd19cb5ba",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
-          "id": "1525f284b45a85e4",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council_custom",
@@ -1757,22 +1684,12 @@
         {
           "accepted_count": 3,
           "candidate_count": 3,
-          "discovered_endpoint_count": 12,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 264,
           "status": "ok",
           "strategy": "platform:native_council_custom"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 12,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
         }
       ]
     },
@@ -2111,7 +2028,7 @@
       "discovered_endpoints": [
         {
           "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 1 Permanent Full Time 1 Categories Administration & Support 1",
-          "id": "9d94c70b796da9ff",
+          "id": "4b688331920c2d58",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/887/cw/en/search/"
         }
@@ -2493,7 +2410,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "7d4bfa7237b531c5",
+          "id": "a9f1223030bd7144",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -2749,7 +2666,7 @@
       "platform": "pageup",
       "quality": {
         "accepted_count": 1,
-        "band_count": 0,
+        "band_count": 1,
         "candidate_count": 1,
         "closing_count": 1,
         "description_count": 1,
@@ -2758,11 +2675,11 @@
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 1,
-        "score": 70
+        "score": 88
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 70,
+      "score": 88,
       "source_id": "knox-pageup",
       "status": "ok",
       "strategy_results": [
@@ -2772,7 +2689,7 @@
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 70,
+          "score": 88,
           "status": "ok",
           "strategy": "platform:pageup"
         }
@@ -3063,6 +2980,12 @@
       "council_name": "Mansfield Shire Council",
       "discovered_endpoints": [
         {
+          "evidence": "Search Content type Jobs Webforms News Page Consultations",
+          "id": "01ade443533c4a35",
+          "kind": "form_action",
+          "url": "https://www.mansfield.vic.gov.au/search"
+        },
+        {
           "evidence": "Search Job Type - Any - Casual Fixed Term, Part-Time Fixed Term, Full-Time Permanent, Full-Time Permanent, Part-Time Permanent, Full-Time/ Part-Time / Casual Fixed Term, Part / Full Time",
           "id": "2454469460f165e0",
           "kind": "form_action",
@@ -3094,7 +3017,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3104,7 +3027,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3378,43 +3301,106 @@
       ]
     },
     {
-      "accepted_count": 0,
-      "candidate_count": 0,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:native_council",
       "council_key": "MERRI BEK",
       "council_name": "Merri-bek City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Give our staff a compliment",
+          "id": "be210e3a6f97fa27",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/contact/give-positive-feedback/"
+        },
+        {
+          "evidence": "Council to implement community feedback in transition to fortnightly waste collection",
+          "id": "89b9c856a1377b0a",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/council-to-implement-community-feedback-in-transition-to-fortnightly-waste-collection/"
+        },
+        {
+          "evidence": "Coburg is here: Merri-bek City Council releases central Coburg concept for community feedback",
+          "id": "cf5b9dee176e0708",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/coburg-is-here-merri-bek-city-council-releases-central-coburg-concept-for-community-feedback2/"
+        },
+        {
+          "evidence": "Distribution of free rapid antigen tests to end",
+          "id": "f55e88e119eb3cfb",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/distribution-of-free-rapid-antigen-tests-to-end/"
+        },
+        {
+          "evidence": "Learn about our biggest Capital Works Program ever!",
+          "id": "b47b2d291972c4ba",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/learn-about-our-biggest-capital-works-program-ever/"
+        },
+        {
+          "evidence": "Moving Around Merri-bek Discussion Paper launches for community feedback",
+          "id": "282f0f5e0dd7d9ad",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/moving-around-merri-bek-discussion-paper-launches-for-community-feedback/"
+        },
+        {
+          "evidence": "Council’s Proposed Budget 2023-27 delivers on roads and footpaths, major capital works and parks and open spaces for our community",
+          "id": "3392d50f063026b7",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/councils-proposed-budget-2023-27-delivers-on-roads-and-footpaths-major-capital-works-and-parks-and-open-spaces-for-our-community/"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 0,
+        "accepted_count": 1,
         "band_count": 0,
-        "candidate_count": 0,
-        "closing_count": 0,
-        "description_count": 0,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
-        "duplicate_rate": 0,
-        "junk_rate": 0,
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 0,
-        "score": 0
+        "salary_count": 1,
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 0,
+      "score": 70,
       "source_id": "merri-bek-native-council",
       "status": "ok",
       "strategy_results": [
         {
+          "accepted_count": 1,
+          "candidate_count": 1,
+          "discovered_endpoint_count": 7,
+          "message": "",
+          "rejected_count": 0,
+          "score": 70,
+          "status": "ok",
+          "strategy": "platform:native_council"
+        },
+        {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 7,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
-          "strategy": "platform:native_council"
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 26,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 26,
+          "score": -1170,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -3965,8 +3951,8 @@
       "council_name": "Moyne Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Menu Search Home Your council About Moyne Shire Council Demographics History Executive leadership team Organisational structure Council and councillors Councillors Committees Council meetings Model Councillor Code",
-          "id": "ea91516e48948f2d",
+          "evidence": "opens in new tab or window Christmas and New Year Council offices will close on Thursday 24 December 2026 at 1pm, and re-open on Monday 4 January 2027. Waste collection and other service updates. Menu Search Home Your council About Moyne Sh",
+          "id": "36cad7ef4c5ee3cb",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -4038,15 +4024,15 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 5,
+      "accepted_count": 6,
+      "candidate_count": 6,
       "chosen_strategy": "platform:native_council",
       "council_key": "MURRINDINDI",
       "council_name": "Murrindindi Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Council Services over 2026/27 Holiday Season Find information on Library and Customer Service Centre closures, changes to kerbside bin collection days, and other changes to Council services over the Christmas and ",
-          "id": "f71f2db4e4eb884e",
+          "id": "84012ec4e7aa4187",
           "kind": "form_action",
           "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions"
         },
@@ -4079,31 +4065,31 @@
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 5,
-        "candidate_count": 5,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 6,
+        "band_count": 6,
+        "candidate_count": 6,
+        "closing_count": 6,
+        "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 4,
-        "score": 428
+        "score": 504
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 428,
+      "score": 504,
       "source_id": "murrindindi-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 5,
+          "accepted_count": 6,
+          "candidate_count": 6,
           "discovered_endpoint_count": 5,
           "message": "",
           "rejected_count": 0,
-          "score": 428,
+          "score": 504,
           "status": "ok",
           "strategy": "platform:native_council"
         },
@@ -5179,21 +5165,15 @@
     {
       "accepted_count": 0,
       "candidate_count": 0,
-      "chosen_strategy": "json_ld",
+      "chosen_strategy": "platform:native_council",
       "council_key": "WEST WIMMERA",
       "council_name": "West Wimmera Shire Council",
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window West Wimmera Shire Council offices are currently closed Our Edenhope and Kaniva Council Customer Service Centres will be closed from 5pm on Wednesday 23rd December 2026 until 8.30am on Monday 4th January 2027. Mor",
-          "id": "3e5dfe395452216a",
+          "id": "389ab6bb9974983e",
           "kind": "form_action",
           "url": "https://www.westwimmera.vic.gov.au/Council/Employment"
-        },
-        {
-          "evidence": "Early Years Educator Applications closing on Thursday, 24 December 2026 Part Time West Wimmera Shire Council is seeking qualified Early Childhood Educators to join our Edenhope Early Childhood Service on a part-time basis. These positions s",
-          "id": "f10bc0361559cb58",
-          "kind": "feed_or_link",
-          "url": "https://www.westwimmera.vic.gov.au/Council/Employment/Early-Years-Educator-Nov-2026"
         }
       ],
       "drift_flags": [],
@@ -5220,18 +5200,18 @@
       "strategy_results": [
         {
           "accepted_count": 0,
-          "candidate_count": 1,
-          "discovered_endpoint_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 1,
           "message": "",
-          "rejected_count": 1,
-          "score": -45,
+          "rejected_count": 0,
+          "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
         },
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -5676,7 +5656,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 19,
+    "quarantined_rows": 18,
     "sources": 79
   }
 }

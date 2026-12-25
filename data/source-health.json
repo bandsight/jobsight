@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:37:28Z",
+  "generated_at": "2026-12-25T22:38:09Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261224T223728Z",
+  "run_id": "20261225T223809Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -1658,7 +1658,80 @@
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "modulepreload",
+          "id": "d638dadff5224701",
+          "kind": "feed_or_link",
+          "url": "https://careers.frankston.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
+        },
+        {
+          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me -Categories- -Categories- Administrative (2) Management (1) -Employment Types- -Employment Types- Full Time (3) -Cities-",
+          "id": "d8ee650a2a59d387",
+          "kind": "form_action",
+          "url": "https://careers.frankston.vic.gov.au/jobs/search"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
+          "id": "314d2400270592c0",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
+          "id": "5d5ec1ae0ba12255",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
+          "id": "5913c0f2e0ba1a85",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
+          "id": "e5ace90926c64e1d",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
+          "id": "56752b914131fb24",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
+          "id": "3a90c9401be77b76",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
+          "id": "3fd585613ea60698",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
+          "id": "3024fcea6de2d78e",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
+          "id": "252f6a1fd19cb5ba",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
+          "id": "1525f284b45a85e4",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council_custom",
@@ -1684,12 +1757,22 @@
         {
           "accepted_count": 3,
           "candidate_count": 3,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 12,
           "message": "",
           "rejected_count": 0,
           "score": 264,
           "status": "ok",
           "strategy": "platform:native_council_custom"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 12,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -3695,8 +3778,8 @@
       "council_name": "Moorabool Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window CHANGES TO BIN COLLECTIONS - CHRISTMAS 2026 There will be changes to kerbside waste collections over the Christmas period. We encourage residents to check the arrangements and plan ahead. Find out more Christmas O",
-          "id": "d26f1b47f8faf73d",
+          "evidence": "opens in new tab or window Christmas Office Closure Our customer service centres in Bacchus Marsh, Ballan and Darley will be closed as of midday Thursday 24 December 2026 and will reopen on Monday 4 January 2027. Find out more Quick Links P",
+          "id": "4fd2c90f515530fe",
           "kind": "form_action",
           "url": "https://www.moorabool.vic.gov.au/About-Council/Careers/Vacancies"
         },

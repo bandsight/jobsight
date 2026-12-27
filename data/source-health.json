@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:34:08Z",
+  "generated_at": "2026-12-27T21:59:44Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 22,
-      "band_coverage": 0.9545,
-      "candidate_count": 22,
+      "accepted_count": 21,
+      "band_coverage": 1.0,
+      "candidate_count": 21,
       "chosen_strategies": {
         "json_ld": 1,
         "platform:native_council": 31
@@ -158,7 +158,7 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.9091,
+      "salary_coverage": 0.9048,
       "sources": 32,
       "status": "ok"
     },
@@ -287,7 +287,7 @@
     },
     "successfactors": {
       "accepted_count": 6,
-      "band_coverage": 0.8333,
+      "band_coverage": 0.3333,
       "candidate_count": 6,
       "chosen_strategies": {
         "platform:successfactors": 1
@@ -326,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261226T213408Z",
+  "run_id": "20261227T215944Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -902,7 +902,7 @@
       "platform": "successfactors",
       "quality": {
         "accepted_count": 6,
-        "band_count": 5,
+        "band_count": 2,
         "candidate_count": 6,
         "closing_count": 3,
         "description_count": 6,
@@ -911,11 +911,11 @@
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 5,
-        "score": 483
+        "score": 429
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 483,
+      "score": 429,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
@@ -925,7 +925,7 @@
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 483,
+          "score": 429,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1071,7 +1071,20 @@
       "chosen_strategy": "platform:native_council",
       "council_key": "BULOKE",
       "council_name": "Buloke Shire Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Search SKIP TO CONTENT TOURISM SITE MAKE A PAYMENT FACEBOOK TWITTER Home About Council Your Council Council Meetings News and Consultation Have Your Say Employment What's On In Buloke Governance Publications Rates Local Laws Australia Day A",
+          "id": "9f5c67f3db4e3020",
+          "kind": "form_action",
+          "url": "https://www.buloke.vic.gov.au/employment"
+        },
+        {
+          "evidence": "SITEMAP",
+          "id": "f07d41240a4fc686",
+          "kind": "feed_or_link",
+          "url": "https://www.buloke.vic.gov.au/site-map/default.aspx"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
@@ -1097,12 +1110,32 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 2,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 4,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 4,
+          "score": -180,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -1784,8 +1817,8 @@
       "council_name": "Gannawarra Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas-New Year arrangements Various service changes will be in place between Friday, 18 December and Monday, 11 January. Council's 2026/27 Christmas, New Year arrangements Quick Links Contact Us Report an issu",
-          "id": "b8b50963a349ddf6",
+          "evidence": "opens in new tab or window Catastrophic Fire Danger rating - 29 December The Country Fire Authority has declared a Catastrophic Fire Danger rating for the Mallee Fire District, which covers the Gannawarra Shire Council, for Tuesday, 29 Dece",
+          "id": "9ac015cf263f50f3",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -2050,12 +2083,6 @@
           "id": "9062b942ce222ea8",
           "kind": "form_action",
           "url": "https://jobs.greaterdandenong.vic.gov.au/search/content"
-        },
-        {
-          "evidence": "Job Title Employment Type - Any - Casual Contract Full Time Full-Time Permanent Full Time Permanent Part Time Secondment Full Time Secondment Part Time Temporary Full Time Temporary Part Time Department - Any - City Futures Digital Technolo",
-          "id": "4119319eac5d6180",
-          "kind": "form_action",
-          "url": "https://jobs.greaterdandenong.vic.gov.au/jobs"
         }
       ],
       "drift_flags": [],
@@ -2083,7 +2110,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -2093,7 +2120,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -3384,106 +3411,43 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 1,
+      "accepted_count": 0,
+      "candidate_count": 0,
       "chosen_strategy": "platform:native_council",
       "council_key": "MERRI BEK",
       "council_name": "Merri-bek City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "Give our staff a compliment",
-          "id": "be210e3a6f97fa27",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/contact/give-positive-feedback/"
-        },
-        {
-          "evidence": "Council to implement community feedback in transition to fortnightly waste collection",
-          "id": "89b9c856a1377b0a",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/council-to-implement-community-feedback-in-transition-to-fortnightly-waste-collection/"
-        },
-        {
-          "evidence": "Coburg is here: Merri-bek City Council releases central Coburg concept for community feedback",
-          "id": "cf5b9dee176e0708",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/coburg-is-here-merri-bek-city-council-releases-central-coburg-concept-for-community-feedback2/"
-        },
-        {
-          "evidence": "Distribution of free rapid antigen tests to end",
-          "id": "f55e88e119eb3cfb",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/distribution-of-free-rapid-antigen-tests-to-end/"
-        },
-        {
-          "evidence": "Learn about our biggest Capital Works Program ever!",
-          "id": "b47b2d291972c4ba",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/learn-about-our-biggest-capital-works-program-ever/"
-        },
-        {
-          "evidence": "Moving Around Merri-bek Discussion Paper launches for community feedback",
-          "id": "282f0f5e0dd7d9ad",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/moving-around-merri-bek-discussion-paper-launches-for-community-feedback/"
-        },
-        {
-          "evidence": "Council’s Proposed Budget 2023-27 delivers on roads and footpaths, major capital works and parks and open spaces for our community",
-          "id": "3392d50f063026b7",
-          "kind": "feed_or_link",
-          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/councils-proposed-budget-2023-27-delivers-on-roads-and-footpaths-major-capital-works-and-parks-and-open-spaces-for-our-community/"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 1,
+        "accepted_count": 0,
         "band_count": 0,
-        "candidate_count": 1,
-        "closing_count": 1,
-        "description_count": 1,
+        "candidate_count": 0,
+        "closing_count": 0,
+        "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.0,
+        "duplicate_rate": 0,
+        "junk_rate": 0,
         "rejected_count": 0,
-        "salary_count": 1,
-        "score": 70
+        "salary_count": 0,
+        "score": 0
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 70,
+      "score": 0,
       "source_id": "merri-bek-native-council",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 1,
-          "discovered_endpoint_count": 7,
-          "message": "",
-          "rejected_count": 0,
-          "score": 70,
-          "status": "ok",
-          "strategy": "platform:native_council"
-        },
-        {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 7,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
-          "strategy": "json_ld"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 26,
-          "discovered_endpoint_count": 0,
-          "message": "",
-          "rejected_count": 26,
-          "score": -1170,
-          "status": "ok",
-          "strategy": "sitemap_feed"
+          "strategy": "platform:native_council"
         }
       ]
     },

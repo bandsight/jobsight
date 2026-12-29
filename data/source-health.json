@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:59:44Z",
+  "generated_at": "2026-12-29T01:37:36Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -142,9 +142,9 @@
       "status": "ok"
     },
     "native_council": {
-      "accepted_count": 21,
-      "band_coverage": 1.0,
-      "candidate_count": 21,
+      "accepted_count": 22,
+      "band_coverage": 0.9545,
+      "candidate_count": 22,
       "chosen_strategies": {
         "json_ld": 1,
         "platform:native_council": 31
@@ -158,7 +158,7 @@
       "ok": 32,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.9048,
+      "salary_coverage": 0.9091,
       "sources": 32,
       "status": "ok"
     },
@@ -203,21 +203,22 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 4,
-      "band_coverage": 0.75,
-      "candidate_count": 5,
+      "accepted_count": 3,
+      "band_coverage": 0.6667,
+      "candidate_count": 3,
       "chosen_strategies": {
-        "platform:pageup": 4
+        "discovered_endpoint": 1,
+        "platform:pageup": 3
       },
       "degraded": 0,
-      "description_coverage": 0.75,
+      "description_coverage": 0.6667,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.2,
+      "junk_rate": 0.0,
       "ok": 4,
-      "quarantined_rows": 1,
-      "rejected_count": 1,
+      "quarantined_rows": 0,
+      "rejected_count": 0,
       "salary_coverage": 1.0,
       "sources": 4,
       "status": "ok"
@@ -286,9 +287,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 6,
-      "band_coverage": 0.3333,
-      "candidate_count": 6,
+      "accepted_count": 5,
+      "band_coverage": 0.8,
+      "candidate_count": 5,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -301,7 +302,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8333,
+      "salary_coverage": 0.8,
       "sources": 1,
       "status": "ok"
     },
@@ -326,7 +327,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261227T215944Z",
+  "run_id": "20261229T013736Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -718,7 +719,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Holiday Season Customer Service Centre Hours Customer Service will be closed from midday on Thursday, 24 December 2026 and will reopen at 8.30am on Monday, 4 January 2027. We wish you a Merry Christmas and Happy N",
-          "id": "a8945c171239f702",
+          "id": "e56fe2ab73d62478",
           "kind": "form_action",
           "url": "https://www.bawbawshire.vic.gov.au/About-Council/Our-Organisation/Join-us-and-lets-grow-together"
         },
@@ -872,8 +873,8 @@
       ]
     },
     {
-      "accepted_count": 6,
-      "candidate_count": 6,
+      "accepted_count": 5,
+      "candidate_count": 5,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -901,31 +902,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 6,
-        "band_count": 2,
-        "candidate_count": 6,
-        "closing_count": 3,
-        "description_count": 6,
+        "accepted_count": 5,
+        "band_count": 4,
+        "candidate_count": 5,
+        "closing_count": 2,
+        "description_count": 5,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 5,
-        "score": 429
+        "salary_count": 4,
+        "score": 395
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 429,
+      "score": 395,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 6,
-          "candidate_count": 6,
+          "accepted_count": 5,
+          "candidate_count": 5,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 429,
+          "score": 395,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1071,20 +1072,7 @@
       "chosen_strategy": "platform:native_council",
       "council_key": "BULOKE",
       "council_name": "Buloke Shire Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "Search SKIP TO CONTENT TOURISM SITE MAKE A PAYMENT FACEBOOK TWITTER Home About Council Your Council Council Meetings News and Consultation Have Your Say Employment What's On In Buloke Governance Publications Rates Local Laws Australia Day A",
-          "id": "9f5c67f3db4e3020",
-          "kind": "form_action",
-          "url": "https://www.buloke.vic.gov.au/employment"
-        },
-        {
-          "evidence": "SITEMAP",
-          "id": "f07d41240a4fc686",
-          "kind": "feed_or_link",
-          "url": "https://www.buloke.vic.gov.au/site-map/default.aspx"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
@@ -1110,32 +1098,12 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 2,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 2,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 4,
-          "discovered_endpoint_count": 0,
-          "message": "",
-          "rejected_count": 4,
-          "score": -180,
-          "status": "ok",
-          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -1395,8 +1363,8 @@
       "council_name": "Corangamite Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Welcome to Corangamite Shire Pl",
-          "id": "8a7a2f80480a02d1",
+          "evidence": "opens in new tab or window Catastrophic Fire Danger Alert Tuesday 29 December is a day of Catastrophic Fire Danger for south-west Victoria, including Corangamite Shire. Corangamite Shire Council services and facilities will be impacted by t",
+          "id": "3601f3b4f307d270",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -1818,7 +1786,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Catastrophic Fire Danger rating - 29 December The Country Fire Authority has declared a Catastrophic Fire Danger rating for the Mallee Fire District, which covers the Gannawarra Shire Council, for Tuesday, 29 Dece",
-          "id": "9ac015cf263f50f3",
+          "id": "9e6c2205217f704b",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -2130,15 +2098,15 @@
       ]
     },
     {
-      "accepted_count": 1,
-      "candidate_count": 2,
-      "chosen_strategy": "platform:pageup",
+      "accepted_count": 0,
+      "candidate_count": 0,
+      "chosen_strategy": "discovered_endpoint",
       "council_key": "GREATER GEELONG",
       "council_name": "Greater Geelong City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 1 Permanent Full Time 1 Categories Administration & Support 1",
-          "id": "4b688331920c2d58",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 1 Categories Administration & Support 1 Swim, Sport & Leisure",
+          "id": "103874f338528e46",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/887/cw/en/search/"
         }
@@ -2147,38 +2115,38 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 1,
-        "band_count": 1,
-        "candidate_count": 2,
-        "closing_count": 1,
-        "description_count": 1,
+        "accepted_count": 0,
+        "band_count": 0,
+        "candidate_count": 0,
+        "closing_count": 0,
+        "description_count": 0,
         "duplicate_count": 0,
-        "duplicate_rate": 0.0,
-        "junk_rate": 0.5,
-        "rejected_count": 1,
-        "salary_count": 1,
-        "score": 43
+        "duplicate_rate": 0,
+        "junk_rate": 0,
+        "rejected_count": 0,
+        "salary_count": 0,
+        "score": 0
       },
-      "quarantined_rows": 1,
-      "rejected_count": 1,
-      "score": 43,
+      "quarantined_rows": 0,
+      "rejected_count": 0,
+      "score": 0,
       "source_id": "greater-geelong-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 1,
-          "candidate_count": 2,
-          "discovered_endpoint_count": 1,
+          "accepted_count": 0,
+          "candidate_count": 1,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 1,
-          "score": 43,
+          "score": -45,
           "status": "ok",
           "strategy": "platform:pageup"
         },
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 1,
           "message": "endpoint hint is not structured JSON",
           "rejected_count": 0,
           "score": 0,
@@ -2519,8 +2487,8 @@
       "council_name": "Hume City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "a9f1223030bd7144",
+          "evidence": "opens in new tab or window Bolinda Rd RRC and Sunbury RRC is partially closed. Bolinda Rd (Campbellfield) RRC and Sunbury RRC is partially closed due to severe weather. Our unloading bays are temporarily unavailable. Small vehicle loads wil",
+          "id": "810525eaf04bfc8b",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -3236,44 +3204,7 @@
       "chosen_strategy": "platform:native_council",
       "council_key": "MAROONDAH",
       "council_name": "Maroondah City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "opens in new tab or window Quick Links Contact Us Email us Print this page Book hard waste English (Australia) Select this as your preferred language မြန်မာ (ဗမာ) - (Myanmar - Burmese) Select this as your preferred language 简体中文 (Chinese - ",
-          "id": "62e5342461854e06",
-          "kind": "form_action",
-          "url": "https://www.maroondah.vic.gov.au/About-Council/CareersMaroondah"
-        },
-        {
-          "evidence": "Capital Funding for Community Groups",
-          "id": "9e68e2b71d021d9d",
-          "kind": "feed_or_link",
-          "url": "https://www.maroondah.vic.gov.au/Community-support-business/Funding-grants-for-the-community/Capital-Funding-for-Community-Groups"
-        },
-        {
-          "evidence": "Feedback, compliments and complaints",
-          "id": "9705dcb8e340c3cc",
-          "kind": "feed_or_link",
-          "url": "https://www.maroondah.vic.gov.au/Customer-service/Feedback-compliments-and-complaints"
-        },
-        {
-          "evidence": "Feedback, complaints and escalating an issue",
-          "id": "37be65df9d623e98",
-          "kind": "feed_or_link",
-          "url": "https://www.maroondah.vic.gov.au/Customer-service/Issues-and-requests/Feedback-complaints-and-escalating-an-issue"
-        },
-        {
-          "evidence": "Sitemap",
-          "id": "b5183c7cc149428d",
-          "kind": "feed_or_link",
-          "url": "https://www.maroondah.vic.gov.au/Site-Footer/Site-map"
-        },
-        {
-          "evidence": "\"/$B53F4CEC-7F6E-42F4-9C7E-8C87B4AC4847$/About-Council/CareersMaroondah\"",
-          "id": "4c395e0f4a601696",
-          "kind": "linked_script",
-          "url": "https://www.maroondah.vic.gov.au/$B53F4CEC-7F6E-42F4-9C7E-8C87B4AC4847$/About-Council/CareersMaroondah"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
@@ -3299,32 +3230,12 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 6,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 6,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 18,
-          "discovered_endpoint_count": 0,
-          "message": "",
-          "rejected_count": 18,
-          "score": -810,
-          "status": "ok",
-          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -3411,43 +3322,106 @@
       ]
     },
     {
-      "accepted_count": 0,
-      "candidate_count": 0,
+      "accepted_count": 1,
+      "candidate_count": 1,
       "chosen_strategy": "platform:native_council",
       "council_key": "MERRI BEK",
       "council_name": "Merri-bek City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "Give our staff a compliment",
+          "id": "be210e3a6f97fa27",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/contact/give-positive-feedback/"
+        },
+        {
+          "evidence": "Council to implement community feedback in transition to fortnightly waste collection",
+          "id": "89b9c856a1377b0a",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/council-to-implement-community-feedback-in-transition-to-fortnightly-waste-collection/"
+        },
+        {
+          "evidence": "Coburg is here: Merri-bek City Council releases central Coburg concept for community feedback",
+          "id": "cf5b9dee176e0708",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/coburg-is-here-merri-bek-city-council-releases-central-coburg-concept-for-community-feedback2/"
+        },
+        {
+          "evidence": "Distribution of free rapid antigen tests to end",
+          "id": "f55e88e119eb3cfb",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/distribution-of-free-rapid-antigen-tests-to-end/"
+        },
+        {
+          "evidence": "Learn about our biggest Capital Works Program ever!",
+          "id": "b47b2d291972c4ba",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/learn-about-our-biggest-capital-works-program-ever/"
+        },
+        {
+          "evidence": "Moving Around Merri-bek Discussion Paper launches for community feedback",
+          "id": "282f0f5e0dd7d9ad",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/moving-around-merri-bek-discussion-paper-launches-for-community-feedback/"
+        },
+        {
+          "evidence": "Council’s Proposed Budget 2023-27 delivers on roads and footpaths, major capital works and parks and open spaces for our community",
+          "id": "3392d50f063026b7",
+          "kind": "feed_or_link",
+          "url": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/councils-proposed-budget-2023-27-delivers-on-roads-and-footpaths-major-capital-works-and-parks-and-open-spaces-for-our-community/"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
       "quality": {
-        "accepted_count": 0,
+        "accepted_count": 1,
         "band_count": 0,
-        "candidate_count": 0,
-        "closing_count": 0,
-        "description_count": 0,
+        "candidate_count": 1,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
-        "duplicate_rate": 0,
-        "junk_rate": 0,
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 0,
-        "score": 0
+        "salary_count": 1,
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 0,
+      "score": 70,
       "source_id": "merri-bek-native-council",
       "status": "ok",
       "strategy_results": [
         {
+          "accepted_count": 1,
+          "candidate_count": 1,
+          "discovered_endpoint_count": 7,
+          "message": "",
+          "rejected_count": 0,
+          "score": 70,
+          "status": "ok",
+          "strategy": "platform:native_council"
+        },
+        {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 7,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
-          "strategy": "platform:native_council"
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 26,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 26,
+          "score": -1170,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -3906,8 +3880,8 @@
       "council_name": "Mount Alexander Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Bin collection changes Bin collection days will change over the Christmas and New Year period, including Christmas Day and New Year's Day. Bin collection details Menu Open Search Search My Property Waste and recyc",
-          "id": "c240b71e645b91b1",
+          "evidence": "opens in new tab or window Find out how to keep cool on hot days in the shire Cool spaces near you Bin days will change over the break. Find out more about the changes Menu Open Search Search My Property Waste and recycling Food Organics an",
+          "id": "39b453f78f1a5973",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -3998,8 +3972,8 @@
       "council_name": "Moyne Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Christmas and New Year Council offices will close on Thursday 24 December 2026 at 1pm, and re-open on Monday 4 January 2027. Waste collection and other service updates. Menu Search Home Your council About Moyne Sh",
-          "id": "36cad7ef4c5ee3cb",
+          "evidence": "opens in new tab or window Catastrophic Fire Danger Day - Tuesday 29 December, 2026 Tuesday 29 December is a day of Catastrophic Fire Danger for south-west Victoria, including Moyne Shire. There will be changes to Council services. View Ser",
+          "id": "412a4012f2198817",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -5033,11 +5007,11 @@
         },
         {
           "accepted_count": 0,
-          "candidate_count": 2,
+          "candidate_count": 1,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 2,
-          "score": -90,
+          "rejected_count": 1,
+          "score": -45,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
@@ -5703,7 +5677,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 18,
+    "quarantined_rows": 17,
     "sources": 79
   }
 }

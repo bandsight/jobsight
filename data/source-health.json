@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:37:36Z",
+  "generated_at": "2026-12-29T23:17:13Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -102,9 +102,9 @@
       "status": "ok"
     },
     "elmo_talent": {
-      "accepted_count": 14,
-      "band_coverage": 0.7857,
-      "candidate_count": 14,
+      "accepted_count": 16,
+      "band_coverage": 0.8125,
+      "candidate_count": 16,
       "chosen_strategies": {
         "platform:elmo_talent": 4
       },
@@ -164,7 +164,7 @@
     },
     "native_council_custom": {
       "accepted_count": 5,
-      "band_coverage": 1.0,
+      "band_coverage": 0.8,
       "candidate_count": 5,
       "chosen_strategies": {
         "platform:native_council_custom": 6
@@ -287,9 +287,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 5,
-      "band_coverage": 0.8,
-      "candidate_count": 5,
+      "accepted_count": 7,
+      "band_coverage": 0.8571,
+      "candidate_count": 7,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -302,7 +302,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8,
+      "salary_coverage": 0.8571,
       "sources": 1,
       "status": "ok"
     },
@@ -327,7 +327,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261229T013736Z",
+  "run_id": "20261229T231713Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -873,8 +873,8 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 5,
+      "accepted_count": 7,
+      "candidate_count": 7,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -902,31 +902,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 4,
-        "candidate_count": 5,
-        "closing_count": 2,
-        "description_count": 5,
+        "accepted_count": 7,
+        "band_count": 6,
+        "candidate_count": 7,
+        "closing_count": 4,
+        "description_count": 7,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 4,
-        "score": 395
+        "salary_count": 6,
+        "score": 571
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 395,
+      "score": 571,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 5,
+          "accepted_count": 7,
+          "candidate_count": 7,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 395,
+          "score": 571,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -971,12 +971,12 @@
           "strategy": "json_ld"
         },
         {
-          "accepted_count": 1,
-          "candidate_count": 14,
+          "accepted_count": 0,
+          "candidate_count": 2,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 13,
-          "score": -509,
+          "rejected_count": 2,
+          "score": -90,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
@@ -1363,8 +1363,8 @@
       "council_name": "Corangamite Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Catastrophic Fire Danger Alert Tuesday 29 December is a day of Catastrophic Fire Danger for south-west Victoria, including Corangamite Shire. Corangamite Shire Council services and facilities will be impacted by t",
-          "id": "3601f3b4f307d270",
+          "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Welcome to Corangamite Shire Pl",
+          "id": "8a7a2f80480a02d1",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -1659,80 +1659,7 @@
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
-      "discovered_endpoints": [
-        {
-          "evidence": "modulepreload",
-          "id": "d638dadff5224701",
-          "kind": "feed_or_link",
-          "url": "https://careers.frankston.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
-        },
-        {
-          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me -Categories- -Categories- Administrative (2) Management (1) -Employment Types- -Employment Types- Full Time (3) -Cities-",
-          "id": "d8ee650a2a59d387",
-          "kind": "form_action",
-          "url": "https://careers.frankston.vic.gov.au/jobs/search"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
-          "id": "314d2400270592c0",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
-          "id": "5d5ec1ae0ba12255",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
-          "id": "5913c0f2e0ba1a85",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
-          "id": "e5ace90926c64e1d",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
-          "id": "56752b914131fb24",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
-          "id": "3a90c9401be77b76",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
-          "id": "3fd585613ea60698",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
-          "id": "3024fcea6de2d78e",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
-          "id": "252f6a1fd19cb5ba",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
-        },
-        {
-          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
-          "id": "1525f284b45a85e4",
-          "kind": "inline_script",
-          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
-        }
-      ],
+      "discovered_endpoints": [],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council_custom",
@@ -1758,22 +1685,12 @@
         {
           "accepted_count": 3,
           "candidate_count": 3,
-          "discovered_endpoint_count": 12,
+          "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
           "score": 264,
           "status": "ok",
           "strategy": "platform:native_council_custom"
-        },
-        {
-          "accepted_count": 0,
-          "candidate_count": 0,
-          "discovered_endpoint_count": 12,
-          "message": "",
-          "rejected_count": 0,
-          "score": 0,
-          "status": "ok",
-          "strategy": "json_ld"
         }
       ]
     },
@@ -1785,8 +1702,8 @@
       "council_name": "Gannawarra Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Catastrophic Fire Danger rating - 29 December The Country Fire Authority has declared a Catastrophic Fire Danger rating for the Mallee Fire District, which covers the Gannawarra Shire Council, for Tuesday, 29 Dece",
-          "id": "9e6c2205217f704b",
+          "evidence": "opens in new tab or window Christmas-New Year arrangements Various service changes will be in place between Friday, 18 December and Monday, 11 January. Council's 2026/27 Christmas, New Year arrangements Quick Links Contact Us Report an issu",
+          "id": "b8b50963a349ddf6",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -1853,7 +1770,7 @@
       "platform": "native_council_custom",
       "quality": {
         "accepted_count": 1,
-        "band_count": 1,
+        "band_count": 0,
         "candidate_count": 1,
         "closing_count": 1,
         "description_count": 1,
@@ -1862,11 +1779,11 @@
         "junk_rate": 0.0,
         "rejected_count": 0,
         "salary_count": 1,
-        "score": 88
+        "score": 70
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 88,
+      "score": 70,
       "source_id": "glen-eira-native-council-custom",
       "status": "ok",
       "strategy_results": [
@@ -1876,7 +1793,7 @@
           "discovered_endpoint_count": 0,
           "message": "",
           "rejected_count": 0,
-          "score": 88,
+          "score": 70,
           "status": "ok",
           "strategy": "platform:native_council_custom"
         }
@@ -2487,8 +2404,8 @@
       "council_name": "Hume City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Bolinda Rd RRC and Sunbury RRC is partially closed. Bolinda Rd (Campbellfield) RRC and Sunbury RRC is partially closed due to severe weather. Our unloading bays are temporarily unavailable. Small vehicle loads wil",
-          "id": "810525eaf04bfc8b",
+          "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
+          "id": "a9f1223030bd7144",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -3204,7 +3121,44 @@
       "chosen_strategy": "platform:native_council",
       "council_key": "MAROONDAH",
       "council_name": "Maroondah City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "opens in new tab or window Quick Links Contact Us Email us Print this page Book hard waste English (Australia) Select this as your preferred language မြန်မာ (ဗမာ) - (Myanmar - Burmese) Select this as your preferred language 简体中文 (Chinese - ",
+          "id": "62e5342461854e06",
+          "kind": "form_action",
+          "url": "https://www.maroondah.vic.gov.au/About-Council/CareersMaroondah"
+        },
+        {
+          "evidence": "Capital Funding for Community Groups",
+          "id": "9e68e2b71d021d9d",
+          "kind": "feed_or_link",
+          "url": "https://www.maroondah.vic.gov.au/Community-support-business/Funding-grants-for-the-community/Capital-Funding-for-Community-Groups"
+        },
+        {
+          "evidence": "Feedback, compliments and complaints",
+          "id": "9705dcb8e340c3cc",
+          "kind": "feed_or_link",
+          "url": "https://www.maroondah.vic.gov.au/Customer-service/Feedback-compliments-and-complaints"
+        },
+        {
+          "evidence": "Feedback, complaints and escalating an issue",
+          "id": "37be65df9d623e98",
+          "kind": "feed_or_link",
+          "url": "https://www.maroondah.vic.gov.au/Customer-service/Issues-and-requests/Feedback-complaints-and-escalating-an-issue"
+        },
+        {
+          "evidence": "Sitemap",
+          "id": "b5183c7cc149428d",
+          "kind": "feed_or_link",
+          "url": "https://www.maroondah.vic.gov.au/Site-Footer/Site-map"
+        },
+        {
+          "evidence": "\"/$B53F4CEC-7F6E-42F4-9C7E-8C87B4AC4847$/About-Council/CareersMaroondah\"",
+          "id": "4c395e0f4a601696",
+          "kind": "linked_script",
+          "url": "https://www.maroondah.vic.gov.au/$B53F4CEC-7F6E-42F4-9C7E-8C87B4AC4847$/About-Council/CareersMaroondah"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council",
@@ -3230,12 +3184,32 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 6,
           "message": "",
           "rejected_count": 0,
           "score": 0,
           "status": "ok",
           "strategy": "platform:native_council"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 6,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 18,
+          "discovered_endpoint_count": 0,
+          "message": "",
+          "rejected_count": 18,
+          "score": -810,
+          "status": "ok",
+          "strategy": "sitemap_feed"
         }
       ]
     },
@@ -3972,8 +3946,8 @@
       "council_name": "Moyne Shire Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Catastrophic Fire Danger Day - Tuesday 29 December, 2026 Tuesday 29 December is a day of Catastrophic Fire Danger for south-west Victoria, including Moyne Shire. There will be changes to Council services. View Ser",
-          "id": "412a4012f2198817",
+          "evidence": "opens in new tab or window Christmas and New Year Council offices will close on Thursday 24 December 2026 at 1pm, and re-open on Monday 4 January 2027. Waste collection and other service updates. Menu Search Home Your council About Moyne Sh",
+          "id": "36cad7ef4c5ee3cb",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -4591,8 +4565,8 @@
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 5,
+      "accepted_count": 7,
+      "candidate_count": 7,
       "chosen_strategy": "platform:elmo_talent",
       "council_key": "STONNINGTON",
       "council_name": "Stonnington City Council",
@@ -4626,37 +4600,43 @@
           "id": "34fe721971fc80a6",
           "kind": "feed_or_link",
           "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1564"
+        },
+        {
+          "evidence": "Team Leader Support Services",
+          "id": "41a8db7c585f89d2",
+          "kind": "feed_or_link",
+          "url": "https://cos.elmotalent.com.au/careers/cosjobs/job/view/1574"
         }
       ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "elmo_talent",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 5,
-        "candidate_count": 5,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 7,
+        "band_count": 7,
+        "candidate_count": 7,
+        "closing_count": 7,
+        "description_count": 7,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 5,
-        "score": 440
+        "salary_count": 7,
+        "score": 616
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 440,
+      "score": 616,
       "source_id": "stonnington-elmo-talent",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 5,
-          "discovered_endpoint_count": 5,
+          "accepted_count": 7,
+          "candidate_count": 7,
+          "discovered_endpoint_count": 6,
           "message": "",
           "rejected_count": 0,
-          "score": 440,
+          "score": 616,
           "status": "ok",
           "strategy": "platform:elmo_talent"
         },
@@ -4693,7 +4673,7 @@
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 5,
+          "discovered_endpoint_count": 6,
           "message": "",
           "rejected_count": 0,
           "score": 0,
@@ -5007,11 +4987,11 @@
         },
         {
           "accepted_count": 0,
-          "candidate_count": 1,
+          "candidate_count": 2,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 1,
-          "score": -45,
+          "rejected_count": 2,
+          "score": -90,
           "status": "ok",
           "strategy": "sitemap_feed"
         }

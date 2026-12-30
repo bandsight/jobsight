@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:17:13Z",
+  "generated_at": "2026-12-30T23:26:02Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -224,9 +224,9 @@
       "status": "ok"
     },
     "pulse": {
-      "accepted_count": 34,
-      "band_coverage": 0.6471,
-      "candidate_count": 49,
+      "accepted_count": 31,
+      "band_coverage": 0.6452,
+      "candidate_count": 45,
       "chosen_strategies": {
         "discovered_endpoint": 1,
         "platform:pulse": 8
@@ -238,10 +238,10 @@
       },
       "failed": 0,
       "fallback_used": 1,
-      "junk_rate": 0.3061,
+      "junk_rate": 0.3111,
       "ok": 8,
-      "quarantined_rows": 15,
-      "rejected_count": 15,
+      "quarantined_rows": 14,
+      "rejected_count": 14,
       "salary_coverage": 1.0,
       "sources": 9,
       "status": "degraded"
@@ -327,12 +327,12 @@
       "status": "ok"
     }
   },
-  "run_id": "20261229T231713Z",
+  "run_id": "20261230T232602Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
       "accepted_count": 0,
-      "candidate_count": 8,
+      "candidate_count": 7,
       "chosen_strategy": "platform:pulse",
       "council_key": "BALLARAT",
       "council_name": "Ballarat City Council",
@@ -353,7 +353,7 @@
       "drift_flags": [
         {
           "code": "junk_inflation",
-          "message": "junk rate 0.625",
+          "message": "junk rate 0.5714",
           "severity": "severe"
         }
       ],
@@ -362,29 +362,29 @@
       "quality": {
         "accepted_count": 3,
         "band_count": 3,
-        "candidate_count": 8,
+        "candidate_count": 7,
         "closing_count": 3,
         "description_count": 3,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.625,
-        "rejected_count": 5,
+        "junk_rate": 0.5714,
+        "rejected_count": 4,
         "salary_count": 3,
-        "score": 39
+        "score": 84
       },
-      "quarantined_rows": 5,
-      "rejected_count": 5,
-      "score": 39,
+      "quarantined_rows": 4,
+      "rejected_count": 4,
+      "score": 84,
       "source_id": "ballarat-pulse",
       "status": "degraded",
       "strategy_results": [
         {
           "accepted_count": 3,
-          "candidate_count": 8,
+          "candidate_count": 7,
           "discovered_endpoint_count": 2,
           "message": "",
-          "rejected_count": 5,
-          "score": 39,
+          "rejected_count": 4,
+          "score": 84,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -971,20 +971,20 @@
           "strategy": "json_ld"
         },
         {
-          "accepted_count": 0,
-          "candidate_count": 2,
+          "accepted_count": 1,
+          "candidate_count": 14,
           "discovered_endpoint_count": 0,
           "message": "",
-          "rejected_count": 2,
-          "score": -90,
+          "rejected_count": 13,
+          "score": -509,
           "status": "ok",
           "strategy": "sitemap_feed"
         }
       ]
     },
     {
-      "accepted_count": 5,
-      "candidate_count": 6,
+      "accepted_count": 2,
+      "candidate_count": 3,
       "chosen_strategy": "platform:pulse",
       "council_key": "BRIMBANK",
       "council_name": "Brimbank City Council",
@@ -1006,31 +1006,31 @@
       "fallback_used": false,
       "platform": "pulse",
       "quality": {
-        "accepted_count": 5,
-        "band_count": 2,
-        "candidate_count": 6,
-        "closing_count": 5,
-        "description_count": 5,
+        "accepted_count": 2,
+        "band_count": 0,
+        "candidate_count": 3,
+        "closing_count": 2,
+        "description_count": 2,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
-        "junk_rate": 0.1667,
+        "junk_rate": 0.3333,
         "rejected_count": 1,
-        "salary_count": 5,
-        "score": 341
+        "salary_count": 2,
+        "score": 95
       },
       "quarantined_rows": 1,
       "rejected_count": 1,
-      "score": 341,
+      "score": 95,
       "source_id": "brimbank-pulse",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 5,
-          "candidate_count": 6,
+          "accepted_count": 2,
+          "candidate_count": 3,
           "discovered_endpoint_count": 2,
           "message": "",
           "rejected_count": 1,
-          "score": 341,
+          "score": 95,
           "status": "ok",
           "strategy": "platform:pulse"
         },
@@ -1659,7 +1659,80 @@
       "chosen_strategy": "platform:native_council_custom",
       "council_key": "FRANKSTON",
       "council_name": "Frankston City Council",
-      "discovered_endpoints": [],
+      "discovered_endpoints": [
+        {
+          "evidence": "modulepreload",
+          "id": "d638dadff5224701",
+          "kind": "feed_or_link",
+          "url": "https://careers.frankston.vic.gov.au/assets/@googlemaps--js-api-loader-ad292afd.js"
+        },
+        {
+          "evidence": "Skip to jobs search results Clear Filters Search by job title, location, department, category, etc. Search Jobs near me -Categories- -Categories- Administrative (2) Management (1) -Employment Types- -Employment Types- Full Time (3) -Cities-",
+          "id": "d8ee650a2a59d387",
+          "kind": "form_action",
+          "url": "https://careers.frankston.vic.gov.au/jobs/search"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js\"",
+          "id": "314d2400270592c0",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/job_search_form_controller-b97cd1c3.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/jobs_controller-046289f4.js\"",
+          "id": "5d5ec1ae0ba12255",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/jobs_controller-046289f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js\"",
+          "id": "5913c0f2e0ba1a85",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_event_controller-61a8ba82.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js\"",
+          "id": "e5ace90926c64e1d",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/blocks/recruitment_events/filter_controller-060126f4.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js\"",
+          "id": "56752b914131fb24",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_alert_field_controller-8c4b13a7.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js\"",
+          "id": "3a90c9401be77b76",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_conditional_question_controller-3c2263fa.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js\"",
+          "id": "3fd585613ea60698",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/call_to_action/job_questions_controller-06c32d9e.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/filter_controller-619a832d.js\"",
+          "id": "3024fcea6de2d78e",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/filter_controller-619a832d.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/search_controller-d8e4a020.js\"",
+          "id": "252f6a1fd19cb5ba",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/search_controller-d8e4a020.js"
+        },
+        {
+          "evidence": "\"/assets/sites/controllers/jobs/table_results_controller-ee718736.js\"",
+          "id": "1525f284b45a85e4",
+          "kind": "inline_script",
+          "url": "https://careers.frankston.vic.gov.au/assets/sites/controllers/jobs/table_results_controller-ee718736.js"
+        }
+      ],
       "drift_flags": [],
       "fallback_used": false,
       "platform": "native_council_custom",
@@ -1685,12 +1758,22 @@
         {
           "accepted_count": 3,
           "candidate_count": 3,
-          "discovered_endpoint_count": 0,
+          "discovered_endpoint_count": 12,
           "message": "",
           "rejected_count": 0,
           "score": 264,
           "status": "ok",
           "strategy": "platform:native_council_custom"
+        },
+        {
+          "accepted_count": 0,
+          "candidate_count": 0,
+          "discovered_endpoint_count": 12,
+          "message": "",
+          "rejected_count": 0,
+          "score": 0,
+          "status": "ok",
+          "strategy": "json_ld"
         }
       ]
     },
@@ -5462,7 +5545,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Community Link holiday opening hours Our Community Links will close at 12 noon on Thursday 24 December 2026. Lilydale Community Link will remain open over the Christmas and New Year period, except on public holida",
-          "id": "e79922c99a53e8c1",
+          "id": "8f44c40483eb38f1",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5657,7 +5740,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 17,
+    "quarantined_rows": 16,
     "sources": 79
   }
 }

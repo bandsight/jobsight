@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:26:02Z",
+  "generated_at": "2026-12-31T23:18:26Z",
   "platforms": {
     "adlogic_martianlogic": {
       "accepted_count": 0,
@@ -203,22 +203,21 @@
       "status": "ok"
     },
     "pageup": {
-      "accepted_count": 3,
-      "band_coverage": 0.6667,
-      "candidate_count": 3,
+      "accepted_count": 4,
+      "band_coverage": 0.75,
+      "candidate_count": 5,
       "chosen_strategies": {
-        "discovered_endpoint": 1,
-        "platform:pageup": 3
+        "platform:pageup": 4
       },
       "degraded": 0,
-      "description_coverage": 0.6667,
+      "description_coverage": 0.75,
       "drift_flags": {},
       "failed": 0,
       "fallback_used": 0,
-      "junk_rate": 0.0,
+      "junk_rate": 0.2,
       "ok": 4,
-      "quarantined_rows": 0,
-      "rejected_count": 0,
+      "quarantined_rows": 1,
+      "rejected_count": 1,
       "salary_coverage": 1.0,
       "sources": 4,
       "status": "ok"
@@ -287,9 +286,9 @@
       "status": "ok"
     },
     "successfactors": {
-      "accepted_count": 7,
-      "band_coverage": 0.8571,
-      "candidate_count": 7,
+      "accepted_count": 6,
+      "band_coverage": 1.0,
+      "candidate_count": 6,
       "chosen_strategies": {
         "platform:successfactors": 1
       },
@@ -302,7 +301,7 @@
       "ok": 1,
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "salary_coverage": 0.8571,
+      "salary_coverage": 0.8333,
       "sources": 1,
       "status": "ok"
     },
@@ -327,7 +326,7 @@
       "status": "ok"
     }
   },
-  "run_id": "20261230T232602Z",
+  "run_id": "20261231T231826Z",
   "schema_version": "jobsight.source_health.v1",
   "sources": [
     {
@@ -719,7 +718,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Holiday Season Customer Service Centre Hours Customer Service will be closed from midday on Thursday, 24 December 2026 and will reopen at 8.30am on Monday, 4 January 2027. We wish you a Merry Christmas and Happy N",
-          "id": "e56fe2ab73d62478",
+          "id": "58d645517ea2d047",
           "kind": "form_action",
           "url": "https://www.bawbawshire.vic.gov.au/About-Council/Our-Organisation/Join-us-and-lets-grow-together"
         },
@@ -873,8 +872,8 @@
       ]
     },
     {
-      "accepted_count": 7,
-      "candidate_count": 7,
+      "accepted_count": 6,
+      "candidate_count": 6,
       "chosen_strategy": "platform:successfactors",
       "council_key": "BOROONDARA",
       "council_name": "Boroondara City Council",
@@ -902,31 +901,31 @@
       "fallback_used": false,
       "platform": "successfactors",
       "quality": {
-        "accepted_count": 7,
+        "accepted_count": 6,
         "band_count": 6,
-        "candidate_count": 7,
+        "candidate_count": 6,
         "closing_count": 4,
-        "description_count": 7,
+        "description_count": 6,
         "duplicate_count": 0,
         "duplicate_rate": 0.0,
         "junk_rate": 0.0,
         "rejected_count": 0,
-        "salary_count": 6,
-        "score": 571
+        "salary_count": 5,
+        "score": 506
       },
       "quarantined_rows": 0,
       "rejected_count": 0,
-      "score": 571,
+      "score": 506,
       "source_id": "boroondara-successfactors",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 7,
-          "candidate_count": 7,
+          "accepted_count": 6,
+          "candidate_count": 6,
           "discovered_endpoint_count": 3,
           "message": "",
           "rejected_count": 0,
-          "score": 571,
+          "score": 506,
           "status": "ok",
           "strategy": "platform:successfactors"
         },
@@ -1364,7 +1363,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Fire Danger Period Declared The Fire Danger Period is in force across Corangamite Shire. Fire restrictions apply and no fires may be lit in the open air without a permit. Learn more Welcome to Corangamite Shire Pl",
-          "id": "8a7a2f80480a02d1",
+          "id": "01d7f2bdef2d6e64",
           "kind": "form_action",
           "url": "https://www.corangamite.vic.gov.au/Council/Working-for-council"
         },
@@ -1443,8 +1442,8 @@
       "council_name": "Darebin City Council",
       "discovered_endpoints": [
         {
-          "evidence": "opens in new tab or window Waste collection services for New Year holiday period Monday 28 to Thursday 31 December – Collections as usual. Friday 1 January 2027 – No collection. Bins will be collected Saturday 2 January. Saturday 2 January ",
-          "id": "dfd43851a0f55343",
+          "evidence": "opens in new tab or window New year bin collections and tip closure Bins normally collected on Friday 1 January will be collected on Saturday 2 January. The Darebin Resource Recovery Centre (tip) is closed and will reopen on Monday 4 Januar",
+          "id": "f5629d6dfaf050fc",
           "kind": "form_action",
           "url": "https://www.darebin.vic.gov.au/jobs"
         },
@@ -1786,7 +1785,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas-New Year arrangements Various service changes will be in place between Friday, 18 December and Monday, 11 January. Council's 2026/27 Christmas, New Year arrangements Quick Links Contact Us Report an issu",
-          "id": "b8b50963a349ddf6",
+          "id": "36a59c7ff01dec24",
           "kind": "form_action",
           "url": "https://www.gannawarra.vic.gov.au/Invest-in-the-Gannawarra/Relocate-to-the-Gannawarra/Employment-opportunities"
         },
@@ -2098,15 +2097,15 @@
       ]
     },
     {
-      "accepted_count": 0,
-      "candidate_count": 0,
-      "chosen_strategy": "discovered_endpoint",
+      "accepted_count": 1,
+      "candidate_count": 2,
+      "chosen_strategy": "platform:pageup",
       "council_key": "GREATER GEELONG",
       "council_name": "Greater Geelong City Council",
       "discovered_endpoints": [
         {
-          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 1 Categories Administration & Support 1 Swim, Sport & Leisure",
-          "id": "103874f338528e46",
+          "evidence": "Already Applied? Update your details, view your application and progress >> Login Job search e.g. \"Administrator, Melbourne\" Refine search Work type Casual 4 Fixed Term Full Time 2 Categories Administration & Support 2 Community Care 1 Swim",
+          "id": "76672e68ad415214",
           "kind": "form_action",
           "url": "https://careers.pageuppeople.com/887/cw/en/search/"
         }
@@ -2115,38 +2114,38 @@
       "fallback_used": false,
       "platform": "pageup",
       "quality": {
-        "accepted_count": 0,
-        "band_count": 0,
-        "candidate_count": 0,
-        "closing_count": 0,
-        "description_count": 0,
+        "accepted_count": 1,
+        "band_count": 1,
+        "candidate_count": 2,
+        "closing_count": 1,
+        "description_count": 1,
         "duplicate_count": 0,
-        "duplicate_rate": 0,
-        "junk_rate": 0,
-        "rejected_count": 0,
-        "salary_count": 0,
-        "score": 0
+        "duplicate_rate": 0.0,
+        "junk_rate": 0.5,
+        "rejected_count": 1,
+        "salary_count": 1,
+        "score": 43
       },
-      "quarantined_rows": 0,
-      "rejected_count": 0,
-      "score": 0,
+      "quarantined_rows": 1,
+      "rejected_count": 1,
+      "score": 43,
       "source_id": "greater-geelong-pageup",
       "status": "ok",
       "strategy_results": [
         {
-          "accepted_count": 0,
-          "candidate_count": 1,
-          "discovered_endpoint_count": 0,
+          "accepted_count": 1,
+          "candidate_count": 2,
+          "discovered_endpoint_count": 1,
           "message": "",
           "rejected_count": 1,
-          "score": -45,
+          "score": 43,
           "status": "ok",
           "strategy": "platform:pageup"
         },
         {
           "accepted_count": 0,
           "candidate_count": 0,
-          "discovered_endpoint_count": 1,
+          "discovered_endpoint_count": 0,
           "message": "endpoint hint is not structured JSON",
           "rejected_count": 0,
           "score": 0,
@@ -2299,7 +2298,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Subscribe to our E-news Sign up to receive fortnightly updates on Council news, updates, events, projects and other up-to-date information. Subscribe to E-news Menu Search Council Councillors Youth Councillors Cou",
-          "id": "b84bec6dd028eaad",
+          "id": "65463d8d0d9b1e65",
           "kind": "form_action",
           "url": "https://www.hindmarsh.vic.gov.au/Council/Working-With-Us/Work-In-Council"
         },
@@ -2488,7 +2487,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window English (Australia) Select this as your preferred language Arabic Select this as your preferred language Bengali Select this as your preferred language Chinese (Simplified) Select this as your preferred language C",
-          "id": "a9f1223030bd7144",
+          "id": "b11e6ededbda67a7",
           "kind": "form_action",
           "url": "https://www.hume.vic.gov.au/Your-Council/Careers-at-Hume/Jobs-and-Opportunities"
         },
@@ -3207,7 +3206,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Contact Us Email us Print this page Book hard waste English (Australia) Select this as your preferred language မြန်မာ (ဗမာ) - (Myanmar - Burmese) Select this as your preferred language 简体中文 (Chinese - ",
-          "id": "62e5342461854e06",
+          "id": "fe6148c8667bc79b",
           "kind": "form_action",
           "url": "https://www.maroondah.vic.gov.au/About-Council/CareersMaroondah"
         },
@@ -3491,7 +3490,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas holiday operating hours Some of our services and facilities will operate with different hours over Christmas and New Years. You can report emergencies to us at any time by calling 5018 8100. Christmas ho",
-          "id": "1d968a613e2cfbd4",
+          "id": "f3a18706630eeb60",
           "kind": "form_action",
           "url": "https://www.mildura.vic.gov.au/Council/Careers/Current-Job-Vacancies"
         },
@@ -3774,7 +3773,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas Office Closure Our customer service centres in Bacchus Marsh, Ballan and Darley will be closed as of midday Thursday 24 December 2026 and will reopen on Monday 4 January 2027. Find out more Quick Links P",
-          "id": "4fd2c90f515530fe",
+          "id": "c79147f670986a9c",
           "kind": "form_action",
           "url": "https://www.moorabool.vic.gov.au/About-Council/Careers/Vacancies"
         },
@@ -3874,7 +3873,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Shire Christmas closure Our offices will be closed from 2pm on Thursday 24 December 2026 and will reopen on Monday 4 January 2027. For urgent queries, please call 1300 850 600. See the details of service changes d",
-          "id": "7e803a00b364c6ad",
+          "id": "82c4f91196fbafa1",
           "kind": "form_action",
           "url": "https://www.mornpen.vic.gov.au/The-Shire/Careers-and-volunteering/Current-vacancies"
         },
@@ -3938,7 +3937,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Find out how to keep cool on hot days in the shire Cool spaces near you Bin days will change over the break. Find out more about the changes Menu Open Search Search My Property Waste and recycling Food Organics an",
-          "id": "39b453f78f1a5973",
+          "id": "4b012310573d9cb3",
           "kind": "form_action",
           "url": "https://www.mountalexander.vic.gov.au/Council/Work-with-us/Current-vacancies"
         },
@@ -4030,7 +4029,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas and New Year Council offices will close on Thursday 24 December 2026 at 1pm, and re-open on Monday 4 January 2027. Waste collection and other service updates. Menu Search Home Your council About Moyne Sh",
-          "id": "36cad7ef4c5ee3cb",
+          "id": "c479550a9329d53a",
           "kind": "form_action",
           "url": "https://www.moyne.vic.gov.au/Employment"
         },
@@ -4110,7 +4109,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Council Services over 2026/27 Holiday Season Find information on Library and Customer Service Centre closures, changes to kerbside bin collection days, and other changes to Council services over the Christmas and ",
-          "id": "84012ec4e7aa4187",
+          "id": "3a264866ae2c4457",
           "kind": "form_action",
           "url": "https://www.murrindindi.vic.gov.au/Council/Jobs-and-Tenders/Vacant-Positions"
         },
@@ -4270,7 +4269,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Council Christmas Holiday Support Our Customer Service offices in Stawell and St Arnaud will be closed from 12pm on Christmas Eve, Thursday, December 24 and reopen as normal from 8.30am on Monday, January 4, howev",
-          "id": "fa0f246855d2677e",
+          "id": "665daa83cda306de",
           "kind": "form_action",
           "url": "https://www.ngshire.vic.gov.au/Careers"
         },
@@ -4397,7 +4396,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Christmas/New Year closures How to contact us in an emergency Operating hours When will your bin be picked up? Waste collections over Christmas/New Year Changes here Menu Search Home Residents Contact Us Report an",
-          "id": "f749a51ba7d7baae",
+          "id": "fb0ce044bea5cce3",
           "kind": "form_action",
           "url": "https://www.pyrenees.vic.gov.au/About-Pyrenees-Shire-Council/Work-For-Pyrenees-Shire-Council/Employment-Opportunities-with-Pyrenees-Shire-Council"
         },
@@ -4471,7 +4470,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Open Search Menu Residents Rates and property Pay your rates Update your details Rates assistance Rates explained Property valuations Sustainability Climate Emergency Response Plan Go All Electric Saving Water Tak",
-          "id": "f63f5146dd145e28",
+          "id": "ae0c8741071d3072",
           "kind": "form_action",
           "url": "https://www.queenscliffe.vic.gov.au/Your-Council/Career-opportunities"
         },
@@ -4576,7 +4575,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window 2026 Council Services Christmas Operating Hours During the Christmas and New Year period, there will be some changes to operating hours of Council run venues and facilities, including our Customer Service office. ",
-          "id": "d985053a317b0a92",
+          "id": "80f96c9f74c5cb36",
           "kind": "form_action",
           "url": "https://www.sthgrampians.vic.gov.au/Careers"
         },
@@ -5255,7 +5254,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window West Wimmera Shire Council offices are currently closed Our Edenhope and Kaniva Council Customer Service Centres will be closed from 5pm on Wednesday 23rd December 2026 until 8.30am on Monday 4th January 2027. Mor",
-          "id": "389ab6bb9974983e",
+          "id": "fe823593043e6ce4",
           "kind": "form_action",
           "url": "https://www.westwimmera.vic.gov.au/Council/Employment"
         }
@@ -5545,7 +5544,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Community Link holiday opening hours Our Community Links will close at 12 noon on Thursday 24 December 2026. Lilydale Community Link will remain open over the Christmas and New Year period, except on public holida",
-          "id": "8f44c40483eb38f1",
+          "id": "8d94c697c5b0043d",
           "kind": "form_action",
           "url": "https://www.yarraranges.vic.gov.au/Our-Council/Careers-at-Yarra-Ranges"
         },
@@ -5679,7 +5678,7 @@
       "discovered_endpoints": [
         {
           "evidence": "opens in new tab or window Quick Links Contact Us Facebook LinkedIn YouTube PlanSuite POZI (Community Map) Menu Open Search Search Discover Yarriambiack Silo Art Trail Heritage Trail Discover More Trails Silo Art Trail Heritage Trail Lakes ",
-          "id": "af70ce43f3b70117",
+          "id": "b5c404cfdfc44914",
           "kind": "form_action",
           "url": "https://www.yarriambiack.vic.gov.au/Engage-With-Us/Jobs"
         },
@@ -5740,7 +5739,7 @@
     "failed": 0,
     "fallback_used": 1,
     "ok": 78,
-    "quarantined_rows": 16,
+    "quarantined_rows": 17,
     "sources": 79
   }
 }
